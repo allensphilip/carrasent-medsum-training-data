@@ -1,0 +1,1 @@
+Knäfunktionen testades i smithstativ för att utvärdera stabiliteten.

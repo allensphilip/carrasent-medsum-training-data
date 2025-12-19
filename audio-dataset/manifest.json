@@ -1,0 +1,4619 @@
+{
+  "total_files": 659,
+  "failed": 0,
+  "files": [
+    {
+      "audio": "audio/audio_0027_02.wav",
+      "sentence": "Hematom noteras vid insticksstället efter den blandinjicerade antibiotikalösningen.",
+      "duration": 4.78,
+      "gender": "female",
+      "term": "blandinjicerad"
+    },
+    {
+      "audio": "audio/audio_0054_05.wav",
+      "sentence": "Inga tecken på blödning eller hematom kring cuffsuturerna vid kontrollen.",
+      "duration": 4.37,
+      "gender": "male",
+      "term": "cuffsutur"
+    },
+    {
+      "audio": "audio/audio_0080_04.wav",
+      "sentence": "Svaghet i plantarflektionen kan indikera påverkan på gastrocnemius eller soleus.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "gastrocnemius"
+    },
+    {
+      "audio": "audio/audio_0106_01.wav",
+      "sentence": "Patienten instruerades i applicering av kinesiotejp för att stödja fotleden.",
+      "duration": 5.48,
+      "gender": "female",
+      "term": "kinesiotejp"
+    },
+    {
+      "audio": "audio/audio_0135_01.wav",
+      "sentence": "Patienten rapporterar minskad smärta efter genomförd meniskresektion för tre månader sedan.",
+      "duration": 5.85,
+      "gender": "male",
+      "term": "meniskresektion"
+    },
+    {
+      "audio": "audio/audio_0139_02.wav",
+      "sentence": "Vi rekommenderar fortsatt MOTOmed-behandling tre gånger i veckan.",
+      "duration": 3.53,
+      "gender": "female",
+      "term": "MOTOmed"
+    },
+    {
+      "audio": "audio/audio_0139_03.wav",
+      "sentence": "MOTOmed användes för att passivt röra patientens ben under undersökningen.",
+      "duration": 4.64,
+      "gender": "male",
+      "term": "MOTOmed"
+    },
+    {
+      "audio": "audio/audio_0139_04.wav",
+      "sentence": "Förskriver MOTOmed som komplement till traditionell fysioterapi.",
+      "duration": 3.72,
+      "gender": "female",
+      "term": "MOTOmed"
+    },
+    {
+      "audio": "audio/audio_0139_05.wav",
+      "sentence": "Patienten uppvisar förbättrad rörlighet efter en månad med MOTOmed.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "MOTOmed"
+    },
+    {
+      "audio": "audio/audio_0140_01.wav",
+      "sentence": "Smärta vid tuberositas tibiae, misstänker Morbus Schlatter, röntgen beställd.",
+      "duration": 5.15,
+      "gender": "male",
+      "term": "Morbus Schlatter"
+    },
+    {
+      "audio": "audio/audio_0140_02.wav",
+      "sentence": "Patienten klagar över knäsmärta relaterad till fysisk aktivitet, troligen Morbus Schlatter.",
+      "duration": 5.48,
+      "gender": "female",
+      "term": "Morbus Schlatter"
+    },
+    {
+      "audio": "audio/audio_0140_03.wav",
+      "sentence": "Information given gällande Morbus Schlatter och egenvård med smärtstillande.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "Morbus Schlatter"
+    },
+    {
+      "audio": "audio/audio_0140_04.wav",
+      "sentence": "Vid palpation noteras ömhet över tuberositas tibiae, förenligt med Morbus Schlatter.",
+      "duration": 5.15,
+      "gender": "female",
+      "term": "Morbus Schlatter"
+    },
+    {
+      "audio": "audio/audio_0140_05.wav",
+      "sentence": "Morbus Schlatter bekräftas radiologiskt; sjukgymnastik remitteras för rehabilitering.",
+      "duration": 5.57,
+      "gender": "female",
+      "term": "Morbus Schlatter"
+    },
+    {
+      "audio": "audio/audio_0141_01.wav",
+      "sentence": "Patienten ordineras muskelavslappnande medel på grund av kraftig muskelspänning.",
+      "duration": 4.74,
+      "gender": "male",
+      "term": "muskelavslappnande"
+    },
+    {
+      "audio": "audio/audio_0141_02.wav",
+      "sentence": "Har upplevt god effekt av muskelavslappnande vid tidigare liknande besvär.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "muskelavslappnande"
+    },
+    {
+      "audio": "audio/audio_0141_03.wav",
+      "sentence": "Neurologisk undersökning visar ingen tydlig indikation för muskelavslappnande.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "muskelavslappnande"
+    },
+    {
+      "audio": "audio/audio_0141_04.wav",
+      "sentence": "Överväger muskelavslappnande injektioner lokalt för att lindra smärtan.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "muskelavslappnande"
+    },
+    {
+      "audio": "audio/audio_0141_05.wav",
+      "sentence": "Smärtan minskade efter administrering av muskelavslappnande läkemedel intravenöst.",
+      "duration": 5.25,
+      "gender": "female",
+      "term": "muskelavslappnande"
+    },
+    {
+      "audio": "audio/audio_0142_01.wav",
+      "sentence": "Patienten beskriver utbredd myalgi, framför allt i ländryggen och nacken.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "myalgi"
+    },
+    {
+      "audio": "audio/audio_0142_02.wav",
+      "sentence": "Vid palpation noteras ömhet i muskulaturen, troligen relaterat till myalgi.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "myalgi"
+    },
+    {
+      "audio": "audio/audio_0142_03.wav",
+      "sentence": "Vi diskuterade farmakologisk behandling för hennes myalgi, inklusive NSAID och paracetamol.",
+      "duration": 6.36,
+      "gender": "male",
+      "term": "myalgi"
+    },
+    {
+      "audio": "audio/audio_0142_04.wav",
+      "sentence": "Differentialdiagnoser inkluderar fibromyalgi och polymyalgia reumatica, men myalgi dominerar bilden.",
+      "duration": 6.41,
+      "gender": "female",
+      "term": "myalgi"
+    },
+    {
+      "audio": "audio/audio_0142_05.wav",
+      "sentence": "Efter träningspasset upplevde han kraftig myalgi i lårmusklerna.",
+      "duration": 4.23,
+      "gender": "female",
+      "term": "myalgi"
+    },
+    {
+      "audio": "audio/audio_0143_01.wav",
+      "sentence": "Patienten klagar över nytillkommet tryck över bröstet, utredning påbörjas.",
+      "duration": 4.88,
+      "gender": "male",
+      "term": "nytillkommet"
+    },
+    {
+      "audio": "audio/audio_0143_02.wav",
+      "sentence": "Vid auskultation noterades ett nytillkommet blåsljud över mitralisområdet.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "nytillkommet"
+    },
+    {
+      "audio": "audio/audio_0143_03.wav",
+      "sentence": "Ingen nytillkommet feber eller frossa rapporteras sedan insatt antibiotikabehandling.",
+      "duration": 4.97,
+      "gender": "male",
+      "term": "nytillkommet"
+    },
+    {
+      "audio": "audio/audio_0143_04.wav",
+      "sentence": "Röntgen visar nytillkommet infiltrat i vänster underlob, misstanke pneumoni.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "nytillkommet"
+    },
+    {
+      "audio": "audio/audio_0143_05.wav",
+      "sentence": "Dosjustering av Waran rekommenderas pga. nytillkommet intag av johannesört.",
+      "duration": 5.76,
+      "gender": "female",
+      "term": "nytillkommet"
+    },
+    {
+      "audio": "audio/audio_0144_01.wav",
+      "sentence": "Patienten ordineras nässköljning med saltvatten mot sin kroniska rinosinuit.",
+      "duration": 4.97,
+      "gender": "male",
+      "term": "nässköljning"
+    },
+    {
+      "audio": "audio/audio_0144_02.wav",
+      "sentence": "Rekommenderar daglig nässköljning för att lindra hennes bihåleinflammation och tryck.",
+      "duration": 4.55,
+      "gender": "female",
+      "term": "nässköljning"
+    },
+    {
+      "audio": "audio/audio_0144_03.wav",
+      "sentence": "Patienten uppger att nässköljning minskar hennes nästäppa och snuva avsevärt.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "nässköljning"
+    },
+    {
+      "audio": "audio/audio_0144_04.wav",
+      "sentence": "Efter undersökningen förklarade jag nyttan av nässköljning vid allergi.",
+      "duration": 3.81,
+      "gender": "female",
+      "term": "nässköljning"
+    },
+    {
+      "audio": "audio/audio_0144_05.wav",
+      "sentence": "Instruktioner gavs om korrekt teknik vid nässköljning för maximal effekt.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "nässköljning"
+    },
+    {
+      "audio": "audio/audio_0145_01.wav",
+      "sentence": "Palpationsömhet noteras distalt om olekranon, misstanke om bursit.",
+      "duration": 4.32,
+      "gender": "male",
+      "term": "olekranon"
+    },
+    {
+      "audio": "audio/audio_0145_02.wav",
+      "sentence": "Patienten klagar över smärta vid extension i armbågen, sannolikt relaterat till olekranon.",
+      "duration": 5.57,
+      "gender": "female",
+      "term": "olekranon"
+    },
+    {
+      "audio": "audio/audio_0145_03.wav",
+      "sentence": "Röntgen visar en liten fraktur i olekranon, konservativ behandling rekommenderas.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "olekranon"
+    },
+    {
+      "audio": "audio/audio_0145_04.wav",
+      "sentence": "Efter operationen noteras lätt svullnad kring olekranon, is appliceras.",
+      "duration": 4.41,
+      "gender": "female",
+      "term": "olekranon"
+    },
+    {
+      "audio": "audio/audio_0145_05.wav",
+      "sentence": "Full rörlighet uppnås inte i armbågen, troligen pga ärrbildning vid olekranon.",
+      "duration": 5.9,
+      "gender": "female",
+      "term": "olekranon"
+    },
+    {
+      "audio": "audio/audio_0146_01.wav",
+      "sentence": "Patienten remitteras till ortoped för bedömning av höftsmärta.",
+      "duration": 3.85,
+      "gender": "male",
+      "term": "ortoped"
+    },
+    {
+      "audio": "audio/audio_0146_02.wav",
+      "sentence": "Konsulterade ortoped angående frakturtyp och lämplig åtgärd.",
+      "duration": 3.67,
+      "gender": "female",
+      "term": "ortoped"
+    },
+    {
+      "audio": "audio/audio_0146_03.wav",
+      "sentence": "Smärta och svullnad undersöks, ortoped konsulteras vid behov.",
+      "duration": 4.09,
+      "gender": "male",
+      "term": "ortoped"
+    },
+    {
+      "audio": "audio/audio_0146_04.wav",
+      "sentence": "Ortoped bedömer patientens rörelsemönster efter operation.",
+      "duration": 3.53,
+      "gender": "female",
+      "term": "ortoped"
+    },
+    {
+      "audio": "audio/audio_0146_05.wav",
+      "sentence": "Patienten har haft kontakt med ortoped tidigare gällande knäartros.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "ortoped"
+    },
+    {
+      "audio": "audio/audio_0147_01.wav",
+      "sentence": "Patienten upplever mindre smärta vid användning av ortosen.",
+      "duration": 3.2,
+      "gender": "male",
+      "term": "ortosen"
+    },
+    {
+      "audio": "audio/audio_0147_02.wav",
+      "sentence": "Ortosen justerades för bättre passform och ökad stabilitet.",
+      "duration": 3.72,
+      "gender": "female",
+      "term": "ortosen"
+    },
+    {
+      "audio": "audio/audio_0147_03.wav",
+      "sentence": "Vi ordinerar en handledsortos för att stabilisera karpaltunneln.",
+      "duration": 3.76,
+      "gender": "male",
+      "term": "ortosen"
+    },
+    {
+      "audio": "audio/audio_0147_04.wav",
+      "sentence": "Inspektion visade korrekt applicering av ortosen på foten.",
+      "duration": 3.53,
+      "gender": "female",
+      "term": "ortosen"
+    },
+    {
+      "audio": "audio/audio_0147_05.wav",
+      "sentence": "Funktionen av ortosen utvärderades under gångtest.",
+      "duration": 3.44,
+      "gender": "female",
+      "term": "ortosen"
+    },
+    {
+      "audio": "audio/audio_0148_01.wav",
+      "sentence": "Smärta vid palpation över fotens Orthocenter, misstänkt Mortons neurom.",
+      "duration": 5.43,
+      "gender": "male",
+      "term": "Orthocenter"
+    },
+    {
+      "audio": "audio/audio_0148_02.wav",
+      "sentence": "Injektion av kortison administrerades direkt i Orthocenter under lokalbedövning.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "Orthocenter"
+    },
+    {
+      "audio": "audio/audio_0148_03.wav",
+      "sentence": "Patienten beskriver ihållande värk lokaliserad kring knäledens Orthocenter.",
+      "duration": 4.92,
+      "gender": "male",
+      "term": "Orthocenter"
+    },
+    {
+      "audio": "audio/audio_0148_04.wav",
+      "sentence": "MR-undersökningen bekräftar inflammation i senfästet vid Orthocenter.",
+      "duration": 4.18,
+      "gender": "female",
+      "term": "Orthocenter"
+    },
+    {
+      "audio": "audio/audio_0148_05.wav",
+      "sentence": "Efter operation noteras ömhet vid tryck över Orthocenter, vilket förväntas.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "Orthocenter"
+    },
+    {
+      "audio": "audio/audio_0149_01.wav",
+      "sentence": "Palpationsömhet noterades över symfysen och os pubis vid klinisk undersökning.",
+      "duration": 5.2,
+      "gender": "male",
+      "term": "os pubis"
+    },
+    {
+      "audio": "audio/audio_0149_02.wav",
+      "sentence": "Smärtan projiceras ned mot ljumsken och os pubis, misstanke om osteitis pubis.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "os pubis"
+    },
+    {
+      "audio": "audio/audio_0149_03.wav",
+      "sentence": "Röntgen visade ingen fraktur i os pubis, men tecken på inflammation.",
+      "duration": 4.64,
+      "gender": "male",
+      "term": "os pubis"
+    },
+    {
+      "audio": "audio/audio_0149_04.wav",
+      "sentence": "Infiltration av kortison administrerades lokalt kring os pubis för smärtlindring.",
+      "duration": 4.78,
+      "gender": "female",
+      "term": "os pubis"
+    },
+    {
+      "audio": "audio/audio_0149_05.wav",
+      "sentence": "Patienten beskriver en molande smärta lokaliserad till området kring os pubis.",
+      "duration": 5.34,
+      "gender": "female",
+      "term": "os pubis"
+    },
+    {
+      "audio": "audio/audio_0150_01.wav",
+      "sentence": "Palpation av pectineus utlöser smärta, vilket tyder på muskelspänning.",
+      "duration": 4.46,
+      "gender": "male",
+      "term": "pectineus"
+    },
+    {
+      "audio": "audio/audio_0150_02.wav",
+      "sentence": "MR visar ingen ruptur av pectineus eller närliggande adduktormuskler.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "pectineus"
+    },
+    {
+      "audio": "audio/audio_0150_03.wav",
+      "sentence": "Patienten ordineras fysioterapi med fokus på stretching av pectineus.",
+      "duration": 4.27,
+      "gender": "male",
+      "term": "pectineus"
+    },
+    {
+      "audio": "audio/audio_0150_04.wav",
+      "sentence": "Smärta medialt i ljumsken, möjligen relaterad till pectineus-muskeln.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "pectineus"
+    },
+    {
+      "audio": "audio/audio_0150_05.wav",
+      "sentence": "Svaghet vid adduktion höger ben, eventuellt engagemang av pectineus.",
+      "duration": 5.06,
+      "gender": "female",
+      "term": "pectineus"
+    },
+    {
+      "audio": "audio/audio_0151_01.wav",
+      "sentence": "Patienten instruerades i korrekt utförande av pallofpress för bålstabilitet.",
+      "duration": 4.88,
+      "gender": "male",
+      "term": "pallofpress"
+    },
+    {
+      "audio": "audio/audio_0151_02.wav",
+      "sentence": "Vi observerade en förbättrad kontroll under utförandet av pallofpress.",
+      "duration": 3.95,
+      "gender": "female",
+      "term": "pallofpress"
+    },
+    {
+      "audio": "audio/audio_0151_03.wav",
+      "sentence": "Svaghet i core-muskulaturen kan kompenseras med pallofpress-övningar.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "pallofpress"
+    },
+    {
+      "audio": "audio/audio_0151_04.wav",
+      "sentence": "Smärtan provoceras inte av kontrollerad pallofpress, vilket är positivt.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "pallofpress"
+    },
+    {
+      "audio": "audio/audio_0151_05.wav",
+      "sentence": "Progressionen i rehabiliteringen inkluderar nu pallofpress med ökat motstånd.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "pallofpress"
+    },
+    {
+      "audio": "audio/audio_0152_01.wav",
+      "sentence": "Vid palpation noteras tydlig patellarsenans, misstanke om intraartikulär effusion.",
+      "duration": 5.39,
+      "gender": "male",
+      "term": "patellarsenans"
+    },
+    {
+      "audio": "audio/audio_0152_02.wav",
+      "sentence": "Patienten beskriver knäsmärta och en känsla av patellarsenans vid belastning.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "patellarsenans"
+    },
+    {
+      "audio": "audio/audio_0152_03.wav",
+      "sentence": "Behandling inkluderar fysioterapi för att minska patellarsenans och öka stabiliteten.",
+      "duration": 5.06,
+      "gender": "male",
+      "term": "patellarsenans"
+    },
+    {
+      "audio": "audio/audio_0152_04.wav",
+      "sentence": "Röntgen visar inga frakturer, men kliniskt kvarstår patellarsenans och smärta.",
+      "duration": 4.74,
+      "gender": "female",
+      "term": "patellarsenans"
+    },
+    {
+      "audio": "audio/audio_0152_05.wav",
+      "sentence": "Kraftig patellarsenans indikerar troligen en signifikant meniskskada.",
+      "duration": 5.25,
+      "gender": "female",
+      "term": "patellarsenans"
+    },
+    {
+      "audio": "audio/audio_0153_01.wav",
+      "sentence": "MRT visar god integration av patellarsengraft fem år postoperativt.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "patellarsengraft"
+    },
+    {
+      "audio": "audio/audio_0153_02.wav",
+      "sentence": "Patienten klagar på smärta vid belastning efter implantation av patellarsengraft.",
+      "duration": 4.6,
+      "gender": "female",
+      "term": "patellarsengraft"
+    },
+    {
+      "audio": "audio/audio_0153_03.wav",
+      "sentence": "Vi diskuterade möjligheten till en revision med ny patellarsengraft.",
+      "duration": 4.37,
+      "gender": "male",
+      "term": "patellarsengraft"
+    },
+    {
+      "audio": "audio/audio_0153_04.wav",
+      "sentence": "Artritik förändring kan försvåra utvärderingen av patellarsengraft stabilitet.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "patellarsengraft"
+    },
+    {
+      "audio": "audio/audio_0153_05.wav",
+      "sentence": "Vid artroskopi identifierades tecken på impingement runt patellarsengraft infästningen.",
+      "duration": 6.08,
+      "gender": "female",
+      "term": "patellarsengraft"
+    },
+    {
+      "audio": "audio/audio_0154_01.wav",
+      "sentence": "Patienten upplever smärta vid palpation av det patellofemorala området.",
+      "duration": 4.5,
+      "gender": "male",
+      "term": "patellofemoral"
+    },
+    {
+      "audio": "audio/audio_0154_02.wav",
+      "sentence": "MR visar tecken på begynnande artros i patellofemorala leden.",
+      "duration": 3.81,
+      "gender": "female",
+      "term": "patellofemoral"
+    },
+    {
+      "audio": "audio/audio_0154_03.wav",
+      "sentence": "Vi remitterar patienten till fysioterapi för patellofemoral smärta.",
+      "duration": 4.64,
+      "gender": "male",
+      "term": "patellofemoral"
+    },
+    {
+      "audio": "audio/audio_0154_04.wav",
+      "sentence": "Svullnad och ömhet kring knäskålen tyder på patellofemoral problematik.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "patellofemoral"
+    },
+    {
+      "audio": "audio/audio_0154_05.wav",
+      "sentence": "Stabiliteten i det patellofemorala området bedöms vara god.",
+      "duration": 3.85,
+      "gender": "female",
+      "term": "patellofemoral"
+    },
+    {
+      "audio": "audio/audio_0155_01.wav",
+      "sentence": "Patienten klagar över smärta lokaliserad till det patellofemorala området.",
+      "duration": 4.74,
+      "gender": "male",
+      "term": "patellofemoralt"
+    },
+    {
+      "audio": "audio/audio_0155_02.wav",
+      "sentence": "Vi misstänker patellofemoralt smärtsyndrom och planerar vidare utredning.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "patellofemoralt"
+    },
+    {
+      "audio": "audio/audio_0155_03.wav",
+      "sentence": "Röntgen visar tecken på begynnande artros i det patellofemorala leden.",
+      "duration": 4.92,
+      "gender": "male",
+      "term": "patellofemoralt"
+    },
+    {
+      "audio": "audio/audio_0155_04.wav",
+      "sentence": "Behandlingen inkluderar sjukgymnastik med fokus på patellofemoralt glid.",
+      "duration": 4.41,
+      "gender": "female",
+      "term": "patellofemoralt"
+    },
+    {
+      "audio": "audio/audio_0155_05.wav",
+      "sentence": "Vid palpation noteras krepitation över det patellofemorala ledutrymmet.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "patellofemoralt"
+    },
+    {
+      "audio": "audio/audio_0156_01.wav",
+      "sentence": "Buksmärta vid palpation i nedre högra kvadranten, misstanke om appendicit.",
+      "duration": 4.69,
+      "gender": "male",
+      "term": "palpation"
+    },
+    {
+      "audio": "audio/audio_0156_02.wav",
+      "sentence": "Tyreoidea känns förstorad vid palpation, vidare utredning med ultraljud rekommenderas.",
+      "duration": 5.34,
+      "gender": "female",
+      "term": "palpation"
+    },
+    {
+      "audio": "audio/audio_0156_03.wav",
+      "sentence": "Palpation av lymfkörtlarna på halsen visade inga tecken på förstoring.",
+      "duration": 4.69,
+      "gender": "male",
+      "term": "palpation"
+    },
+    {
+      "audio": "audio/audio_0156_04.wav",
+      "sentence": "Patienten uppger smärta vid palpation av tumören på höger bröst.",
+      "duration": 3.85,
+      "gender": "female",
+      "term": "palpation"
+    },
+    {
+      "audio": "audio/audio_0156_05.wav",
+      "sentence": "Efter fysioterapi rapporterar patienten minskad smärta vid palpation.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "palpation"
+    },
+    {
+      "audio": "audio/audio_0157_01.wav",
+      "sentence": "Bukstatus visade palpationsömhet i nedre högra kvadranten, misstanke om appendicit.",
+      "duration": 5.25,
+      "gender": "male",
+      "term": "palpationsöm"
+    },
+    {
+      "audio": "audio/audio_0157_02.wav",
+      "sentence": "Patienten beskriver palpationsömhet över höger axelled efter fallet igår.",
+      "duration": 4.55,
+      "gender": "female",
+      "term": "palpationsöm"
+    },
+    {
+      "audio": "audio/audio_0157_03.wav",
+      "sentence": "Vid undersökning noteras palpationsömhet längs med tibialis anterior muskeln.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "palpationsöm"
+    },
+    {
+      "audio": "audio/audio_0157_04.wav",
+      "sentence": "Efter fysioterapi rapporterar patienten minskad palpationsömhet i nacken.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "palpationsöm"
+    },
+    {
+      "audio": "audio/audio_0157_05.wav",
+      "sentence": "Differentialdiagnoser övervägs givet patientens palpationsömhet i epigastriet.",
+      "duration": 5.62,
+      "gender": "female",
+      "term": "palpationsöm"
+    },
+    {
+      "audio": "audio/audio_0158_01.wav",
+      "sentence": "Vid undersökning noteras palpationsöm malleoler bilateralt, mer uttalat på höger sida.",
+      "duration": 5.71,
+      "gender": "male",
+      "term": "palpationsöm malleoler"
+    },
+    {
+      "audio": "audio/audio_0158_02.wav",
+      "sentence": "Patienten klagar över smärta i fotlederna och uppvisar palpationsöm malleoler.",
+      "duration": 4.74,
+      "gender": "female",
+      "term": "palpationsöm malleoler"
+    },
+    {
+      "audio": "audio/audio_0158_03.wav",
+      "sentence": "Misstanke om ligamentskada; isbehandling rekommenderas vid palpationsöm malleoler.",
+      "duration": 5.15,
+      "gender": "male",
+      "term": "palpationsöm malleoler"
+    },
+    {
+      "audio": "audio/audio_0158_04.wav",
+      "sentence": "Differentialdiagnostiskt övervägs fraktur, trots avsaknad av palpationsöm malleoler initialt.",
+      "duration": 6.22,
+      "gender": "female",
+      "term": "palpationsöm malleoler"
+    },
+    {
+      "audio": "audio/audio_0158_05.wav",
+      "sentence": "Kontroll efter 1 vecka om kvarstående besvär och palpationsöm malleoler.",
+      "duration": 5.43,
+      "gender": "female",
+      "term": "palpationsöm malleoler"
+    },
+    {
+      "audio": "audio/audio_0159_01.wav",
+      "sentence": "Bukstatus: diffus palpationsömhet i nedre kvadranten utan släppömhet.",
+      "duration": 5.43,
+      "gender": "male",
+      "term": "palpationsömhet"
+    },
+    {
+      "audio": "audio/audio_0159_02.wav",
+      "sentence": "Patienten uppvisar tydlig palpationsömhet över mediala malleolen vid undersökning.",
+      "duration": 4.74,
+      "gender": "female",
+      "term": "palpationsömhet"
+    },
+    {
+      "audio": "audio/audio_0159_03.wav",
+      "sentence": "Diagnosen baseras på klinisk bild och uttalad palpationsömhet i området.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "palpationsömhet"
+    },
+    {
+      "audio": "audio/audio_0159_04.wav",
+      "sentence": "Smärtan beskrivs som skarp, förvärrad vid palpationsömhet över processus spinosus.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "palpationsömhet"
+    },
+    {
+      "audio": "audio/audio_0159_05.wav",
+      "sentence": "Vid uppföljningen noterades minskad palpationsömhet efter påbörjad behandling.",
+      "duration": 5.15,
+      "gender": "female",
+      "term": "palpationsömhet"
+    },
+    {
+      "audio": "audio/audio_0160_01.wav",
+      "sentence": "Vid palpation av höger fossa iliaca noteras uttalad palpationsömhet i samband med misstanke om appendicit.",
+      "duration": 7.85,
+      "gender": "male",
+      "term": "palpationsömhet i"
+    },
+    {
+      "audio": "audio/audio_0160_02.wav",
+      "sentence": "Patienten beskriver diffus smärta i epigastriet, men uppvisar tydlig palpationsömhet i området kring processus xiphoideus.",
+      "duration": 7.62,
+      "gender": "female",
+      "term": "palpationsömhet i"
+    },
+    {
+      "audio": "audio/audio_0160_03.wav",
+      "sentence": "Efter insättning av smärtstillande behandling, rapporterar patienten minskad smärta men fortfarande kvarvarande palpationsömhet i höger axill.",
+      "duration": 10.2,
+      "gender": "female",
+      "term": "palpationsömhet i"
+    },
+    {
+      "audio": "audio/audio_0160_04.wav",
+      "sentence": "Diagnosen är muskelspänning i nacken, vilket bekräftas av palpationsömhet i trapeziusmuskulaturen bilateralt.",
+      "duration": 7.48,
+      "gender": "male",
+      "term": "palpationsömhet i"
+    },
+    {
+      "audio": "audio/audio_0160_05.wav",
+      "sentence": "Återbesök om en vecka för kontroll av kvarstående palpationsömhet i vänster knä, speciellt vid mediala ledlinjen.",
+      "duration": 6.78,
+      "gender": "female",
+      "term": "palpationsömhet i"
+    },
+    {
+      "audio": "audio/audio_0161_01.wav",
+      "sentence": "Vid knäundersökning noteras palpöm mediala ledspringan, misstanke om meniskskada.",
+      "duration": 5.9,
+      "gender": "female",
+      "term": "palpöm mediala"
+    },
+    {
+      "audio": "audio/audio_0161_02.wav",
+      "sentence": "Patienten beskriver palpöm mediala fotknölen efter distorsionen.",
+      "duration": 4.23,
+      "gender": "male",
+      "term": "palpöm mediala"
+    },
+    {
+      "audio": "audio/audio_0161_03.wav",
+      "sentence": "Injektion Steroid administrerades lokalt runt palpöm mediala femurkondylen.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "palpöm mediala"
+    },
+    {
+      "audio": "audio/audio_0161_04.wav",
+      "sentence": "Status: lindrig palpöm mediala tibia, ingen instabilitet.",
+      "duration": 4.46,
+      "gender": "male",
+      "term": "palpöm mediala"
+    },
+    {
+      "audio": "audio/audio_0161_05.wav",
+      "sentence": "Diffus palpöm mediala humerus, vidare utredning med röntgen rekommenderas.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "palpöm mediala"
+    },
+    {
+      "audio": "audio/audio_0162_01.wav",
+      "sentence": "Bukstatus visar palpationsöm över nedre delen av rektusmuskeln, troligen muskelsträckning.",
+      "duration": 6.46,
+      "gender": "female",
+      "term": "palpationsöm över"
+    },
+    {
+      "audio": "audio/audio_0162_02.wav",
+      "sentence": "Patienten beskriver palpationsöm över höger fossa, vilket föranleder misstanke om appendicit.",
+      "duration": 6.55,
+      "gender": "male",
+      "term": "palpationsöm över"
+    },
+    {
+      "audio": "audio/audio_0162_03.wav",
+      "sentence": "Vid undersökning noteras palpationsöm över laterala malleolen, misstänkt ligamentskada.",
+      "duration": 5.11,
+      "gender": "female",
+      "term": "palpationsöm över"
+    },
+    {
+      "audio": "audio/audio_0162_04.wav",
+      "sentence": "Efter infiltrationen kvarstår endast lätt palpationsöm över injektionsstället.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "palpationsöm över"
+    },
+    {
+      "audio": "audio/audio_0162_05.wav",
+      "sentence": "Smärtan beskrivs som palpationsöm över trapeziusmuskeln, eventuellt spänningshuvudvärk.",
+      "duration": 5.39,
+      "gender": "female",
+      "term": "palpationsöm över"
+    },
+    {
+      "audio": "audio/audio_0163_01.wav",
+      "sentence": "Palpationsömhet noterades distalt längs peroneussenorna på laterala malleolen.",
+      "duration": 5.29,
+      "gender": "female",
+      "term": "peroneussenorna"
+    },
+    {
+      "audio": "audio/audio_0163_02.wav",
+      "sentence": "MR visar tecken på tendinos i båda peroneussenorna, mer uttalat vänster.",
+      "duration": 5.34,
+      "gender": "male",
+      "term": "peroneussenorna"
+    },
+    {
+      "audio": "audio/audio_0163_03.wav",
+      "sentence": "Patienten remitteras till fysioterapeut för rehabilitering av peroneussenorna.",
+      "duration": 4.55,
+      "gender": "female",
+      "term": "peroneussenorna"
+    },
+    {
+      "audio": "audio/audio_0163_04.wav",
+      "sentence": "Hon beskriver smärta och instabilitet i fotleden, troligen relaterat till peroneussenorna.",
+      "duration": 6.13,
+      "gender": "male",
+      "term": "peroneussenorna"
+    },
+    {
+      "audio": "audio/audio_0163_05.wav",
+      "sentence": "Vid undersökning fann jag krepitation över peroneussenorna vid aktiv dorsiflexion.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "peroneussenorna"
+    },
+    {
+      "audio": "audio/audio_0164_01.wav",
+      "sentence": "Smärta vid palpation över plantarfascian, särskilt vid fästet mot calcaneus.",
+      "duration": 5.53,
+      "gender": "female",
+      "term": "plantarfascian"
+    },
+    {
+      "audio": "audio/audio_0164_02.wav",
+      "sentence": "Misstänker plantarfasciit; patienten beskriver typiska symtom från plantarfascian.",
+      "duration": 5.43,
+      "gender": "male",
+      "term": "plantarfascian"
+    },
+    {
+      "audio": "audio/audio_0164_03.wav",
+      "sentence": "Patienten ordineras stretchingövningar för plantarfascian samt inlägg.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "plantarfascian"
+    },
+    {
+      "audio": "audio/audio_0164_04.wav",
+      "sentence": "Hon klagar över molande smärta under foten, sannolikt relaterat till plantarfascian.",
+      "duration": 5.11,
+      "gender": "male",
+      "term": "plantarfascian"
+    },
+    {
+      "audio": "audio/audio_0164_05.wav",
+      "sentence": "Ultraljudsundersökning visar tecken på inflammation i plantarfascian.",
+      "duration": 4.18,
+      "gender": "female",
+      "term": "plantarfascian"
+    },
+    {
+      "audio": "audio/audio_0165_01.wav",
+      "sentence": "Palpationsömhet noterades distalt längs med plantarfascians fäste på calcaneus.",
+      "duration": 5.39,
+      "gender": "female",
+      "term": "plantarfascians"
+    },
+    {
+      "audio": "audio/audio_0165_02.wav",
+      "sentence": "Patienten beskriver morgonstelhet och smärta utmed plantarfascians förlopp.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "plantarfascians"
+    },
+    {
+      "audio": "audio/audio_0165_03.wav",
+      "sentence": "Röntgen visade ingen fraktur, men utesluter inte plantarfascians ruptur.",
+      "duration": 4.6,
+      "gender": "female",
+      "term": "plantarfascians"
+    },
+    {
+      "audio": "audio/audio_0165_04.wav",
+      "sentence": "Vi rekommenderar stretchingövningar för plantarfascians samt pronationsstöd.",
+      "duration": 4.74,
+      "gender": "male",
+      "term": "plantarfascians"
+    },
+    {
+      "audio": "audio/audio_0165_05.wav",
+      "sentence": "Ultraljudsundersökningen bekräftade en inflammation i plantarfascians proximala del.",
+      "duration": 4.78,
+      "gender": "female",
+      "term": "plantarfascians"
+    },
+    {
+      "audio": "audio/audio_0166_01.wav",
+      "sentence": "Vid palpation noteras en platt patella på höger knä, eventuellt kongenitalt.",
+      "duration": 5.43,
+      "gender": "female",
+      "term": "platt patella"
+    },
+    {
+      "audio": "audio/audio_0166_02.wav",
+      "sentence": "Röntgen visar en platt patella, vilket kan bidra till patientens smärta.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "platt patella"
+    },
+    {
+      "audio": "audio/audio_0166_03.wav",
+      "sentence": "Patienten beskriver en känsla av instabilitet i knät i samband med platt patella.",
+      "duration": 4.83,
+      "gender": "female",
+      "term": "platt patella"
+    },
+    {
+      "audio": "audio/audio_0166_04.wav",
+      "sentence": "Vi diskuterade möjligheten till operation för att korrigera den platta patella.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "platt patella"
+    },
+    {
+      "audio": "audio/audio_0166_05.wav",
+      "sentence": "Den platta patella verkar inte påverka knäfunktionens rörlighet nämnvärt.",
+      "duration": 4.55,
+      "gender": "female",
+      "term": "platt patella"
+    },
+    {
+      "audio": "audio/audio_0167_01.wav",
+      "sentence": "Rotatorkufftest visade positiv Hawkins, misstanke om impingement.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "positiv Hawkins"
+    },
+    {
+      "audio": "audio/audio_0167_02.wav",
+      "sentence": "Patienten beskriver smärta vid internrotation, positiv Hawkins test observerades.",
+      "duration": 4.97,
+      "gender": "male",
+      "term": "positiv Hawkins"
+    },
+    {
+      "audio": "audio/audio_0167_03.wav",
+      "sentence": "Efter sjukgymnastik rapporteras minskad smärta trots fortsatt positiv Hawkins.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "positiv Hawkins"
+    },
+    {
+      "audio": "audio/audio_0167_04.wav",
+      "sentence": "Undersökning av höger axel visar positiv Hawkins, vidare utredning planeras.",
+      "duration": 4.92,
+      "gender": "male",
+      "term": "positiv Hawkins"
+    },
+    {
+      "audio": "audio/audio_0167_05.wav",
+      "sentence": "Smärtan provoceras fram vid Hawkins test, alltså en positiv Hawkins.",
+      "duration": 4.18,
+      "gender": "female",
+      "term": "positiv Hawkins"
+    },
+    {
+      "audio": "audio/audio_0168_01.wav",
+      "sentence": "Patienten klagar över kraftig smärta i operationsområdet postop, VAS 8.",
+      "duration": 5.53,
+      "gender": "female",
+      "term": "postop"
+    },
+    {
+      "audio": "audio/audio_0168_02.wav",
+      "sentence": "Förbandet inspekterades; ingen anmärkningsvärd blödning noteras postop dag 1.",
+      "duration": 5.06,
+      "gender": "male",
+      "term": "postop"
+    },
+    {
+      "audio": "audio/audio_0168_03.wav",
+      "sentence": "Ordinerar paracetamol vid behov postop för att lindra smärtan.",
+      "duration": 3.72,
+      "gender": "female",
+      "term": "postop"
+    },
+    {
+      "audio": "audio/audio_0168_04.wav",
+      "sentence": "Patienten visar tecken på illamående, troligen relaterat till postop medicinering.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "postop"
+    },
+    {
+      "audio": "audio/audio_0168_05.wav",
+      "sentence": "Mobilisering enligt plan postop för att förebygga komplikationer.",
+      "duration": 3.81,
+      "gender": "female",
+      "term": "postop"
+    },
+    {
+      "audio": "audio/audio_0169_01.wav",
+      "sentence": "Misstänker bakteriell infektion, vi provbehandlar med antibiotika per os.",
+      "duration": 5.39,
+      "gender": "female",
+      "term": "provbehandlar"
+    },
+    {
+      "audio": "audio/audio_0169_02.wav",
+      "sentence": "Patienten har atypiska bröstsmärtor, vi provbehandlar med PPI.",
+      "duration": 4.13,
+      "gender": "male",
+      "term": "provbehandlar"
+    },
+    {
+      "audio": "audio/audio_0169_03.wav",
+      "sentence": "Eftersom utslaget inte försvinner, provbehandlar vi med kortisonsalva.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "provbehandlar"
+    },
+    {
+      "audio": "audio/audio_0169_04.wav",
+      "sentence": "Vi provbehandlar med inhalationer för att se effekt på hostan.",
+      "duration": 3.44,
+      "gender": "male",
+      "term": "provbehandlar"
+    },
+    {
+      "audio": "audio/audio_0169_05.wav",
+      "sentence": "Om patienten inte svarar på detta, provbehandlar vi inte vidare.",
+      "duration": 3.58,
+      "gender": "female",
+      "term": "provbehandlar"
+    },
+    {
+      "audio": "audio/audio_0170_01.wav",
+      "sentence": "Palpation av quadriceps visade ömhet lateralt, troligen muskelbristning.",
+      "duration": 5.25,
+      "gender": "female",
+      "term": "quadriceps"
+    },
+    {
+      "audio": "audio/audio_0170_02.wav",
+      "sentence": "Patienten upplever smärta vid kontraktion av quadriceps, vilket begränsar rörligheten.",
+      "duration": 5.39,
+      "gender": "male",
+      "term": "quadriceps"
+    },
+    {
+      "audio": "audio/audio_0170_03.wav",
+      "sentence": "Remiss till fysioterapeut för stärkande övningar av quadriceps efter operationen.",
+      "duration": 4.69,
+      "gender": "female",
+      "term": "quadriceps"
+    },
+    {
+      "audio": "audio/audio_0170_04.wav",
+      "sentence": "Kraftnedsättning i höger ben, speciellt svaghet i quadriceps muskulaturen.",
+      "duration": 5.2,
+      "gender": "male",
+      "term": "quadriceps"
+    },
+    {
+      "audio": "audio/audio_0170_05.wav",
+      "sentence": "Undersökning av quadriceps femoris avslöjade inga tecken på muskelatrofi.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "quadriceps"
+    },
+    {
+      "audio": "audio/audio_0171_01.wav",
+      "sentence": "Palpation visar svag quadricepsaktivering vid isometrisk kontraktion i höger ben.",
+      "duration": 6.04,
+      "gender": "female",
+      "term": "quadricepsaktivering"
+    },
+    {
+      "audio": "audio/audio_0171_02.wav",
+      "sentence": "Patienten upplever smärta vid försök till maximal quadricepsaktivering efter skadan.",
+      "duration": 5.2,
+      "gender": "male",
+      "term": "quadricepsaktivering"
+    },
+    {
+      "audio": "audio/audio_0171_03.wav",
+      "sentence": "Målet med rehabiliteringen är att förbättra quadricepsaktivering och knästabilitet.",
+      "duration": 4.69,
+      "gender": "female",
+      "term": "quadricepsaktivering"
+    },
+    {
+      "audio": "audio/audio_0171_04.wav",
+      "sentence": "Bristfällig quadricepsaktivering bidrar sannolikt till den instabilitet patienten upplever.",
+      "duration": 5.99,
+      "gender": "male",
+      "term": "quadricepsaktivering"
+    },
+    {
+      "audio": "audio/audio_0171_05.wav",
+      "sentence": "Biofeedback användes för att optimera quadricepsaktivering under övningarna.",
+      "duration": 4.6,
+      "gender": "female",
+      "term": "quadricepsaktivering"
+    },
+    {
+      "audio": "audio/audio_0172_01.wav",
+      "sentence": "Patienten uppvisar nedsatt quadricepsaktiverande förmåga vid knäextension.",
+      "duration": 5.15,
+      "gender": "female",
+      "term": "quadricepsaktiverande"
+    },
+    {
+      "audio": "audio/audio_0172_02.wav",
+      "sentence": "Vi ordinerar sjukgymnastik med fokus på quadricepsaktiverande övningar.",
+      "duration": 4.69,
+      "gender": "male",
+      "term": "quadricepsaktiverande"
+    },
+    {
+      "audio": "audio/audio_0172_03.wav",
+      "sentence": "Smärtan förvärras vid quadricepsaktiverande moment som trappgång.",
+      "duration": 3.81,
+      "gender": "female",
+      "term": "quadricepsaktiverande"
+    },
+    {
+      "audio": "audio/audio_0172_04.wav",
+      "sentence": "Neurologisk undersökning visade inga tecken på försämrad quadricepsaktiverande funktion.",
+      "duration": 5.34,
+      "gender": "male",
+      "term": "quadricepsaktiverande"
+    },
+    {
+      "audio": "audio/audio_0172_05.wav",
+      "sentence": "Svårigheten med quadricepsaktiverande rörelser kan bero på meniskskada.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "quadricepsaktiverande"
+    },
+    {
+      "audio": "audio/audio_0173_01.wav",
+      "sentence": "Patienten klagar över smärta i främre knäregionen, troligen förvärrad av ökad quadricepsaktivitet vid trappgång.",
+      "duration": 7.8,
+      "gender": "female",
+      "term": "quadricepsaktivitet"
+    },
+    {
+      "audio": "audio/audio_0173_02.wav",
+      "sentence": "Vid undersökning noteras en tydlig svaghet i quadricepsaktivitet vid maximal isometrisk kontraktion, jämfört med kontralaterala benet.",
+      "duration": 10.31,
+      "gender": "male",
+      "term": "quadricepsaktivitet"
+    },
+    {
+      "audio": "audio/audio_0173_03.wav",
+      "sentence": "Behandlingen inkluderar initialt isometriska övningar för att stärka quadriceps, med gradvis ökning av quadricepsaktivitet under belastning.",
+      "duration": 8.78,
+      "gender": "female",
+      "term": "quadricepsaktivitet"
+    },
+    {
+      "audio": "audio/audio_0173_04.wav",
+      "sentence": "Diagnosen ställs som patellofemoralt smärtsyndrom, sannolikt relaterat till en obalans mellan quadricepsaktivitet och hamstringsmuskulaturen.",
+      "duration": 10.17,
+      "gender": "male",
+      "term": "quadricepsaktivitet"
+    },
+    {
+      "audio": "audio/audio_0173_05.wav",
+      "sentence": "Uppföljningen visar en förbättring i patientens smärtnivå och ökad quadricepsaktivitet, men fortsatt rehab rekommenderas för att optimera funktionen.",
+      "duration": 8.96,
+      "gender": "female",
+      "term": "quadricepsaktivitet"
+    },
+    {
+      "audio": "audio/audio_0174_01.wav",
+      "sentence": "Patienten uppvisar tydlig quadricepsatrofi på vänster ben, vilket försvårar gång.",
+      "duration": 5.48,
+      "gender": "female",
+      "term": "quadricepsatrofi"
+    },
+    {
+      "audio": "audio/audio_0174_02.wav",
+      "sentence": "Vi noterar måttlig quadricepsatrofi bilateralt, troligen sekundärt till immobilisering.",
+      "duration": 5.99,
+      "gender": "male",
+      "term": "quadricepsatrofi"
+    },
+    {
+      "audio": "audio/audio_0174_03.wav",
+      "sentence": "Behandlingen inkluderar fysioterapi för att motverka quadricepsatrofi och förbättra rörligheten.",
+      "duration": 5.9,
+      "gender": "female",
+      "term": "quadricepsatrofi"
+    },
+    {
+      "audio": "audio/audio_0174_04.wav",
+      "sentence": "MR-undersökningen bekräftar quadricepsatrofi och utesluter andra underliggande patologier.",
+      "duration": 6.46,
+      "gender": "male",
+      "term": "quadricepsatrofi"
+    },
+    {
+      "audio": "audio/audio_0174_05.wav",
+      "sentence": "Efter operationen är quadricepsatrofi en förväntad följd, rehabilitering är essentiell.",
+      "duration": 5.11,
+      "gender": "female",
+      "term": "quadricepsatrofi"
+    },
+    {
+      "audio": "audio/audio_0175_01.wav",
+      "sentence": "Patienten uppvisar god styrka i quadriceps bra vid manuell muskeltestning.",
+      "duration": 5.06,
+      "gender": "female",
+      "term": "quadriceps bra"
+    },
+    {
+      "audio": "audio/audio_0175_02.wav",
+      "sentence": "Smärta vid palpation lateralt om patella, quadriceps bra men svagare på höger sida.",
+      "duration": 5.85,
+      "gender": "male",
+      "term": "quadriceps bra"
+    },
+    {
+      "audio": "audio/audio_0175_03.wav",
+      "sentence": "Rehabiliteringen fokuserar på att stärka quadriceps bra efter meniskoperationen.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "quadriceps bra"
+    },
+    {
+      "audio": "audio/audio_0175_04.wav",
+      "sentence": "Klagar över instabilitet i knäleden, trots relativt bra quadriceps bra funktion.",
+      "duration": 5.29,
+      "gender": "male",
+      "term": "quadriceps bra"
+    },
+    {
+      "audio": "audio/audio_0175_05.wav",
+      "sentence": "Diagnosen fastställdes genom MR, utesluter allvarlig skada trots svag quadriceps bra.",
+      "duration": 5.71,
+      "gender": "female",
+      "term": "quadriceps bra"
+    },
+    {
+      "audio": "audio/audio_0176_01.wav",
+      "sentence": "Patienten klagar över smärta i främre låret, misstänkt quadricepsbelastning vid löpning.",
+      "duration": 5.94,
+      "gender": "female",
+      "term": "quadricepsbelastning"
+    },
+    {
+      "audio": "audio/audio_0176_02.wav",
+      "sentence": "Vid undersökning palperas en tydlig ömhet över rectus femoris, vilket stärker misstanken om en quadricepsbelastning.",
+      "duration": 7.57,
+      "gender": "male",
+      "term": "quadricepsbelastning"
+    },
+    {
+      "audio": "audio/audio_0176_03.wav",
+      "sentence": "Behandlingen inkluderar initialt vila, is och kompression för att minska inflammationen vid quadricepsbelastningen.",
+      "duration": 6.97,
+      "gender": "female",
+      "term": "quadricepsbelastning"
+    },
+    {
+      "audio": "audio/audio_0176_04.wav",
+      "sentence": "Diagnosen är lindrig quadricepsbelastning grad 1, med rekommendation om fysioterapi för återgång till aktivitet.",
+      "duration": 7.38,
+      "gender": "male",
+      "term": "quadricepsbelastning"
+    },
+    {
+      "audio": "audio/audio_0176_05.wav",
+      "sentence": "Återbesök planeras om två veckor för att utvärdera förbättringen av quadricepsbelastningen och anpassa träningsprogrammet.",
+      "duration": 7.43,
+      "gender": "female",
+      "term": "quadricepsbelastning"
+    },
+    {
+      "audio": "audio/audio_0177_01.wav",
+      "sentence": "Patienten klagar över smärta vid belastning, nedsatt quadricepsfunktion misstänks.",
+      "duration": 5.39,
+      "gender": "female",
+      "term": "quadricepsfunktion"
+    },
+    {
+      "audio": "audio/audio_0177_02.wav",
+      "sentence": "Vi bedömer quadricepsfunktion genom manuell muskeltestning och goniometri.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "quadricepsfunktion"
+    },
+    {
+      "audio": "audio/audio_0177_03.wav",
+      "sentence": "Rehabiliteringen fokuserar på att återställa full quadricepsfunktion efter operationen.",
+      "duration": 5.06,
+      "gender": "female",
+      "term": "quadricepsfunktion"
+    },
+    {
+      "audio": "audio/audio_0177_04.wav",
+      "sentence": "Vid undersökning noteras tydlig svaghet i höger ben, reducerad quadricepsfunktion.",
+      "duration": 5.57,
+      "gender": "male",
+      "term": "quadricepsfunktion"
+    },
+    {
+      "audio": "audio/audio_0177_05.wav",
+      "sentence": "Fortsatt utredning krävs för att fastställa orsaken till nedsatt quadricepsfunktion.",
+      "duration": 4.78,
+      "gender": "female",
+      "term": "quadricepsfunktion"
+    },
+    {
+      "audio": "audio/audio_0178_01.wav",
+      "sentence": "Patienten klagar på smärta efter rekonstruktion med quadricepsgraft.",
+      "duration": 4.6,
+      "gender": "female",
+      "term": "quadricepsgraft"
+    },
+    {
+      "audio": "audio/audio_0178_02.wav",
+      "sentence": "Vi bedömer quadricepsgraft som ett lämpligt alternativ för främre korsbandsskada.",
+      "duration": 4.88,
+      "gender": "male",
+      "term": "quadricepsgraft"
+    },
+    {
+      "audio": "audio/audio_0178_03.wav",
+      "sentence": "Artrofibros har utvecklats kring området för quadricepsgraft.",
+      "duration": 3.53,
+      "gender": "female",
+      "term": "quadricepsgraft"
+    },
+    {
+      "audio": "audio/audio_0178_04.wav",
+      "sentence": "Vid undersökning noteras god stabilitet i knäleden efter quadricepsgraft.",
+      "duration": 5.11,
+      "gender": "male",
+      "term": "quadricepsgraft"
+    },
+    {
+      "audio": "audio/audio_0178_05.wav",
+      "sentence": "Genomförd artroskopisk revision av felplacerad quadricepsgraft för två år sedan.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "quadricepsgraft"
+    },
+    {
+      "audio": "audio/audio_0179_01.wav",
+      "sentence": "Patienten uppvisar nedsatt quadricepskontroll vid stående belastning.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "quadricepskontroll"
+    },
+    {
+      "audio": "audio/audio_0179_02.wav",
+      "sentence": "Svag quadricepskontroll kan vara bidragande orsak till knäinstabiliteten.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "quadricepskontroll"
+    },
+    {
+      "audio": "audio/audio_0179_03.wav",
+      "sentence": "Målet med sjukgymnastiken är förbättrad quadricepskontroll och balans.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "quadricepskontroll"
+    },
+    {
+      "audio": "audio/audio_0179_04.wav",
+      "sentence": "Hon klagar över smärta och bristande quadricepskontroll vid trappgång.",
+      "duration": 4.09,
+      "gender": "male",
+      "term": "quadricepskontroll"
+    },
+    {
+      "audio": "audio/audio_0179_05.wav",
+      "sentence": "Efter operationen är quadricepskontrollen fortfarande markant reducerad.",
+      "duration": 4.41,
+      "gender": "female",
+      "term": "quadricepskontroll"
+    },
+    {
+      "audio": "audio/audio_0180_01.wav",
+      "sentence": "Palpation av quadricepsmuskulatur framkallar smärta, misstanke om muskelbristning.",
+      "duration": 5.76,
+      "gender": "female",
+      "term": "quadricepsmuskulatur"
+    },
+    {
+      "audio": "audio/audio_0180_02.wav",
+      "sentence": "Patienten klagar över svaghet i vänster ben, speciellt quadricepsmuskulatur.",
+      "duration": 5.25,
+      "gender": "male",
+      "term": "quadricepsmuskulatur"
+    },
+    {
+      "audio": "audio/audio_0180_03.wav",
+      "sentence": "Rehabiliteringen fokuserar på att stärka quadricepsmuskulatur efter operationen.",
+      "duration": 4.74,
+      "gender": "female",
+      "term": "quadricepsmuskulatur"
+    },
+    {
+      "audio": "audio/audio_0180_04.wav",
+      "sentence": "Atrofi i quadricepsmuskulatur observerades, troligen sekundärt till inaktivitet.",
+      "duration": 5.39,
+      "gender": "male",
+      "term": "quadricepsmuskulatur"
+    },
+    {
+      "audio": "audio/audio_0180_05.wav",
+      "sentence": "Neurologisk undersökning visar normal funktion i quadricepsmuskulatur bilateralt.",
+      "duration": 5.15,
+      "gender": "female",
+      "term": "quadricepsmuskulatur"
+    },
+    {
+      "audio": "audio/audio_0181_01.wav",
+      "sentence": "Palpation av quadricepsmuskulaturen visade diffus ömhet lateralt på höger lår.",
+      "duration": 5.62,
+      "gender": "female",
+      "term": "quadricepsmuskulaturen"
+    },
+    {
+      "audio": "audio/audio_0181_02.wav",
+      "sentence": "Patienten beskriver smärta vid belastning, troligen orsakad av överansträngning av quadricepsmuskulaturen.",
+      "duration": 6.83,
+      "gender": "male",
+      "term": "quadricepsmuskulaturen"
+    },
+    {
+      "audio": "audio/audio_0181_03.wav",
+      "sentence": "Rehabiliteringen fokuserar på att stärka quadricepsmuskulaturen och hamstringsmuskulaturen.",
+      "duration": 5.57,
+      "gender": "female",
+      "term": "quadricepsmuskulaturen"
+    },
+    {
+      "audio": "audio/audio_0181_04.wav",
+      "sentence": "Vi bedömer att patientens instabilitet i knäleden delvis beror på svag quadricepsmuskulatur.",
+      "duration": 6.46,
+      "gender": "male",
+      "term": "quadricepsmuskulaturen"
+    },
+    {
+      "audio": "audio/audio_0181_05.wav",
+      "sentence": "Neurologisk undersökning visade normal innervation av quadricepsmuskulaturen bilateralt.",
+      "duration": 5.48,
+      "gender": "female",
+      "term": "quadricepsmuskulaturen"
+    },
+    {
+      "audio": "audio/audio_0182_01.wav",
+      "sentence": "Vid palpation framkallas smärta proximalt om patella, misstanke om quadricepsruptur.",
+      "duration": 5.8,
+      "gender": "female",
+      "term": "quadricepsruptur"
+    },
+    {
+      "audio": "audio/audio_0182_02.wav",
+      "sentence": "MR-undersökningen bekräftar en total quadricepsruptur på höger sida.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "quadricepsruptur"
+    },
+    {
+      "audio": "audio/audio_0182_03.wav",
+      "sentence": "Patienten remitteras till ortopeden för bedömning av eventuell operation av quadricepsruptur.",
+      "duration": 5.9,
+      "gender": "female",
+      "term": "quadricepsruptur"
+    },
+    {
+      "audio": "audio/audio_0182_04.wav",
+      "sentence": "Smärta och oförmåga att extendera knäet tyder starkt på en quadricepsruptur.",
+      "duration": 5.06,
+      "gender": "male",
+      "term": "quadricepsruptur"
+    },
+    {
+      "audio": "audio/audio_0182_05.wav",
+      "sentence": "Postoperativt följs patienten upp med fysioterapi efter sin quadricepsruptur.",
+      "duration": 4.69,
+      "gender": "female",
+      "term": "quadricepsruptur"
+    },
+    {
+      "audio": "audio/audio_0183_01.wav",
+      "sentence": "Palpationsömhet noteras distalt kring quadricepssenan vid knäextension.",
+      "duration": 5.11,
+      "gender": "female",
+      "term": "quadricepssenan"
+    },
+    {
+      "audio": "audio/audio_0183_02.wav",
+      "sentence": "Misstanke om partiell ruptur av quadricepssenan efter fallet.",
+      "duration": 3.62,
+      "gender": "male",
+      "term": "quadricepssenan"
+    },
+    {
+      "audio": "audio/audio_0183_03.wav",
+      "sentence": "Patienten informeras om rehabilitering för att stärka quadricepssenan.",
+      "duration": 4.09,
+      "gender": "female",
+      "term": "quadricepssenan"
+    },
+    {
+      "audio": "audio/audio_0183_04.wav",
+      "sentence": "Smärta lokaliserad till quadricepssenan förvärras vid belastning.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "quadricepssenan"
+    },
+    {
+      "audio": "audio/audio_0183_05.wav",
+      "sentence": "Ultraljud visar inflammation i quadricepssenan, troligen tendinit.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "quadricepssenan"
+    },
+    {
+      "audio": "audio/audio_0184_01.wav",
+      "sentence": "Patienten uppvisar nedsatt quadricepsstyrka i höger ben vid motståndstest.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "quadricepsstyrka"
+    },
+    {
+      "audio": "audio/audio_0184_02.wav",
+      "sentence": "Vi remitterar till fysioterapi för att förbättra quadricepsstyrka och balans.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "quadricepsstyrka"
+    },
+    {
+      "audio": "audio/audio_0184_03.wav",
+      "sentence": "Smärtan i knäleden korrelerar med den minskade quadricepsstyrkan.",
+      "duration": 3.76,
+      "gender": "female",
+      "term": "quadricepsstyrka"
+    },
+    {
+      "audio": "audio/audio_0184_04.wav",
+      "sentence": "Patienten klagar över svaghet i benet, relaterat till sämre quadricepsstyrka.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "quadricepsstyrka"
+    },
+    {
+      "audio": "audio/audio_0184_05.wav",
+      "sentence": "Postoperativt är målet att återfå full quadricepsstyrka snarast möjligt.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "quadricepsstyrka"
+    },
+    {
+      "audio": "audio/audio_0185_01.wav",
+      "sentence": "Palpation av knäleden avslöjade en tydlig quadricepsspänning, troligen reaktiv.",
+      "duration": 6.44,
+      "gender": "female",
+      "term": "quadricepsspänning"
+    },
+    {
+      "audio": "audio/audio_0185_02.wav",
+      "sentence": "Patienten klagar över smärta och quadricepsspänning efter vridning av knät.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "quadricepsspänning"
+    },
+    {
+      "audio": "audio/audio_0185_03.wav",
+      "sentence": "Behandlingen inkluderar is och försiktig töjning för att minska quadricepsspänning.",
+      "duration": 4.69,
+      "gender": "male",
+      "term": "quadricepsspänning"
+    },
+    {
+      "audio": "audio/audio_0185_04.wav",
+      "sentence": "Vidare undersökning krävs för att fastställa orsaken till ökad quadricepsspänning.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "quadricepsspänning"
+    },
+    {
+      "audio": "audio/audio_0185_05.wav",
+      "sentence": "Noterade en bilateral quadricepsspänning vid aktiv knäextension under testning.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "quadricepsspänning"
+    },
+    {
+      "audio": "audio/audio_0186_01.wav",
+      "sentence": "Patienten ordineras daglig quadricepsträning för att stärka knäleden efter operationen.",
+      "duration": 5.11,
+      "gender": "female",
+      "term": "quadricepsträning"
+    },
+    {
+      "audio": "audio/audio_0186_02.wav",
+      "sentence": "Smärta vid palpation av quadricepsfästet; påbörjar försiktig quadricepsträning.",
+      "duration": 5.67,
+      "gender": "female",
+      "term": "quadricepsträning"
+    },
+    {
+      "audio": "audio/audio_0186_03.wav",
+      "sentence": "Svaghet i vänster ben, behöver intensivare quadricepsträning och fysioterapi.",
+      "duration": 5.15,
+      "gender": "male",
+      "term": "quadricepsträning"
+    },
+    {
+      "audio": "audio/audio_0186_04.wav",
+      "sentence": "Efter meniskektomi är quadricepsträning essentiell för återfå full funktion.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "quadricepsträning"
+    },
+    {
+      "audio": "audio/audio_0186_05.wav",
+      "sentence": "Utvärderar patientens förmåga att utföra quadricepsträning korrekt och säkert.",
+      "duration": 4.74,
+      "gender": "male",
+      "term": "quadricepsträning"
+    },
+    {
+      "audio": "audio/audio_0187_01.wav",
+      "sentence": "Mätning av quadricepsvolym utfördes bilateralt med DXA-scanning.",
+      "duration": 4.23,
+      "gender": "female",
+      "term": "quadricepsvolym"
+    },
+    {
+      "audio": "audio/audio_0187_02.wav",
+      "sentence": "Patienten uppvisar tydlig asymmetri i quadricepsvolym vänster jämfört med höger.",
+      "duration": 5.48,
+      "gender": "female",
+      "term": "quadricepsvolym"
+    },
+    {
+      "audio": "audio/audio_0187_03.wav",
+      "sentence": "Låg quadricepsvolym kan vara en bidragande faktor till knäsmärtan.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "quadricepsvolym"
+    },
+    {
+      "audio": "audio/audio_0187_04.wav",
+      "sentence": "Rehabiliteringen fokuserar på att öka quadricepsvolym och styrka.",
+      "duration": 3.95,
+      "gender": "female",
+      "term": "quadricepsvolym"
+    },
+    {
+      "audio": "audio/audio_0187_05.wav",
+      "sentence": "Efter operationen noterades en minskning av patientens quadricepsvolym.",
+      "duration": 4.5,
+      "gender": "male",
+      "term": "quadricepsvolym"
+    },
+    {
+      "audio": "audio/audio_0188_01.wav",
+      "sentence": "Vid palpation framkommer tydlig ömhet över quadratus lumborum på vänster sida, vilket indikerar muskulär smärta.",
+      "duration": 6.83,
+      "gender": "female",
+      "term": "quadratus lomborum"
+    },
+    {
+      "audio": "audio/audio_0188_02.wav",
+      "sentence": "Patienten beskriver en huggande smärta i ländryggen, möjligen relaterad till quadratus lumborum och förvärrad vid rotation.",
+      "duration": 8.59,
+      "gender": "female",
+      "term": "quadratus lomborum"
+    },
+    {
+      "audio": "audio/audio_0188_03.wav",
+      "sentence": "Vi ordinerar sjukgymnastik med fokus på stretching och stärkande övningar för quadratus lumborum och kringliggande muskulatur.",
+      "duration": 7.76,
+      "gender": "male",
+      "term": "quadratus lomborum"
+    },
+    {
+      "audio": "audio/audio_0188_04.wav",
+      "sentence": "Differentialdiagnostiskt bör man överväga engagemang av quadratus lumborum vid ensidig ländryggssmärta med utstrålning mot höften.",
+      "duration": 8.13,
+      "gender": "female",
+      "term": "quadratus lomborum"
+    },
+    {
+      "audio": "audio/audio_0188_05.wav",
+      "sentence": "Återbesök om två veckor för uppföljning av smärtlindring och funktion i quadratus lumborum efter insatt behandling.",
+      "duration": 7.11,
+      "gender": "male",
+      "term": "quadratus lomborum"
+    },
+    {
+      "audio": "audio/audio_0189_01.wav",
+      "sentence": "Patienten remitteras till fysioterapeut för fortsatt rehab efter operationen.",
+      "duration": 4.32,
+      "gender": "female",
+      "term": "rehab"
+    },
+    {
+      "audio": "audio/audio_0189_02.wav",
+      "sentence": "Efter sin stroke behöver patienten intensiv rehab för att återfå funktion.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "rehab"
+    },
+    {
+      "audio": "audio/audio_0189_03.wav",
+      "sentence": "Hon klagar över smärta som förvärras under sin rehab träning.",
+      "duration": 3.2,
+      "gender": "male",
+      "term": "rehab"
+    },
+    {
+      "audio": "audio/audio_0189_04.wav",
+      "sentence": "Vi diskuterade olika alternativ för hennes postoperativa rehab.",
+      "duration": 3.9,
+      "gender": "female",
+      "term": "rehab"
+    },
+    {
+      "audio": "audio/audio_0189_05.wav",
+      "sentence": "Bedömning av patientens förmåga att delta i rehab genomfördes.",
+      "duration": 3.67,
+      "gender": "male",
+      "term": "rehab"
+    },
+    {
+      "audio": "audio/audio_0190_01.wav",
+      "sentence": "Patienten remitteras till rehabcentrum för fortsatt multimodal rehabilitering.",
+      "duration": 4.69,
+      "gender": "female",
+      "term": "rehabcentrum"
+    },
+    {
+      "audio": "audio/audio_0190_02.wav",
+      "sentence": "Planen inkluderar ett treveckorsprogram på ett specialiserat rehabcentrum.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "rehabcentrum"
+    },
+    {
+      "audio": "audio/audio_0190_03.wav",
+      "sentence": "Funktionsnedsättningen motiverar en utvärdering på rehabcentrum.",
+      "duration": 3.81,
+      "gender": "male",
+      "term": "rehabcentrum"
+    },
+    {
+      "audio": "audio/audio_0190_04.wav",
+      "sentence": "Smärtproblematiken kvarstår trots vistelse på rehabcentrum.",
+      "duration": 3.44,
+      "gender": "female",
+      "term": "rehabcentrum"
+    },
+    {
+      "audio": "audio/audio_0190_05.wav",
+      "sentence": "Efter operationen rekommenderas rehabilitering via rehabcentrum.",
+      "duration": 3.81,
+      "gender": "male",
+      "term": "rehabcentrum"
+    },
+    {
+      "audio": "audio/audio_0191_01.wav",
+      "sentence": "Patienten uppger ökad smärta efter senaste rehabpasset.",
+      "duration": 3.39,
+      "gender": "female",
+      "term": "rehabpasset"
+    },
+    {
+      "audio": "audio/audio_0191_02.wav",
+      "sentence": "Vi justerar belastningen i rehabpasset för att minska risken.",
+      "duration": 3.81,
+      "gender": "female",
+      "term": "rehabpasset"
+    },
+    {
+      "audio": "audio/audio_0191_03.wav",
+      "sentence": "Genomfört rehabpasset enligt plan utan några komplikationer.",
+      "duration": 3.48,
+      "gender": "male",
+      "term": "rehabpasset"
+    },
+    {
+      "audio": "audio/audio_0191_04.wav",
+      "sentence": "Rehabpasset syftar till att förbättra rörligheten i axelleden.",
+      "duration": 3.67,
+      "gender": "female",
+      "term": "rehabpasset"
+    },
+    {
+      "audio": "audio/audio_0191_05.wav",
+      "sentence": "Förbättrad funktion observerades efter genomfört rehabpasset.",
+      "duration": 3.48,
+      "gender": "male",
+      "term": "rehabpasset"
+    },
+    {
+      "audio": "audio/audio_0192_01.wav",
+      "sentence": "Patienten remitteras till ett individanpassat rehabprogram för axelskadan.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "rehabprogram"
+    },
+    {
+      "audio": "audio/audio_0192_02.wav",
+      "sentence": "Smärtan kvarstår trots genomfört rehabprogram, ytterligare utredning planeras.",
+      "duration": 5.53,
+      "gender": "female",
+      "term": "rehabprogram"
+    },
+    {
+      "audio": "audio/audio_0192_03.wav",
+      "sentence": "Vi diskuterade vikten av ett strukturerat rehabprogram efter operationen.",
+      "duration": 4.5,
+      "gender": "male",
+      "term": "rehabprogram"
+    },
+    {
+      "audio": "audio/audio_0192_04.wav",
+      "sentence": "Funktionsnedsättningen bedöms kunna förbättras med ett intensivt rehabprogram.",
+      "duration": 4.32,
+      "gender": "female",
+      "term": "rehabprogram"
+    },
+    {
+      "audio": "audio/audio_0192_05.wav",
+      "sentence": "Patienten uppvisar god följsamhet till det ordinerade rehabprogram.",
+      "duration": 4.41,
+      "gender": "male",
+      "term": "rehabprogram"
+    },
+    {
+      "audio": "audio/audio_0193_01.wav",
+      "sentence": "Patienten remitteras till rehabprogramet för fortsatt rehabilitering av axeln.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "rehabprogramet"
+    },
+    {
+      "audio": "audio/audio_0193_02.wav",
+      "sentence": "Vi diskuterade målen med rehabprogramet och patientens förväntningar.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "rehabprogramet"
+    },
+    {
+      "audio": "audio/audio_0193_03.wav",
+      "sentence": "Smärtan minskade signifikant efter tre veckor i rehabprogramet.",
+      "duration": 3.85,
+      "gender": "male",
+      "term": "rehabprogramet"
+    },
+    {
+      "audio": "audio/audio_0193_04.wav",
+      "sentence": "Bedömning inför start i rehabprogramet visar god motivation.",
+      "duration": 3.39,
+      "gender": "female",
+      "term": "rehabprogramet"
+    },
+    {
+      "audio": "audio/audio_0193_05.wav",
+      "sentence": "Neurologen rekommenderar ett intensivt rehabprogramet efter strokeinsjuknandet.",
+      "duration": 4.88,
+      "gender": "male",
+      "term": "rehabprogramet"
+    },
+    {
+      "audio": "audio/audio_0194_01.wav",
+      "sentence": "Patienten remitteras till fysioterapeut för strukturerad rehabträning efter operationen.",
+      "duration": 5.2,
+      "gender": "female",
+      "term": "rehabträning"
+    },
+    {
+      "audio": "audio/audio_0194_02.wav",
+      "sentence": "Smärtan minskar successivt under pågående rehabträning, vilket är positivt.",
+      "duration": 5.25,
+      "gender": "female",
+      "term": "rehabträning"
+    },
+    {
+      "audio": "audio/audio_0194_03.wav",
+      "sentence": "Vi diskuterade vikten av regelbunden rehabträning för att optimera funktionen.",
+      "duration": 4.92,
+      "gender": "male",
+      "term": "rehabträning"
+    },
+    {
+      "audio": "audio/audio_0194_04.wav",
+      "sentence": "Funktionen i axeln bedöms förbättras med fortsatt rehabträning.",
+      "duration": 3.53,
+      "gender": "female",
+      "term": "rehabträning"
+    },
+    {
+      "audio": "audio/audio_0194_05.wav",
+      "sentence": "Patienten upplever trötthet efter rehabträning, vilket är förväntat.",
+      "duration": 4.18,
+      "gender": "male",
+      "term": "rehabträning"
+    },
+    {
+      "audio": "audio/audio_0195_01.wav",
+      "sentence": "Patienten instruerades i specifika rehabövningar för rotatorcuffen.",
+      "duration": 4.13,
+      "gender": "female",
+      "term": "rehabövningar"
+    },
+    {
+      "audio": "audio/audio_0195_02.wav",
+      "sentence": "Smärtan minskar vid regelbunden utförande av rehabövningar.",
+      "duration": 3.99,
+      "gender": "female",
+      "term": "rehabövningar"
+    },
+    {
+      "audio": "audio/audio_0195_03.wav",
+      "sentence": "Funktionen i knäleden bedöms efter genomförda rehabövningar.",
+      "duration": 3.81,
+      "gender": "male",
+      "term": "rehabövningar"
+    },
+    {
+      "audio": "audio/audio_0195_04.wav",
+      "sentence": "Ordinerar rehabövningar för att förbättra rörligheten efter frakturen.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "rehabövningar"
+    },
+    {
+      "audio": "audio/audio_0195_05.wav",
+      "sentence": "Patienten har svårt att utföra rehabövningar på grund av smärta.",
+      "duration": 3.95,
+      "gender": "male",
+      "term": "rehabövningar"
+    },
+    {
+      "audio": "audio/audio_0196_01.wav",
+      "sentence": "Palpation av buken avslöjade lätt randömhet i nedre högra kvadranten.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "randömhet"
+    },
+    {
+      "audio": "audio/audio_0196_02.wav",
+      "sentence": "Patienten beskriver återkommande episoder av buksmärta och randömhet.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "randömhet"
+    },
+    {
+      "audio": "audio/audio_0196_03.wav",
+      "sentence": "Vid rektalpalpation noterades randömhet, vilket föranleder ytterligare utredning.",
+      "duration": 4.69,
+      "gender": "male",
+      "term": "randömhet"
+    },
+    {
+      "audio": "audio/audio_0196_04.wav",
+      "sentence": "Differentialdiagnosen inkluderar appendicit, baserat på smärta och randömhet.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "randömhet"
+    },
+    {
+      "audio": "audio/audio_0196_05.wav",
+      "sentence": "Efter antibiotikabehandling rapporterar patienten minskad smärta och randömhet.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "randömhet"
+    },
+    {
+      "audio": "audio/audio_0197_01.wav",
+      "sentence": "Patienten beskriver smärta retropattelärt vid knäböjning och trappgång.",
+      "duration": 4.04,
+      "gender": "female",
+      "term": "retropattelärt"
+    },
+    {
+      "audio": "audio/audio_0197_02.wav",
+      "sentence": "Vid palpation noteras lätt krepitation retropattelärt i höger knä.",
+      "duration": 4.6,
+      "gender": "female",
+      "term": "retropattelärt"
+    },
+    {
+      "audio": "audio/audio_0197_03.wav",
+      "sentence": "MR-bilden visar broskskada retropattelärt, grad II enligt Outerbridge.",
+      "duration": 5.06,
+      "gender": "male",
+      "term": "retropattelärt"
+    },
+    {
+      "audio": "audio/audio_0197_04.wav",
+      "sentence": "Vi rekommenderar sjukgymnastik med fokus på att stärka muskulaturen retropattelärt.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "retropattelärt"
+    },
+    {
+      "audio": "audio/audio_0197_05.wav",
+      "sentence": "Injektion av hyaluronsyra övervägs för att minska friktionen retropattelärt.",
+      "duration": 5.11,
+      "gender": "male",
+      "term": "retropattelärt"
+    },
+    {
+      "audio": "audio/audio_0198_01.wav",
+      "sentence": "Smärta vid abduktion tyder på engagemang av rotatorkuff.",
+      "duration": 3.2,
+      "gender": "female",
+      "term": "rotatorkuff"
+    },
+    {
+      "audio": "audio/audio_0198_02.wav",
+      "sentence": "MR visar en fullständig ruptur av supraspinatus i rotatorkuff.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "rotatorkuff"
+    },
+    {
+      "audio": "audio/audio_0198_03.wav",
+      "sentence": "Patienten remitteras till fysioterapi för rehabilitering av rotatorkuff.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "rotatorkuff"
+    },
+    {
+      "audio": "audio/audio_0198_04.wav",
+      "sentence": "Vid palpation noteras ömhet över fästet för rotatorkuff.",
+      "duration": 3.44,
+      "gender": "female",
+      "term": "rotatorkuff"
+    },
+    {
+      "audio": "audio/audio_0198_05.wav",
+      "sentence": "Infiltration med kortison övervägs vid kronisk inflammation i rotatorkuff.",
+      "duration": 4.46,
+      "gender": "male",
+      "term": "rotatorkuff"
+    },
+    {
+      "audio": "audio/audio_0199_01.wav",
+      "sentence": "Smärta vid abduktion tyder på engagemang av rotatorkuffen.",
+      "duration": 3.58,
+      "gender": "female",
+      "term": "rotatorkuffen"
+    },
+    {
+      "audio": "audio/audio_0199_02.wav",
+      "sentence": "MRT visar en fulltjockleksruptur i supraspinatus senan, del av rotatorkuffen.",
+      "duration": 5.9,
+      "gender": "female",
+      "term": "rotatorkuffen"
+    },
+    {
+      "audio": "audio/audio_0199_03.wav",
+      "sentence": "Patienten beskriver ihållande nattlig smärta relaterad till rotatorkuffen.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "rotatorkuffen"
+    },
+    {
+      "audio": "audio/audio_0199_04.wav",
+      "sentence": "Vi initierar fysioterapi med fokus på att stärka rotatorkuffen.",
+      "duration": 3.81,
+      "gender": "female",
+      "term": "rotatorkuffen"
+    },
+    {
+      "audio": "audio/audio_0199_05.wav",
+      "sentence": "Vid undersökning noteras positivt smärtsamt arc-test, misstänkt rotatorkuffen patologi.",
+      "duration": 6.04,
+      "gender": "male",
+      "term": "rotatorkuffen"
+    },
+    {
+      "audio": "audio/audio_0200_01.wav",
+      "sentence": "Patienten klagar över nedsatt rörlighet i vänster axelled sedan fallet.",
+      "duration": 4.23,
+      "gender": "female",
+      "term": "rörlighet"
+    },
+    {
+      "audio": "audio/audio_0200_02.wav",
+      "sentence": "Vi bedömer patientens rörlighet i nacken som adekvat för åldern.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "rörlighet"
+    },
+    {
+      "audio": "audio/audio_0200_03.wav",
+      "sentence": "Behandlingen syftar till att förbättra rörlighet och minska smärta.",
+      "duration": 3.85,
+      "gender": "male",
+      "term": "rörlighet"
+    },
+    {
+      "audio": "audio/audio_0200_04.wav",
+      "sentence": "Omsorgsfull bedömning av rörlighet i samtliga leder är viktig.",
+      "duration": 3.53,
+      "gender": "female",
+      "term": "rörlighet"
+    },
+    {
+      "audio": "audio/audio_0200_05.wav",
+      "sentence": "Den minskade rörligheten kan tyda på begynnande artros.",
+      "duration": 3.07,
+      "gender": "male",
+      "term": "rörlighet"
+    },
+    {
+      "audio": "audio/audio_0201_01.wav",
+      "sentence": "Patienten uppvisar palpationsömhet distalt om tuberositas tibiae, misstänker schlatter.",
+      "duration": 5.48,
+      "gender": "female",
+      "term": "schlatter"
+    },
+    {
+      "audio": "audio/audio_0201_02.wav",
+      "sentence": "Röntgen visade inga frakturer, men tecken på begynnande schlatter noteras.",
+      "duration": 5.29,
+      "gender": "female",
+      "term": "schlatter"
+    },
+    {
+      "audio": "audio/audio_0201_03.wav",
+      "sentence": "Ordinerar smärtstillande och fysioterapi för att lindra schlatter-relaterad smärta.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "schlatter"
+    },
+    {
+      "audio": "audio/audio_0201_04.wav",
+      "sentence": "Patienten klagar över knäsmärta vid aktivitet, troligen schlatter.",
+      "duration": 4.09,
+      "gender": "female",
+      "term": "schlatter"
+    },
+    {
+      "audio": "audio/audio_0201_05.wav",
+      "sentence": "Information given om vikten av vila vid schlatter och undvika överbelastning.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "schlatter"
+    },
+    {
+      "audio": "audio/audio_0202_01.wav",
+      "sentence": "Patienten uppvisar tydlig palpationsömhet över tuberositas tibiae, misstänker schlatterknä.",
+      "duration": 5.76,
+      "gender": "female",
+      "term": "schlatterknä"
+    },
+    {
+      "audio": "audio/audio_0202_02.wav",
+      "sentence": "Röntgen visar inga frakturer, men bekräftar diagnosen schlatterknä.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "schlatterknä"
+    },
+    {
+      "audio": "audio/audio_0202_03.wav",
+      "sentence": "Rekommenderar fysioterapi och smärtstillande vid behov för schlatterknä.",
+      "duration": 4.09,
+      "gender": "male",
+      "term": "schlatterknä"
+    },
+    {
+      "audio": "audio/audio_0202_04.wav",
+      "sentence": "Smärtan vid schlatterknä förvärras vid fysisk ansträngning.",
+      "duration": 3.2,
+      "gender": "female",
+      "term": "schlatterknä"
+    },
+    {
+      "audio": "audio/audio_0202_05.wav",
+      "sentence": "Status: Ingen svullnad eller rodnad noteras kring schlatterknä.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "schlatterknä"
+    },
+    {
+      "audio": "audio/audio_0203_01.wav",
+      "sentence": "Patienten uppvisar tydliga tecken på bilaterala schlatterknän vid palpation.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "schlatterknän"
+    },
+    {
+      "audio": "audio/audio_0203_02.wav",
+      "sentence": "Diagnosen fastställdes som schlatterknän, med betoning på smärtlindring.",
+      "duration": 5.25,
+      "gender": "female",
+      "term": "schlatterknän"
+    },
+    {
+      "audio": "audio/audio_0203_03.wav",
+      "sentence": "Vi rekommenderar fysioterapi för att stärka muskulaturen kring schlatterknän.",
+      "duration": 4.88,
+      "gender": "male",
+      "term": "schlatterknän"
+    },
+    {
+      "audio": "audio/audio_0203_04.wav",
+      "sentence": "Han klagar över smärta och svullnad lokaliserat till tuberositas tibia, typiskt för schlatterknän.",
+      "duration": 5.85,
+      "gender": "female",
+      "term": "schlatterknän"
+    },
+    {
+      "audio": "audio/audio_0203_05.wav",
+      "sentence": "Smärtan vid schlatterknän förvärras vid fysisk aktivitet, speciellt hopp och löpning.",
+      "duration": 5.43,
+      "gender": "male",
+      "term": "schlatterknän"
+    },
+    {
+      "audio": "audio/audio_0204_01.wav",
+      "sentence": "Palpationsömhet noterades distalt om patellasenan, sannolikt schlatterband.",
+      "duration": 4.83,
+      "gender": "female",
+      "term": "schlatterband"
+    },
+    {
+      "audio": "audio/audio_0204_02.wav",
+      "sentence": "Diagnosen epifysiolys i tuberositas tibiae, allmänt känt som schlatterband, fastställdes.",
+      "duration": 6.97,
+      "gender": "female",
+      "term": "schlatterband"
+    },
+    {
+      "audio": "audio/audio_0204_03.wav",
+      "sentence": "Patienten informeras om egenvård och tejpning vid schlatterband.",
+      "duration": 3.76,
+      "gender": "male",
+      "term": "schlatterband"
+    },
+    {
+      "audio": "audio/audio_0204_04.wav",
+      "sentence": "Smärtan accentueras vid aktiv extension, misstanke om schlatterband.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "schlatterband"
+    },
+    {
+      "audio": "audio/audio_0204_05.wav",
+      "sentence": "Vi diskuterade behovet av ev. operation vid terapisvikt av schlatterband.",
+      "duration": 5.06,
+      "gender": "male",
+      "term": "schlatterband"
+    },
+    {
+      "audio": "audio/audio_0205_01.wav",
+      "sentence": "Patienten uppvisar tydliga tecken på schlatterbekymmer vid palpation av tuberositas tibiae.",
+      "duration": 5.62,
+      "gender": "female",
+      "term": "schlatterbekymmer"
+    },
+    {
+      "audio": "audio/audio_0205_02.wav",
+      "sentence": "Diagnosen är schlatterbekymmer, och vi rekommenderar nu sjukgymnastik.",
+      "duration": 4.78,
+      "gender": "female",
+      "term": "schlatterbekymmer"
+    },
+    {
+      "audio": "audio/audio_0205_03.wav",
+      "sentence": "Vi diskuterade konservativ behandling för schlatterbekymmer inklusive smärtlindring.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "schlatterbekymmer"
+    },
+    {
+      "audio": "audio/audio_0205_04.wav",
+      "sentence": "Hon klagar över smärta i knät, vilket kan tyda på schlatterbekymmer.",
+      "duration": 3.76,
+      "gender": "female",
+      "term": "schlatterbekymmer"
+    },
+    {
+      "audio": "audio/audio_0205_05.wav",
+      "sentence": "Röntgen visade inga frakturer, men indikerar möjliga schlatterbekymmer.",
+      "duration": 4.5,
+      "gender": "male",
+      "term": "schlatterbekymmer"
+    },
+    {
+      "audio": "audio/audio_0206_01.wav",
+      "sentence": "Patienten upplever minskad smärta efter schlattertejpning och vila.",
+      "duration": 3.9,
+      "gender": "female",
+      "term": "schlattertejpning"
+    },
+    {
+      "audio": "audio/audio_0206_02.wav",
+      "sentence": "Jag instruerade patienten om korrekt applicering av schlattertejpning.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "schlattertejpning"
+    },
+    {
+      "audio": "audio/audio_0206_03.wav",
+      "sentence": "Vi testar schlattertejpning som en del av behandlingsplanen.",
+      "duration": 3.34,
+      "gender": "male",
+      "term": "schlattertejpning"
+    },
+    {
+      "audio": "audio/audio_0206_04.wav",
+      "sentence": "Distal palpationsömhet kring tuberositas tibiae, trots schlattertejpning.",
+      "duration": 4.74,
+      "gender": "female",
+      "term": "schlattertejpning"
+    },
+    {
+      "audio": "audio/audio_0206_05.wav",
+      "sentence": "Schlattertejpning ordinerades för att avlasta senfästet temporärt.",
+      "duration": 4.46,
+      "gender": "male",
+      "term": "schlattertejpning"
+    },
+    {
+      "audio": "audio/audio_0207_01.wav",
+      "sentence": "Patienten uppvisar tecken på sensitisering mot penicillin.",
+      "duration": 3.39,
+      "gender": "female",
+      "term": "sensitisering"
+    },
+    {
+      "audio": "audio/audio_0207_02.wav",
+      "sentence": "Vid pricktest konstaterades sensitisering för björkpollen.",
+      "duration": 3.67,
+      "gender": "female",
+      "term": "sensitisering"
+    },
+    {
+      "audio": "audio/audio_0207_03.wav",
+      "sentence": "Vi misstänker en sensitisering av huden efter behandling med salvan.",
+      "duration": 4.27,
+      "gender": "male",
+      "term": "sensitisering"
+    },
+    {
+      "audio": "audio/audio_0207_04.wav",
+      "sentence": "Minskad exponering kan förhindra ytterligare sensitisering.",
+      "duration": 3.3,
+      "gender": "female",
+      "term": "sensitisering"
+    },
+    {
+      "audio": "audio/audio_0207_05.wav",
+      "sentence": "Långvarig exponering kan leda till ökad sensitisering för allergenet.",
+      "duration": 4.6,
+      "gender": "male",
+      "term": "sensitisering"
+    },
+    {
+      "audio": "audio/audio_0208_01.wav",
+      "sentence": "Smärta vid palpation av calcaneus talar starkt för Severs skada.",
+      "duration": 3.76,
+      "gender": "female",
+      "term": "Severs"
+    },
+    {
+      "audio": "audio/audio_0208_02.wav",
+      "sentence": "Patienten beskriver hälsmärta efter träning, misstanke om Severs sjukdom.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "Severs"
+    },
+    {
+      "audio": "audio/audio_0208_03.wav",
+      "sentence": "Information om lämpliga stretchövningar gavs, som stöd för Severs behandling.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "Severs"
+    },
+    {
+      "audio": "audio/audio_0208_04.wav",
+      "sentence": "Vid undersökning noteras ömhet över hälbenet, vilket tyder på Severs.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "Severs"
+    },
+    {
+      "audio": "audio/audio_0208_05.wav",
+      "sentence": "Belastningssmärta i hälen kan vara ett tecken på begynnande Severs inflammation.",
+      "duration": 5.06,
+      "gender": "male",
+      "term": "Severs"
+    },
+    {
+      "audio": "audio/audio_0209_01.wav",
+      "sentence": "Patienten beskriver svårigheter att svälja, misstänker initialt SIAI.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "SIAI"
+    },
+    {
+      "audio": "audio/audio_0209_02.wav",
+      "sentence": "Vi överväger SIAI som differentialdiagnos vid hennes återkommande pneumonier.",
+      "duration": 5.15,
+      "gender": "female",
+      "term": "SIAI"
+    },
+    {
+      "audio": "audio/audio_0209_03.wav",
+      "sentence": "Vid bronkoskopin noterades tecken som kan indikera en underliggande SIAI.",
+      "duration": 4.46,
+      "gender": "male",
+      "term": "SIAI"
+    },
+    {
+      "audio": "audio/audio_0209_04.wav",
+      "sentence": "Logopeden kommer att utvärdera sväljfunktionen med tanke på misstänkt SIAI.",
+      "duration": 4.41,
+      "gender": "female",
+      "term": "SIAI"
+    },
+    {
+      "audio": "audio/audio_0209_05.wav",
+      "sentence": "Behandlingen inriktas initialt på att minimera risken för aspiration vid SIAI.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "SIAI"
+    },
+    {
+      "audio": "audio/audio_0210_01.wav",
+      "sentence": "Patienten remitteras till smärtkliniken efter avslutad sjukgymnastkontakten.",
+      "duration": 4.55,
+      "gender": "female",
+      "term": "sjukgymnastkontakten"
+    },
+    {
+      "audio": "audio/audio_0210_02.wav",
+      "sentence": "Förbättring noterad efter inledd sjukgymnastkontakten, fortsätt enligt plan.",
+      "duration": 5.25,
+      "gender": "female",
+      "term": "sjukgymnastkontakten"
+    },
+    {
+      "audio": "audio/audio_0210_03.wav",
+      "sentence": "Smärtan kvarstår trots adekvat sjukgymnastkontakten och analgetika.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "sjukgymnastkontakten"
+    },
+    {
+      "audio": "audio/audio_0210_04.wav",
+      "sentence": "Vi ordinerar sjukgymnastkontakten för rehabilitering av höger axel.",
+      "duration": 4.18,
+      "gender": "female",
+      "term": "sjukgymnastkontakten"
+    },
+    {
+      "audio": "audio/audio_0210_05.wav",
+      "sentence": "Bedömning visar behov av snar sjukgymnastkontakten gällande nedsatt rörlighet.",
+      "duration": 4.88,
+      "gender": "male",
+      "term": "sjukgymnastkontakten"
+    },
+    {
+      "audio": "audio/audio_0211_01.wav",
+      "sentence": "Smärta vid abduktion tyder på impingement i skapulaplanet.",
+      "duration": 3.53,
+      "gender": "female",
+      "term": "skapulaplanet"
+    },
+    {
+      "audio": "audio/audio_0211_02.wav",
+      "sentence": "Rörelseomfånget i skapulaplanet är något reducerat jämfört med vänster.",
+      "duration": 4.78,
+      "gender": "female",
+      "term": "skapulaplanet"
+    },
+    {
+      "audio": "audio/audio_0211_03.wav",
+      "sentence": "Injektion av kortison övervägs för att minska inflammation i skapulaplanet.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "skapulaplanet"
+    },
+    {
+      "audio": "audio/audio_0211_04.wav",
+      "sentence": "Patienten beskriver djup värk lokaliserad till området runt skapulaplanet.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "skapulaplanet"
+    },
+    {
+      "audio": "audio/audio_0211_05.wav",
+      "sentence": "Vid inspektion noteras lätt svullnad över muskelfästena i skapulaplanet.",
+      "duration": 4.74,
+      "gender": "male",
+      "term": "skapulaplanet"
+    },
+    {
+      "audio": "audio/audio_0212_01.wav",
+      "sentence": "Patienten remitterades för skelettröntgen av ländryggen efter fallet.",
+      "duration": 3.99,
+      "gender": "female",
+      "term": "skelettröntgen"
+    },
+    {
+      "audio": "audio/audio_0212_02.wav",
+      "sentence": "Misstanke om fraktur i handleden, varför skelettröntgen beställdes akut.",
+      "duration": 5.15,
+      "gender": "female",
+      "term": "skelettröntgen"
+    },
+    {
+      "audio": "audio/audio_0212_03.wav",
+      "sentence": "Efter skelettröntgen konstaterades en stressfraktur i tibia.",
+      "duration": 3.72,
+      "gender": "male",
+      "term": "skelettröntgen"
+    },
+    {
+      "audio": "audio/audio_0212_04.wav",
+      "sentence": "Smärtan kvarstår trots behandling, ny skelettröntgen övervägs.",
+      "duration": 5.32,
+      "gender": "female",
+      "term": "skelettröntgen"
+    },
+    {
+      "audio": "audio/audio_0212_05.wav",
+      "sentence": "Patienten klagar över kronisk smärta, skelettröntgen planeras snarast.",
+      "duration": 4.41,
+      "gender": "female",
+      "term": "skelettröntgen"
+    },
+    {
+      "audio": "audio/audio_0213_01.wav",
+      "sentence": "Patienten beskriver en intermittent smärta i vänster knä vid skridskohopp.",
+      "duration": 4.69,
+      "gender": "male",
+      "term": "skridskohopp"
+    },
+    {
+      "audio": "audio/audio_0213_02.wav",
+      "sentence": "Vid klinisk undersökning noteras viss instabilitet i höger knä vid simulerat skridskohopp.",
+      "duration": 5.67,
+      "gender": "female",
+      "term": "skridskohopp"
+    },
+    {
+      "audio": "audio/audio_0213_03.wav",
+      "sentence": "Rehabiliteringen inkluderar övningar för att stabilisera fotleden inför skridskohopp.",
+      "duration": 5.53,
+      "gender": "female",
+      "term": "skridskohopp"
+    },
+    {
+      "audio": "audio/audio_0213_04.wav",
+      "sentence": "Diagnosen är ospecifik knäsmärta, möjligen förvärrad av skridskohopp.",
+      "duration": 5.25,
+      "gender": "male",
+      "term": "skridskohopp"
+    },
+    {
+      "audio": "audio/audio_0213_05.wav",
+      "sentence": "Vi avråder från skridskohopp tills smärtan i höften har avtagit.",
+      "duration": 3.76,
+      "gender": "female",
+      "term": "skridskohopp"
+    },
+    {
+      "audio": "audio/audio_0214_01.wav",
+      "sentence": "Patienten instruerades i utförandet av sleepers stretch för ökad rörlighet.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "sleepers stretch"
+    },
+    {
+      "audio": "audio/audio_0214_02.wav",
+      "sentence": "Vid undersökning noteras inskränkt inåtrotation, sleepers stretch rekommenderas.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "sleepers stretch"
+    },
+    {
+      "audio": "audio/audio_0214_03.wav",
+      "sentence": "Smärtan förvärras vid utförande av sleepers stretch, vilket tyder på impingement.",
+      "duration": 5.53,
+      "gender": "female",
+      "term": "sleepers stretch"
+    },
+    {
+      "audio": "audio/audio_0214_04.wav",
+      "sentence": "Sleepers stretch utfördes korrekt under övervakning, utan komplikationer.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "sleepers stretch"
+    },
+    {
+      "audio": "audio/audio_0214_05.wav",
+      "sentence": "Diagnosen inkluderar kapsulit, sleepers stretch ordineras som hemövning.",
+      "duration": 4.69,
+      "gender": "female",
+      "term": "sleepers stretch"
+    },
+    {
+      "audio": "audio/audio_0215_01.wav",
+      "sentence": "Vid undersökning av ländryggen noteras SLR UA bilateralt.",
+      "duration": 4.23,
+      "gender": "male",
+      "term": "SLR UA"
+    },
+    {
+      "audio": "audio/audio_0215_02.wav",
+      "sentence": "Patienten uppger smärta vid rörelse, SLR UA bekräftar detta.",
+      "duration": 3.95,
+      "gender": "female",
+      "term": "SLR UA"
+    },
+    {
+      "audio": "audio/audio_0215_03.wav",
+      "sentence": "Misstanke om diskbråck kvarstår trots SLR UA resultat.",
+      "duration": 3.9,
+      "gender": "female",
+      "term": "SLR UA"
+    },
+    {
+      "audio": "audio/audio_0215_04.wav",
+      "sentence": "Smärtan är oförändrad, trots given medicin och SLR UA.",
+      "duration": 3.67,
+      "gender": "male",
+      "term": "SLR UA"
+    },
+    {
+      "audio": "audio/audio_0215_05.wav",
+      "sentence": "Neurologstatus var normalt, inklusive SLR UA.",
+      "duration": 3.16,
+      "gender": "female",
+      "term": "SLR UA"
+    },
+    {
+      "audio": "audio/audio_0216_01.wav",
+      "sentence": "Patienten uppvisar smärta vid 60 grader vid SLR, Slump-test höger ben.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "SLR, Slump-test"
+    },
+    {
+      "audio": "audio/audio_0216_02.wav",
+      "sentence": "Negativt SLR, Slump-test utesluter inte radikulopati helt och hållet.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "SLR, Slump-test"
+    },
+    {
+      "audio": "audio/audio_0216_03.wav",
+      "sentence": "Efter injektionen kontrollerades effekten med ett SLR, Slump-test.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "SLR, Slump-test"
+    },
+    {
+      "audio": "audio/audio_0216_04.wav",
+      "sentence": "Hon beskriver huggande smärta vid positivt SLR, Slump-test.",
+      "duration": 3.48,
+      "gender": "male",
+      "term": "SLR, Slump-test"
+    },
+    {
+      "audio": "audio/audio_0216_05.wav",
+      "sentence": "Svag dorsiflexion i foten noterades tillsammans med positivt SLR, Slump-test.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "SLR, Slump-test"
+    },
+    {
+      "audio": "audio/audio_0217_01.wav",
+      "sentence": "Patienten uppvisar smärta vid SLR och Slump-test höger ben.",
+      "duration": 3.72,
+      "gender": "male",
+      "term": "SLR och Slump-test"
+    },
+    {
+      "audio": "audio/audio_0217_02.wav",
+      "sentence": "SLR och Slump-test utfördes för att utesluta diskbråck.",
+      "duration": 3.58,
+      "gender": "female",
+      "term": "SLR och Slump-test"
+    },
+    {
+      "audio": "audio/audio_0217_03.wav",
+      "sentence": "Positivt SLR och Slump-test talar för nervrotsirritation L5.",
+      "duration": 4.23,
+      "gender": "female",
+      "term": "SLR och Slump-test"
+    },
+    {
+      "audio": "audio/audio_0217_04.wav",
+      "sentence": "Efter behandling minskade smärtan vid SLR och Slump-test markant.",
+      "duration": 4.27,
+      "gender": "male",
+      "term": "SLR och Slump-test"
+    },
+    {
+      "audio": "audio/audio_0217_05.wav",
+      "sentence": "Neurologisk undersökning inkluderar SLR och Slump-test bilateralt.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "SLR och Slump-test"
+    },
+    {
+      "audio": "audio/audio_0218_01.wav",
+      "sentence": "Patienten uppger att besvären debuterade av en ren SLUMP förra veckan.",
+      "duration": 4.5,
+      "gender": "male",
+      "term": "SLUMP"
+    },
+    {
+      "audio": "audio/audio_0218_02.wav",
+      "sentence": "Vid auskultation noterades ett biljud, troligen upptäckt av en SLUMP.",
+      "duration": 4.23,
+      "gender": "female",
+      "term": "SLUMP"
+    },
+    {
+      "audio": "audio/audio_0218_03.wav",
+      "sentence": "Ingen kausal behandling finns, så terapin inriktas mot symptomlindring, SLUMP-mässigt återkommande.",
+      "duration": 7.2,
+      "gender": "female",
+      "term": "SLUMP"
+    },
+    {
+      "audio": "audio/audio_0218_04.wav",
+      "sentence": "Diagnosen baseras till stor del på uteslutning, då fynden ter sig SLUMP-mässiga.",
+      "duration": 5.2,
+      "gender": "male",
+      "term": "SLUMP"
+    },
+    {
+      "audio": "audio/audio_0218_05.wav",
+      "sentence": "Återbesök om tillståndet förvärras eller om en SLUMP leder till ytterligare komplikationer.",
+      "duration": 5.43,
+      "gender": "female",
+      "term": "SLUMP"
+    },
+    {
+      "audio": "audio/audio_0219_01.wav",
+      "sentence": "Patienten klagade på yrsel; ett SLUMP-test utfördes utan anmärkning.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "SLUMP-test"
+    },
+    {
+      "audio": "audio/audio_0219_02.wav",
+      "sentence": "Vi överväger att initiera behandling baserat på resultatet av SLUMP-test.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "SLUMP-test"
+    },
+    {
+      "audio": "audio/audio_0219_03.wav",
+      "sentence": "Neurologen ordinerade ett SLUMP-test för att utvärdera balansfunktionen.",
+      "duration": 5.11,
+      "gender": "female",
+      "term": "SLUMP-test"
+    },
+    {
+      "audio": "audio/audio_0219_04.wav",
+      "sentence": "Efter fallet utfördes ett SLUMP-test för att utesluta vestibulär dysfunktion.",
+      "duration": 4.69,
+      "gender": "male",
+      "term": "SLUMP-test"
+    },
+    {
+      "audio": "audio/audio_0219_05.wav",
+      "sentence": "SLUMP-test visade signifikant nedsättning, vilket stärker misstanken om Ménières sjukdom.",
+      "duration": 5.57,
+      "gender": "female",
+      "term": "SLUMP-test"
+    },
+    {
+      "audio": "audio/audio_0220_01.wav",
+      "sentence": "Smärtan kvarstår trots analgetika, vi ordinerar en slätröntgen av buken.",
+      "duration": 5.11,
+      "gender": "male",
+      "term": "slätröntgen"
+    },
+    {
+      "audio": "audio/audio_0220_02.wav",
+      "sentence": "Slätröntgen visade inga tecken på fri gas eller tarmobstruktion.",
+      "duration": 3.99,
+      "gender": "female",
+      "term": "slätröntgen"
+    },
+    {
+      "audio": "audio/audio_0220_03.wav",
+      "sentence": "Patienten söker för andnöd, slätröntgen av thorax utfördes utan anmärkning.",
+      "duration": 5.62,
+      "gender": "female",
+      "term": "slätröntgen"
+    },
+    {
+      "audio": "audio/audio_0220_04.wav",
+      "sentence": "Misstanke om pneumoni, varför vi initialt beställde en slätröntgen.",
+      "duration": 4.41,
+      "gender": "male",
+      "term": "slätröntgen"
+    },
+    {
+      "audio": "audio/audio_0220_05.wav",
+      "sentence": "För att utesluta fraktur utfördes slätröntgen av höger handled.",
+      "duration": 3.9,
+      "gender": "female",
+      "term": "slätröntgen"
+    },
+    {
+      "audio": "audio/audio_0221_01.wav",
+      "sentence": "Patienten angav smärta i ländryggen efter träning i smithmaskin.",
+      "duration": 3.81,
+      "gender": "male",
+      "term": "smithmaskin"
+    },
+    {
+      "audio": "audio/audio_0221_02.wav",
+      "sentence": "Vi rekommenderar sjukgymnastik och anpassad träning utan smithmaskin initialt.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "smithmaskin"
+    },
+    {
+      "audio": "audio/audio_0221_03.wav",
+      "sentence": "Undersökningen visade inga tecken på akut skada trots smithmaskin-relaterad smärta.",
+      "duration": 5.57,
+      "gender": "female",
+      "term": "smithmaskin"
+    },
+    {
+      "audio": "audio/audio_0221_04.wav",
+      "sentence": "Patienten misstänker överansträngning i rotatorkuffen efter excentrisk träning i smithmaskin.",
+      "duration": 5.99,
+      "gender": "male",
+      "term": "smithmaskin"
+    },
+    {
+      "audio": "audio/audio_0221_05.wav",
+      "sentence": "Vidare utredning krävs om smärtan kvarstår trots justerad teknik i smithmaskin.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "smithmaskin"
+    },
+    {
+      "audio": "audio/audio_0222_01.wav",
+      "sentence": "Patienten rapporterar smärta vid knäböj i smithmaskinen, troligen relaterat till menisken.",
+      "duration": 5.9,
+      "gender": "male",
+      "term": "smithmaskinen"
+    },
+    {
+      "audio": "audio/audio_0222_02.wav",
+      "sentence": "Vi rekommenderar modifierad träning med smithmaskinen för att isolera muskelgrupper.",
+      "duration": 4.78,
+      "gender": "female",
+      "term": "smithmaskinen"
+    },
+    {
+      "audio": "audio/audio_0222_03.wav",
+      "sentence": "Kraftig muskelömhet observerades efter rehabträning i smithmaskinen, justering av belastning planeras.",
+      "duration": 7.01,
+      "gender": "female",
+      "term": "smithmaskinen"
+    },
+    {
+      "audio": "audio/audio_0222_04.wav",
+      "sentence": "MR-undersökningen genomfördes efter smärtproblematik vid lyft i smithmaskinen.",
+      "duration": 4.6,
+      "gender": "male",
+      "term": "smithmaskinen"
+    },
+    {
+      "audio": "audio/audio_0222_05.wav",
+      "sentence": "Vi instruerade patienten angående korrekt teknik vid användning av smithmaskinen.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "smithmaskinen"
+    },
+    {
+      "audio": "audio/audio_0223_01.wav",
+      "sentence": "Patienten uppvisar tydlig smärta vid passiv rörelse i smithstativ.",
+      "duration": 4.09,
+      "gender": "male",
+      "term": "smithstativ"
+    },
+    {
+      "audio": "audio/audio_0223_02.wav",
+      "sentence": "Vi initierar nu rehabilitering med successiv belastning i smithstativ.",
+      "duration": 4.23,
+      "gender": "female",
+      "term": "smithstativ"
+    },
+    {
+      "audio": "audio/audio_0223_03.wav",
+      "sentence": "Knäfunktionen testades i smithstativ för att utvärdera stabiliteten.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "smithstativ"
+    },
+    {
+      "audio": "audio/audio_0223_04.wav",
+      "sentence": "Smärtan provoceras vid knäböjning i smithstativ, misstänkt meniskskada.",
+      "duration": 5.48,
+      "gender": "male",
+      "term": "smithstativ"
+    },
+    {
+      "audio": "audio/audio_0223_05.wav",
+      "sentence": "Styrketräning med smithstativ ordinerades för att förbättra muskelstyrkan.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "smithstativ"
+    },
+    {
+      "audio": "audio/audio_0224_01.wav",
+      "sentence": "Patienten upplever smärta vid rörelser utförda i smithstativet under rehabiliteringen.",
+      "duration": 5.29,
+      "gender": "male",
+      "term": "smithstativet"
+    },
+    {
+      "audio": "audio/audio_0224_02.wav",
+      "sentence": "Vi rekommenderar styrketräning i smithstativet för att isolera muskelgrupperna efter operationen.",
+      "duration": 5.76,
+      "gender": "female",
+      "term": "smithstativet"
+    },
+    {
+      "audio": "audio/audio_0224_03.wav",
+      "sentence": "Undersökningen visade att patienten kompenserar för svaghet i benen genom att luta sig mot smithstativet.",
+      "duration": 7.29,
+      "gender": "female",
+      "term": "smithstativet"
+    },
+    {
+      "audio": "audio/audio_0224_04.wav",
+      "sentence": "Vid test i smithstativet observerades tydlig instabilitet i höger knäled.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "smithstativet"
+    },
+    {
+      "audio": "audio/audio_0224_05.wav",
+      "sentence": "Svullnaden förvärrades efter belastning med smithstativet; misstänker meniskskada.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "smithstativet"
+    },
+    {
+      "audio": "audio/audio_0225_01.wav",
+      "sentence": "Patienten remitteras till logoped för bedömning inför eventuell SLT.",
+      "duration": 4.6,
+      "gender": "male",
+      "term": "SLT"
+    },
+    {
+      "audio": "audio/audio_0225_02.wav",
+      "sentence": "Röntgen visar inga tecken på SLT eller andra patologiska förändringar.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "SLT"
+    },
+    {
+      "audio": "audio/audio_0225_03.wav",
+      "sentence": "Misstanke om SLT på grund av heshet och rösttrötthet.",
+      "duration": 3.62,
+      "gender": "female",
+      "term": "SLT"
+    },
+    {
+      "audio": "audio/audio_0225_04.wav",
+      "sentence": "Efter SLT uppvisar patienten förbättrad röstkvalitet och mindre ansträngning.",
+      "duration": 4.88,
+      "gender": "male",
+      "term": "SLT"
+    },
+    {
+      "audio": "audio/audio_0225_05.wav",
+      "sentence": "Vi fortsätter med SLT och utvärderar effekten om två veckor.",
+      "duration": 3.53,
+      "gender": "female",
+      "term": "SLT"
+    },
+    {
+      "audio": "audio/audio_0226_01.wav",
+      "sentence": "Palpationsömhet noterades över spina ilica anterior superior på vänster sida.",
+      "duration": 5.06,
+      "gender": "male",
+      "term": "Spina ilicia"
+    },
+    {
+      "audio": "audio/audio_0226_02.wav",
+      "sentence": "Smärtan strålar ned från spina ilica mot laterala låret, misstänkt nervinklämning.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "Spina ilicia"
+    },
+    {
+      "audio": "audio/audio_0226_03.wav",
+      "sentence": "Injektion med kortison administrerades i området kring spina ilica för smärtlindring.",
+      "duration": 5.34,
+      "gender": "female",
+      "term": "Spina ilicia"
+    },
+    {
+      "audio": "audio/audio_0226_04.wav",
+      "sentence": "Röntgen visar inga frakturer i bäckenet eller kring spina ilica inferior.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "Spina ilicia"
+    },
+    {
+      "audio": "audio/audio_0226_05.wav",
+      "sentence": "Patienten beskriver huggsmärta vid rörelse utgående från spina ilica.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "Spina ilicia"
+    },
+    {
+      "audio": "audio/audio_0227_01.wav",
+      "sentence": "Patienten söker idag för ökade bensmärtor relaterade till spinal stenos.",
+      "duration": 4.97,
+      "gender": "male",
+      "term": "spinal stenos"
+    },
+    {
+      "audio": "audio/audio_0227_02.wav",
+      "sentence": "MRT visar tydlig spinal stenos i ländryggen, nivå L4-L5.",
+      "duration": 4.13,
+      "gender": "female",
+      "term": "spinal stenos"
+    },
+    {
+      "audio": "audio/audio_0227_03.wav",
+      "sentence": "Vi diskuterade kirurgiska alternativ vid spinal stenos, men patienten avböjer.",
+      "duration": 5.43,
+      "gender": "female",
+      "term": "spinal stenos"
+    },
+    {
+      "audio": "audio/audio_0227_04.wav",
+      "sentence": "Neurologisk undersökning visar inga tecken på påverkan trots spinal stenos.",
+      "duration": 4.92,
+      "gender": "male",
+      "term": "spinal stenos"
+    },
+    {
+      "audio": "audio/audio_0227_05.wav",
+      "sentence": "Epidural injektion planeras som smärtlindring vid bekräftad spinal stenos.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "spinal stenos"
+    },
+    {
+      "audio": "audio/audio_0228_01.wav",
+      "sentence": "Patienten upplever smärta vid fulla squats, misstänker meniskskada.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "squats"
+    },
+    {
+      "audio": "audio/audio_0228_02.wav",
+      "sentence": "Vi ordinerar fysioterapi med fokus på korrekt utförda squats.",
+      "duration": 3.62,
+      "gender": "female",
+      "term": "squats"
+    },
+    {
+      "audio": "audio/audio_0228_03.wav",
+      "sentence": "Under undersökningen noterades tydlig smärta i knäleden vid squats.",
+      "duration": 4.55,
+      "gender": "female",
+      "term": "squats"
+    },
+    {
+      "audio": "audio/audio_0228_04.wav",
+      "sentence": "Patienten rapporterar att smärtan förvärras av djupa squats.",
+      "duration": 3.48,
+      "gender": "male",
+      "term": "squats"
+    },
+    {
+      "audio": "audio/audio_0228_05.wav",
+      "sentence": "Styrketräning med squats rekommenderas för att stabilisera knäleden.",
+      "duration": 4.04,
+      "gender": "female",
+      "term": "squats"
+    },
+    {
+      "audio": "audio/audio_0229_01.wav",
+      "sentence": "Röntgenundersökningen visade en lyckad läkning av stairstep-graft i tibia.",
+      "duration": 4.46,
+      "gender": "male",
+      "term": "stairstep-graft"
+    },
+    {
+      "audio": "audio/audio_0229_02.wav",
+      "sentence": "Patienten klagar över smärta vid belastning efter genomförd stairstep-graft.",
+      "duration": 4.32,
+      "gender": "female",
+      "term": "stairstep-graft"
+    },
+    {
+      "audio": "audio/audio_0229_03.wav",
+      "sentence": "Vi planerar en stairstep-graft för att åtgärda den komplexa frakturen i humerus.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "stairstep-graft"
+    },
+    {
+      "audio": "audio/audio_0229_04.wav",
+      "sentence": "Den initiala bedömningen indikerar att en stairstep-graft kan vara nödvändig.",
+      "duration": 4.5,
+      "gender": "male",
+      "term": "stairstep-graft"
+    },
+    {
+      "audio": "audio/audio_0229_05.wav",
+      "sentence": "Vid revisionen sågs en minimal förskjutning av stairstep-graft materialet.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "stairstep-graft"
+    },
+    {
+      "audio": "audio/audio_0230_01.wav",
+      "sentence": "Patienten uppger minskad smärta efter att ha blivit stelopererad i ländryggen.",
+      "duration": 4.64,
+      "gender": "male",
+      "term": "stelopererad"
+    },
+    {
+      "audio": "audio/audio_0230_02.wav",
+      "sentence": "Röntgen visar god läkning efter att kotkropparna stelopererats med ben från bäckenkammen.",
+      "duration": 5.11,
+      "gender": "female",
+      "term": "stelopererad"
+    },
+    {
+      "audio": "audio/audio_0230_03.wav",
+      "sentence": "Remiss till fysioterapeut för rehabilitering efter att handleden blivit stelopererad.",
+      "duration": 5.48,
+      "gender": "female",
+      "term": "stelopererad"
+    },
+    {
+      "audio": "audio/audio_0230_04.wav",
+      "sentence": "Misstanke om pseudartros vid tidigare stelopererad fotled; vidare utredning indicerad.",
+      "duration": 5.9,
+      "gender": "male",
+      "term": "stelopererad"
+    },
+    {
+      "audio": "audio/audio_0230_05.wav",
+      "sentence": "Patienten är stelopererad i C5-C6 på grund av degenerativa förändringar.",
+      "duration": 4.69,
+      "gender": "female",
+      "term": "stelopererad"
+    },
+    {
+      "audio": "audio/audio_0231_01.wav",
+      "sentence": "Vi planerar nu en försiktig \"step down\" av kortikosteroiddosen.",
+      "duration": 3.85,
+      "gender": "male",
+      "term": "step down"
+    },
+    {
+      "audio": "audio/audio_0231_02.wav",
+      "sentence": "Patienten tolererade \"step down\" från CPAP väl under natten.",
+      "duration": 3.53,
+      "gender": "female",
+      "term": "step down"
+    },
+    {
+      "audio": "audio/audio_0231_03.wav",
+      "sentence": "Ett \"step down\" i smärtlindring kan övervägas efter rehabiliteringen.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "step down"
+    },
+    {
+      "audio": "audio/audio_0231_04.wav",
+      "sentence": "Efter utvärdering är en \"step down\" vårdnivå lämplig.",
+      "duration": 3.16,
+      "gender": "male",
+      "term": "step down"
+    },
+    {
+      "audio": "audio/audio_0231_05.wav",
+      "sentence": "Utskrivningsplanen inkluderar \"step down\" till lägre dos av analgetika.",
+      "duration": 4.55,
+      "gender": "female",
+      "term": "step down"
+    },
+    {
+      "audio": "audio/audio_0232_01.wav",
+      "sentence": "Patienten upplever smärta i höften efter användning av stepbrädan.",
+      "duration": 4.18,
+      "gender": "male",
+      "term": "stepbrädan"
+    },
+    {
+      "audio": "audio/audio_0232_02.wav",
+      "sentence": "Vi ordinerar fysioterapi med fokus på korrekt teknik vid stepbrädan.",
+      "duration": 4.23,
+      "gender": "female",
+      "term": "stepbrädan"
+    },
+    {
+      "audio": "audio/audio_0232_03.wav",
+      "sentence": "Undersökningen visar överansträngning av quadriceps efter intensiv träning med stepbrädan.",
+      "duration": 6.18,
+      "gender": "female",
+      "term": "stepbrädan"
+    },
+    {
+      "audio": "audio/audio_0232_04.wav",
+      "sentence": "Misstänker belastningsskada orsakad av felaktig hållning på stepbrädan.",
+      "duration": 4.46,
+      "gender": "male",
+      "term": "stepbrädan"
+    },
+    {
+      "audio": "audio/audio_0232_05.wav",
+      "sentence": "Patienten instruerades gällande ergonomi vid användning av stepbrädan.",
+      "duration": 4.04,
+      "gender": "female",
+      "term": "stepbrädan"
+    },
+    {
+      "audio": "audio/audio_0233_01.wav",
+      "sentence": "Patienten uppvisar smärta vid belastning av höger knä, speciellt vid användning av stepbräda.",
+      "duration": 5.57,
+      "gender": "male",
+      "term": "stepbräda"
+    },
+    {
+      "audio": "audio/audio_0233_02.wav",
+      "sentence": "Vi ordinerar sjukgymnastik med fokus på styrka och balans, inklusive övningar med stepbräda.",
+      "duration": 5.94,
+      "gender": "female",
+      "term": "stepbräda"
+    },
+    {
+      "audio": "audio/audio_0233_03.wav",
+      "sentence": "Balansen testades med hjälp av Rombergs test samt stående på en stepbräda.",
+      "duration": 5.15,
+      "gender": "female",
+      "term": "stepbräda"
+    },
+    {
+      "audio": "audio/audio_0233_04.wav",
+      "sentence": "Anamnesen visar att patienten skadade foten under träning med stepbräda förra månaden.",
+      "duration": 5.2,
+      "gender": "male",
+      "term": "stepbräda"
+    },
+    {
+      "audio": "audio/audio_0233_05.wav",
+      "sentence": "Träningen med stepbräda avbröts tillfälligt på grund av ökade smärtor i vänster fotled.",
+      "duration": 5.25,
+      "gender": "female",
+      "term": "stepbräda"
+    },
+    {
+      "audio": "audio/audio_0234_01.wav",
+      "sentence": "Patienten remitteras till fysioterapeut för behandling med stötvåg mot hälsporre.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "stötvåg"
+    },
+    {
+      "audio": "audio/audio_0234_02.wav",
+      "sentence": "Kalkaxel konstaterades radiologiskt, varför stötvåg kan övervägas.",
+      "duration": 4.23,
+      "gender": "female",
+      "term": "stötvåg"
+    },
+    {
+      "audio": "audio/audio_0234_03.wav",
+      "sentence": "Vid undersökning palperas tydlig ömhet över laterala epikondylen, eventuellt behandlingsbar med stötvåg.",
+      "duration": 7.43,
+      "gender": "female",
+      "term": "stötvåg"
+    },
+    {
+      "audio": "audio/audio_0234_04.wav",
+      "sentence": "Patienten beskriver smärta som förvärras vid belastning, trots tidigare stötvåg.",
+      "duration": 4.88,
+      "gender": "male",
+      "term": "stötvåg"
+    },
+    {
+      "audio": "audio/audio_0234_05.wav",
+      "sentence": "Vi diskuterade nyttan med fokuserad stötvåg för att minska smärtan.",
+      "duration": 3.9,
+      "gender": "female",
+      "term": "stötvåg"
+    },
+    {
+      "audio": "audio/audio_0235_01.wav",
+      "sentence": "Patienten rapporterar minskad smärta efter tre behandlingar med stötvågbehandling.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "stötvågbehandling"
+    },
+    {
+      "audio": "audio/audio_0235_02.wav",
+      "sentence": "Vi initierar stötvågbehandling mot lateral epikondylit efter utebliven effekt av konservativ behandling.",
+      "duration": 6.5,
+      "gender": "female",
+      "term": "stötvågbehandling"
+    },
+    {
+      "audio": "audio/audio_0235_03.wav",
+      "sentence": "Röntgen visar inga frakturer, patienten remitteras till fysioterapeut för stötvågbehandling.",
+      "duration": 6.13,
+      "gender": "female",
+      "term": "stötvågbehandling"
+    },
+    {
+      "audio": "audio/audio_0235_04.wav",
+      "sentence": "Vid palpation noteras ömhet över plantar fascia, planerad stötvågbehandling inleds.",
+      "duration": 5.29,
+      "gender": "male",
+      "term": "stötvågbehandling"
+    },
+    {
+      "audio": "audio/audio_0235_05.wav",
+      "sentence": "Smärtan i hälsenan har inte förbättrats trots given stötvågbehandling.",
+      "duration": 3.99,
+      "gender": "female",
+      "term": "stötvågbehandling"
+    },
+    {
+      "audio": "audio/audio_0236_01.wav",
+      "sentence": "Patienten ordineras supinationsträning tre gånger dagligen för att minska smärtan.",
+      "duration": 4.74,
+      "gender": "male",
+      "term": "supinationsträning"
+    },
+    {
+      "audio": "audio/audio_0236_02.wav",
+      "sentence": "Efter frakturen rekommenderas försiktig supinationsträning för att återställa rörligheten.",
+      "duration": 5.2,
+      "gender": "female",
+      "term": "supinationsträning"
+    },
+    {
+      "audio": "audio/audio_0236_03.wav",
+      "sentence": "Vid undersökning noteras begränsad supination, varför supinationsträning initieras.",
+      "duration": 5.99,
+      "gender": "female",
+      "term": "supinationsträning"
+    },
+    {
+      "audio": "audio/audio_0236_04.wav",
+      "sentence": "Svaghet i underarmen indicerar behovet av supinationsträning och stärkande övningar.",
+      "duration": 4.97,
+      "gender": "male",
+      "term": "supinationsträning"
+    },
+    {
+      "audio": "audio/audio_0236_05.wav",
+      "sentence": "Han upplever ökad smärta vid pronation, trots regelbunden supinationsträning.",
+      "duration": 4.78,
+      "gender": "female",
+      "term": "supinationsträning"
+    },
+    {
+      "audio": "audio/audio_0237_01.wav",
+      "sentence": "Palpation suprapatellärt framkallar smärta och tyder på intraartikulär patologi.",
+      "duration": 5.15,
+      "gender": "male",
+      "term": "suprapatellärt"
+    },
+    {
+      "audio": "audio/audio_0237_02.wav",
+      "sentence": "Ultraljudsundersökningen bekräftar en signifikant mängd vätska suprapatellärt.",
+      "duration": 4.69,
+      "gender": "female",
+      "term": "suprapatellärt"
+    },
+    {
+      "audio": "audio/audio_0237_03.wav",
+      "sentence": "Injektion av kortikosteroider utfördes suprapatellärt för att minska inflammationen.",
+      "duration": 5.2,
+      "gender": "female",
+      "term": "suprapatellärt"
+    },
+    {
+      "audio": "audio/audio_0237_04.wav",
+      "sentence": "Patienten beskriver en molande värk lokaliserad suprapatellärt efter ansträngning.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "suprapatellärt"
+    },
+    {
+      "audio": "audio/audio_0237_05.wav",
+      "sentence": "Svullnaden är mest uttalad suprapatellärt, vilket begränsar knäets rörlighet.",
+      "duration": 4.74,
+      "gender": "female",
+      "term": "suprapatellärt"
+    },
+    {
+      "audio": "audio/audio_0238_01.wav",
+      "sentence": "Palpationsömhet noterades distalt över syndesmosligamentet, misstanke om ligamentskada.",
+      "duration": 5.85,
+      "gender": "male",
+      "term": "syndesmosligamentet"
+    },
+    {
+      "audio": "audio/audio_0238_02.wav",
+      "sentence": "Röntgen visar ingen fraktur, men syndesmosligamentet kan vara rupturerat.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "syndesmosligamentet"
+    },
+    {
+      "audio": "audio/audio_0238_03.wav",
+      "sentence": "Vi rekommenderar immobilisering för att stabilisera syndesmosligamentet.",
+      "duration": 4.83,
+      "gender": "female",
+      "term": "syndesmosligamentet"
+    },
+    {
+      "audio": "audio/audio_0238_04.wav",
+      "sentence": "Patienten beskriver smärta vid belastning över syndesmosligamentet.",
+      "duration": 4.13,
+      "gender": "male",
+      "term": "syndesmosligamentet"
+    },
+    {
+      "audio": "audio/audio_0238_05.wav",
+      "sentence": "Artroskopisk undersökning bekräftade en partiell ruptur av syndesmosligamentet.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "syndesmosligamentet"
+    },
+    {
+      "audio": "audio/audio_0239_01.wav",
+      "sentence": "Patienten remitteras för PSG-undersökning misstänkt för obstruktiv sömnapné.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "sömnapné"
+    },
+    {
+      "audio": "audio/audio_0239_02.wav",
+      "sentence": "Vi diskuterade behandlingsalternativ för hennes diagnostiserade sömnapné, inklusive CPAP.",
+      "duration": 5.67,
+      "gender": "female",
+      "term": "sömnapné"
+    },
+    {
+      "audio": "audio/audio_0239_03.wav",
+      "sentence": "Snarkning och dagtrötthet kan indikera underliggande sömnapné.",
+      "duration": 4.68,
+      "gender": "male",
+      "term": "sömnapné"
+    },
+    {
+      "audio": "audio/audio_0239_04.wav",
+      "sentence": "Polysomnografin bekräftar diagnosen svår sömnapné.",
+      "duration": 3.67,
+      "gender": "female",
+      "term": "sömnapné"
+    },
+    {
+      "audio": "audio/audio_0239_05.wav",
+      "sentence": "Titreringsstudie påbörjas för att optimera CPAP-behandlingen av sömnapné.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "sömnapné"
+    },
+    {
+      "audio": "audio/audio_0240_01.wav",
+      "sentence": "Patienten uppmanas att föra sömndagbok i två veckor.",
+      "duration": 3.07,
+      "gender": "female",
+      "term": "sömndagbok"
+    },
+    {
+      "audio": "audio/audio_0240_02.wav",
+      "sentence": "Genomgång av sömndagbok avslöjar oregelbundna sömnvanor och kort sömntid.",
+      "duration": 5.11,
+      "gender": "male",
+      "term": "sömndagbok"
+    },
+    {
+      "audio": "audio/audio_0240_03.wav",
+      "sentence": "Patienten beskriver trötthet, vilket korrelerar med uppgifter i sömndagbok.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "sömndagbok"
+    },
+    {
+      "audio": "audio/audio_0240_04.wav",
+      "sentence": "Vi går igenom patientens ifyllda sömndagbok för att analysera sömnmönster.",
+      "duration": 5.06,
+      "gender": "female",
+      "term": "sömndagbok"
+    },
+    {
+      "audio": "audio/audio_0240_05.wav",
+      "sentence": "Instruktioner gavs gällande korrekt ifyllande av sömndagbok.",
+      "duration": 3.72,
+      "gender": "male",
+      "term": "sömndagbok"
+    },
+    {
+      "audio": "audio/audio_0241_01.wav",
+      "sentence": "Patienten uppmanas föra sömndagboken i två veckor inför nästa besök.",
+      "duration": 4.27,
+      "gender": "female",
+      "term": "sömndagboken"
+    },
+    {
+      "audio": "audio/audio_0241_02.wav",
+      "sentence": "Genomgång av sömndagboken tyder på en oregelbunden sömnrytm.",
+      "duration": 3.99,
+      "gender": "male",
+      "term": "sömndagboken"
+    },
+    {
+      "audio": "audio/audio_0241_03.wav",
+      "sentence": "Vi diskuterade patientens sömndagbok och eventuella stressfaktorer.",
+      "duration": 3.95,
+      "gender": "female",
+      "term": "sömndagboken"
+    },
+    {
+      "audio": "audio/audio_0241_04.wav",
+      "sentence": "Sömndagboken visar en tydlig korrelation mellan sömnkvalitet och huvudvärk.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "sömndagboken"
+    },
+    {
+      "audio": "audio/audio_0241_05.wav",
+      "sentence": "Patienten har fyllt i sömndagboken bristfälligt, ny instruktion gavs.",
+      "duration": 4.32,
+      "gender": "male",
+      "term": "sömndagboken"
+    },
+    {
+      "audio": "audio/audio_0242_01.wav",
+      "sentence": "Palpation av talocruralled framkallar smärta anteriort, troligen ligamentskada.",
+      "duration": 4.74,
+      "gender": "female",
+      "term": "talocruralled"
+    },
+    {
+      "audio": "audio/audio_0242_02.wav",
+      "sentence": "Röntgen visar ingen fraktur i talocruralled, men fortsatt svullnad.",
+      "duration": 4.74,
+      "gender": "male",
+      "term": "talocruralled"
+    },
+    {
+      "audio": "audio/audio_0242_03.wav",
+      "sentence": "Patienten klagar över instabilitet i talocruralled vid belastning.",
+      "duration": 4.09,
+      "gender": "female",
+      "term": "talocruralled"
+    },
+    {
+      "audio": "audio/audio_0242_04.wav",
+      "sentence": "Vi rekommenderar fysioterapi för att stärka muskulaturen kring talocruralled.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "talocruralled"
+    },
+    {
+      "audio": "audio/audio_0242_05.wav",
+      "sentence": "Injektion av kortison administrerades intraartikulärt i talocruralled för smärtlindring.",
+      "duration": 5.34,
+      "gender": "male",
+      "term": "talocruralled"
+    },
+    {
+      "audio": "audio/audio_0243_01.wav",
+      "sentence": "Thompson test var positivt, vilket indikerar en total ruptur av akillessenan.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "Thompson test"
+    },
+    {
+      "audio": "audio/audio_0243_02.wav",
+      "sentence": "Vi utförde Thompson test för att utesluta akillesruptur efter fallet.",
+      "duration": 4.27,
+      "gender": "male",
+      "term": "Thompson test"
+    },
+    {
+      "audio": "audio/audio_0243_03.wav",
+      "sentence": "Patienten uppvisar svårigheter att plantarflektera foten trots negativt Thompson test.",
+      "duration": 5.34,
+      "gender": "female",
+      "term": "Thompson test"
+    },
+    {
+      "audio": "audio/audio_0243_04.wav",
+      "sentence": "Efter operationen genomfördes Thompson test för att utvärdera senans funktion.",
+      "duration": 5.11,
+      "gender": "female",
+      "term": "Thompson test"
+    },
+    {
+      "audio": "audio/audio_0243_05.wav",
+      "sentence": "Vid klinisk undersökning noteras en tydligt positiv Thompson test på vänster sida.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "Thompson test"
+    },
+    {
+      "audio": "audio/audio_0244_01.wav",
+      "sentence": "Patienten rapporterar god smärtlindring med sin egen TENS-apparat i ländryggen.",
+      "duration": 4.41,
+      "gender": "female",
+      "term": "TENS-apparat"
+    },
+    {
+      "audio": "audio/audio_0244_02.wav",
+      "sentence": "Vi diskuterade användningen av en TENS-apparat som ett komplement till farmakologisk behandling.",
+      "duration": 6.04,
+      "gender": "male",
+      "term": "TENS-apparat"
+    },
+    {
+      "audio": "audio/audio_0244_03.wav",
+      "sentence": "Jag instruerade patienten i korrekt användning av sin nya TENS-apparat.",
+      "duration": 4.09,
+      "gender": "female",
+      "term": "TENS-apparat"
+    },
+    {
+      "audio": "audio/audio_0244_04.wav",
+      "sentence": "Neurologisk undersökning visade ingen kontraindikation för användning av TENS-apparat.",
+      "duration": 5.34,
+      "gender": "female",
+      "term": "TENS-apparat"
+    },
+    {
+      "audio": "audio/audio_0244_05.wav",
+      "sentence": "Smärtan minskade signifikant efter 30 minuter med TENS-apparat på inställning X.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "TENS-apparat"
+    },
+    {
+      "audio": "audio/audio_0245_01.wav",
+      "sentence": "Patienten instruerades i användningen av TENS-apparaten för smärtlindring i ländryggen.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "TENS-apparaten"
+    },
+    {
+      "audio": "audio/audio_0245_02.wav",
+      "sentence": "Smärtan reducerades något efter 30 minuters användning av TENS-apparaten.",
+      "duration": 4.78,
+      "gender": "male",
+      "term": "TENS-apparaten"
+    },
+    {
+      "audio": "audio/audio_0245_03.wav",
+      "sentence": "Vi utesluter nervskada, men rekommenderar fortsatt behandling med TENS-apparaten.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "TENS-apparaten"
+    },
+    {
+      "audio": "audio/audio_0245_04.wav",
+      "sentence": "Patienten rapporterar god effekt av TENS-apparaten mot neuropatisk smärta.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "TENS-apparaten"
+    },
+    {
+      "audio": "audio/audio_0245_05.wav",
+      "sentence": "Funktionen hos TENS-apparaten kontrollerades; elektroderna placerades enligt anvisning.",
+      "duration": 5.8,
+      "gender": "male",
+      "term": "TENS-apparaten"
+    },
+    {
+      "audio": "audio/audio_0246_01.wav",
+      "sentence": "Palpation av tibialis anterior avslöjar ömhet längs muskelns förlopp distalt.",
+      "duration": 4.78,
+      "gender": "female",
+      "term": "tibialis anterior"
+    },
+    {
+      "audio": "audio/audio_0246_02.wav",
+      "sentence": "Svag dorsalflexion i fotleden talar för påverkan på tibialis anterior.",
+      "duration": 5.39,
+      "gender": "male",
+      "term": "tibialis anterior"
+    },
+    {
+      "audio": "audio/audio_0246_03.wav",
+      "sentence": "Patienten ordineras stretching av tibialis anterior för att minska smärtan.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "tibialis anterior"
+    },
+    {
+      "audio": "audio/audio_0246_04.wav",
+      "sentence": "Hon klagar över smärta i framsidan av underbenet, troligen tibialis anterior.",
+      "duration": 5.62,
+      "gender": "female",
+      "term": "tibialis anterior"
+    },
+    {
+      "audio": "audio/audio_0246_05.wav",
+      "sentence": "Elektromyografi (EMG) visade nedsatt funktion i tibialis anterior muskeln.",
+      "duration": 6.32,
+      "gender": "male",
+      "term": "tibialis anterior"
+    },
+    {
+      "audio": "audio/audio_0247_01.wav",
+      "sentence": "Palpation av tibialis posterior-senan framkallar smärta, misstanke om tendinit.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "tibialis posterior"
+    },
+    {
+      "audio": "audio/audio_0247_02.wav",
+      "sentence": "Svullnad medialt om fotleden, troligen relaterat till tibialis posterior dysfunktion.",
+      "duration": 5.48,
+      "gender": "male",
+      "term": "tibialis posterior"
+    },
+    {
+      "audio": "audio/audio_0247_03.wav",
+      "sentence": "Patienten ordineras ortopediska inlägg för att avlasta tibialis posterior-senan.",
+      "duration": 4.74,
+      "gender": "female",
+      "term": "tibialis posterior"
+    },
+    {
+      "audio": "audio/audio_0247_04.wav",
+      "sentence": "Smärta vid aktiv pronation, möjligen engagerande tibialis posterior muskeln.",
+      "duration": 5.53,
+      "gender": "female",
+      "term": "tibialis posterior"
+    },
+    {
+      "audio": "audio/audio_0247_05.wav",
+      "sentence": "MRT visar tecken på inflammation kring tibialis posterior-senan distalt.",
+      "duration": 5.11,
+      "gender": "male",
+      "term": "tibialis posterior"
+    },
+    {
+      "audio": "audio/audio_0248_01.wav",
+      "sentence": "Palpation av tibialis posterioris-pulsen visade en markant svaghet jämfört med kontralaterala sidan, vilket föranleder ytterligare undersökning.",
+      "duration": 9.33,
+      "gender": "female",
+      "term": "tibialis posteriors"
+    },
+    {
+      "audio": "audio/audio_0248_02.wav",
+      "sentence": "Patienten klagar över smärta medialt i fotleden som förvärras vid pronation, misstanke om tendinit i tibialis posterioris.",
+      "duration": 8.22,
+      "gender": "male",
+      "term": "tibialis posteriors"
+    },
+    {
+      "audio": "audio/audio_0248_03.wav",
+      "sentence": "Ultraljudsundersökningen bekräftade en partiell ruptur av tibialis posterioris-senan med associerad inflammation.",
+      "duration": 7.24,
+      "gender": "female",
+      "term": "tibialis posteriors"
+    },
+    {
+      "audio": "audio/audio_0248_04.wav",
+      "sentence": "Behandlingen inleds med ortopediska inlägg för att stödja fotvalvet och avlasta tibialis posterioris-senan, kombinerat med sjukgymnastik.",
+      "duration": 9.8,
+      "gender": "female",
+      "term": "tibialis posteriors"
+    },
+    {
+      "audio": "audio/audio_0248_05.wav",
+      "sentence": "Återbesök planeras om sex veckor för utvärdering av effekten av behandlingen och funktionen i tibialis posterioris.",
+      "duration": 7.34,
+      "gender": "male",
+      "term": "tibialis posteriors"
+    },
+    {
+      "audio": "audio/audio_0249_01.wav",
+      "sentence": "Palpation av tibialis posterior-scenan framkallar smärta, misstänkt tendinit.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "tibialis posterior-scenan"
+    },
+    {
+      "audio": "audio/audio_0249_02.wav",
+      "sentence": "Patienten upplever medial fotledssmärta relaterad till tibialis posterior-scenan.",
+      "duration": 5.34,
+      "gender": "male",
+      "term": "tibialis posterior-scenan"
+    },
+    {
+      "audio": "audio/audio_0249_03.wav",
+      "sentence": "Svullnad och ömhet noterades längs tibialis posterior-scenan vid belastning.",
+      "duration": 4.6,
+      "gender": "female",
+      "term": "tibialis posterior-scenan"
+    },
+    {
+      "audio": "audio/audio_0249_04.wav",
+      "sentence": "Vi rekommenderar ortopediska inlägg för att avlasta tibialis posterior-scenan.",
+      "duration": 5.25,
+      "gender": "female",
+      "term": "tibialis posterior-scenan"
+    },
+    {
+      "audio": "audio/audio_0249_05.wav",
+      "sentence": "MR visar inflammation i och omkring tibialis posterior-scenan.",
+      "duration": 4.41,
+      "gender": "male",
+      "term": "tibialis posterior-scenan"
+    },
+    {
+      "audio": "audio/audio_0250_01.wav",
+      "sentence": "Patienten instruerades i korrekt tibialis posterior-träning för att stärka muskulaturen.",
+      "duration": 5.06,
+      "gender": "female",
+      "term": "tibialis posterior-träning"
+    },
+    {
+      "audio": "audio/audio_0250_02.wav",
+      "sentence": "Vi initierar tibialis posterior-träning för att adressera patientens pes planus.",
+      "duration": 4.83,
+      "gender": "male",
+      "term": "tibialis posterior-träning"
+    },
+    {
+      "audio": "audio/audio_0250_03.wav",
+      "sentence": "Svaghet vid manuell testning tyder på behov av tibialis posterior-träning.",
+      "duration": 4.64,
+      "gender": "female",
+      "term": "tibialis posterior-träning"
+    },
+    {
+      "audio": "audio/audio_0250_04.wav",
+      "sentence": "Smärtan minskade efter två veckors regelbunden tibialis posterior-träning.",
+      "duration": 5.06,
+      "gender": "female",
+      "term": "tibialis posterior-träning"
+    },
+    {
+      "audio": "audio/audio_0250_05.wav",
+      "sentence": "Röntgen visar inga frakturer; rekommenderar fortsatt tibialis posterior-träning.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "tibialis posterior-träning"
+    },
+    {
+      "audio": "audio/audio_0251_01.wav",
+      "sentence": "Palpationsömhet noterades paravertebralt längs hela thoracalryggen.",
+      "duration": 3.95,
+      "gender": "female",
+      "term": "thoracalryggen"
+    },
+    {
+      "audio": "audio/audio_0251_02.wav",
+      "sentence": "Patienten beskriver smärta utstrålande från thoracalryggen till bröstkorgen.",
+      "duration": 4.69,
+      "gender": "male",
+      "term": "thoracalryggen"
+    },
+    {
+      "audio": "audio/audio_0251_03.wav",
+      "sentence": "MR-undersökning av thoracalryggen visar tecken på diskbråck Th5-Th6.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "thoracalryggen"
+    },
+    {
+      "audio": "audio/audio_0251_04.wav",
+      "sentence": "Mobilisering av thoracalryggen utfördes av fysioterapeut enligt ordination.",
+      "duration": 5.2,
+      "gender": "female",
+      "term": "thoracalryggen"
+    },
+    {
+      "audio": "audio/audio_0251_05.wav",
+      "sentence": "Kyfosen i thoracalryggen bedöms vara måttlig vid inspektion.",
+      "duration": 3.53,
+      "gender": "male",
+      "term": "thoracalryggen"
+    },
+    {
+      "audio": "audio/audio_0252_01.wav",
+      "sentence": "Patienten remitteras till fysioterapi för utvärdering inför eventuell traktionsbehandling.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "traktionsbehandling"
+    },
+    {
+      "audio": "audio/audio_0252_02.wav",
+      "sentence": "Smärtan minskade signifikant efter två veckors traktionsbehandling av cervikalcolumna.",
+      "duration": 5.25,
+      "gender": "male",
+      "term": "traktionsbehandling"
+    },
+    {
+      "audio": "audio/audio_0252_03.wav",
+      "sentence": "Vi bedömer att patienten kan ha nytta av traktionsbehandling mot ländryggssmärtan.",
+      "duration": 4.41,
+      "gender": "female",
+      "term": "traktionsbehandling"
+    },
+    {
+      "audio": "audio/audio_0252_04.wav",
+      "sentence": "Röntgen visar inga kontraindikationer för traktionsbehandling, enligt radiologen.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "traktionsbehandling"
+    },
+    {
+      "audio": "audio/audio_0252_05.wav",
+      "sentence": "Patienten rapporterar ökad smärta vid användning av den givna traktionsbehandlingen.",
+      "duration": 5.02,
+      "gender": "male",
+      "term": "traktionsbehandling"
+    },
+    {
+      "audio": "audio/audio_0253_01.wav",
+      "sentence": "Palpation av trochlea framkallar smärta, misstanke om trochleit.",
+      "duration": 3.99,
+      "gender": "female",
+      "term": "trochlea"
+    },
+    {
+      "audio": "audio/audio_0253_02.wav",
+      "sentence": "Smärta medialt om humerus, troligen engagemang av trochlea.",
+      "duration": 4.04,
+      "gender": "male",
+      "term": "trochlea"
+    },
+    {
+      "audio": "audio/audio_0253_03.wav",
+      "sentence": "Vid artroskopi noterades broskskada grad II på trochlea.",
+      "duration": 3.62,
+      "gender": "female",
+      "term": "trochlea"
+    },
+    {
+      "audio": "audio/audio_0253_04.wav",
+      "sentence": "Postoperativt: mobilisering av armbågen med fokus på trochlea.",
+      "duration": 4.41,
+      "gender": "female",
+      "term": "trochlea"
+    },
+    {
+      "audio": "audio/audio_0253_05.wav",
+      "sentence": "Patienten beskriver huggsmärta lokaliserad över trochlea vid pronation.",
+      "duration": 4.64,
+      "gender": "male",
+      "term": "trochlea"
+    },
+    {
+      "audio": "audio/audio_0254_01.wav",
+      "sentence": "Patienten ordineras nu Trusopt ögondroppar, två gånger dagligen i båda ögonen.",
+      "duration": 4.83,
+      "gender": "female",
+      "term": "Trusopt"
+    },
+    {
+      "audio": "audio/audio_0254_02.wav",
+      "sentence": "Trycket sjönk signifikant efter insättning av Trusopt; fortsatt monitorering.",
+      "duration": 4.46,
+      "gender": "male",
+      "term": "Trusopt"
+    },
+    {
+      "audio": "audio/audio_0254_03.wav",
+      "sentence": "Hon klagar över sveda i ögonen, trots användning av Trusopt.",
+      "duration": 3.48,
+      "gender": "female",
+      "term": "Trusopt"
+    },
+    {
+      "audio": "audio/audio_0254_04.wav",
+      "sentence": "Vid undersökning noteras normal hornhinna, trots behandling med Trusopt.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "Trusopt"
+    },
+    {
+      "audio": "audio/audio_0254_05.wav",
+      "sentence": "Fråga om byte av Trusopt på grund av utebliven effekt.",
+      "duration": 3.16,
+      "gender": "male",
+      "term": "Trusopt"
+    },
+    {
+      "audio": "audio/audio_0255_01.wav",
+      "sentence": "Palpation över tuberkulum minus framkallar smärta, misstanke om rotatorcuffruptur.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "tuberkulum minus"
+    },
+    {
+      "audio": "audio/audio_0255_02.wav",
+      "sentence": "MR visar benmärgsödem i humerus, nära tuberkulum minus.",
+      "duration": 3.53,
+      "gender": "male",
+      "term": "tuberkulum minus"
+    },
+    {
+      "audio": "audio/audio_0255_03.wav",
+      "sentence": "Injektion med kortison administrerades lokalt vid tuberkulum minus.",
+      "duration": 4.23,
+      "gender": "female",
+      "term": "tuberkulum minus"
+    },
+    {
+      "audio": "audio/audio_0255_04.wav",
+      "sentence": "Patienten klagar över värk lokaliserad djupt mot tuberkulum minus.",
+      "duration": 4.69,
+      "gender": "female",
+      "term": "tuberkulum minus"
+    },
+    {
+      "audio": "audio/audio_0255_05.wav",
+      "sentence": "Vid internrotation noteras krepitering kring tuberkulum minus.",
+      "duration": 3.62,
+      "gender": "male",
+      "term": "tuberkulum minus"
+    },
+    {
+      "audio": "audio/audio_0256_01.wav",
+      "sentence": "Patienten uppvisar svårigheter att utföra fullgod tåhävning på vänster ben.",
+      "duration": 4.46,
+      "gender": "female",
+      "term": "tåhävning"
+    },
+    {
+      "audio": "audio/audio_0256_02.wav",
+      "sentence": "Smärta vid tåhävning kan indikera en ruptur i akillessenan.",
+      "duration": 3.76,
+      "gender": "male",
+      "term": "tåhävning"
+    },
+    {
+      "audio": "audio/audio_0256_03.wav",
+      "sentence": "Patienten ordineras tåhävning som del av rehabiliteringen efter fotledsfrakturen.",
+      "duration": 4.74,
+      "gender": "female",
+      "term": "tåhävning"
+    },
+    {
+      "audio": "audio/audio_0256_04.wav",
+      "sentence": "Hon beskriver en molande värk i vaden vid varje tåhävning.",
+      "duration": 3.72,
+      "gender": "female",
+      "term": "tåhävning"
+    },
+    {
+      "audio": "audio/audio_0256_05.wav",
+      "sentence": "Kraften i gastrocnemius bedöms genom enkelbent tåhävning.",
+      "duration": 3.58,
+      "gender": "male",
+      "term": "tåhävning"
+    },
+    {
+      "audio": "audio/audio_0257_01.wav",
+      "sentence": "Patienten uppvisar nedsatt kraft i höger vadmuskulatur vid tåhävningar.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "tåhävningar"
+    },
+    {
+      "audio": "audio/audio_0257_02.wav",
+      "sentence": "Smärta i hälsenan förvärras signifikant vid utförande av tåhävningar.",
+      "duration": 4.64,
+      "gender": "male",
+      "term": "tåhävningar"
+    },
+    {
+      "audio": "audio/audio_0257_03.wav",
+      "sentence": "Vi ordinerar dagliga tåhävningar för att stärka gastrocnemius och soleus.",
+      "duration": 4.5,
+      "gender": "female",
+      "term": "tåhävningar"
+    },
+    {
+      "audio": "audio/audio_0257_04.wav",
+      "sentence": "Efter operationen är patienten fortfarande oförmögen till fullständiga tåhävningar.",
+      "duration": 5.34,
+      "gender": "female",
+      "term": "tåhävningar"
+    },
+    {
+      "audio": "audio/audio_0257_05.wav",
+      "sentence": "Jag misstänker bristning baserat på smärta och oförmåga till tåhävningar.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "tåhävningar"
+    },
+    {
+      "audio": "audio/audio_0258_01.wav",
+      "sentence": "Patienten ordineras tåhävningsövningar för att stärka vadmuskulaturen efter frakturen.",
+      "duration": 5.02,
+      "gender": "female",
+      "term": "tåhävningsövningar"
+    },
+    {
+      "audio": "audio/audio_0258_02.wav",
+      "sentence": "Vid undersökningen noterades svaghet i gastrocnemius, patienten får testa tåhävningsövningar.",
+      "duration": 6.04,
+      "gender": "male",
+      "term": "tåhävningsövningar"
+    },
+    {
+      "audio": "audio/audio_0258_03.wav",
+      "sentence": "Smärtan förvärras vid tåhävningsövningar, vilket tyder på eventuell hälseneinflammation.",
+      "duration": 4.97,
+      "gender": "female",
+      "term": "tåhävningsövningar"
+    },
+    {
+      "audio": "audio/audio_0258_04.wav",
+      "sentence": "Funktionen i fotleden förbättrades markant efter regelbundna tåhävningsövningar.",
+      "duration": 5.25,
+      "gender": "female",
+      "term": "tåhävningsövningar"
+    },
+    {
+      "audio": "audio/audio_0258_05.wav",
+      "sentence": "Vi instruerade patienten att utföra tåhävningsövningar dagligen för att minska risken för återfall.",
+      "duration": 6.04,
+      "gender": "male",
+      "term": "tåhävningsövningar"
+    },
+    {
+      "audio": "audio/audio_0259_01.wav",
+      "sentence": "Patienten uppvisar nedsatt känsel i ulnart dermatom i vänster hand.",
+      "duration": 4.18,
+      "gender": "female",
+      "term": "ulnart"
+    },
+    {
+      "audio": "audio/audio_0259_02.wav",
+      "sentence": "Vid palpation noteras ömhet över ulnart collateralligament i tummens grundled.",
+      "duration": 4.92,
+      "gender": "male",
+      "term": "ulnart"
+    },
+    {
+      "audio": "audio/audio_0259_03.wav",
+      "sentence": "Svullnad och smärta accentueras vid ulnart deviation av handleden.",
+      "duration": 3.95,
+      "gender": "female",
+      "term": "ulnart"
+    },
+    {
+      "audio": "audio/audio_0259_04.wav",
+      "sentence": "Ulnart nervkompression misstänks; neurografi ordineras för vidare utredning.",
+      "duration": 5.53,
+      "gender": "female",
+      "term": "ulnart"
+    },
+    {
+      "audio": "audio/audio_0259_05.wav",
+      "sentence": "Gipset är anpassat för att minimera belastningen på ulnart sidan av frakturen.",
+      "duration": 4.74,
+      "gender": "male",
+      "term": "ulnart"
+    },
+    {
+      "audio": "audio/audio_0260_01.wav",
+      "sentence": "Neurologisk undersökning visade UA bortsett från lätt tremor.",
+      "duration": 3.76,
+      "gender": "female",
+      "term": "UA"
+    },
+    {
+      "audio": "audio/audio_0260_02.wav",
+      "sentence": "Patienten klagar över buksmärtor, men bukstatus är UA.",
+      "duration": 3.58,
+      "gender": "male",
+      "term": "UA"
+    },
+    {
+      "audio": "audio/audio_0260_03.wav",
+      "sentence": "Blodtrycket är UA, vi fortsätter med nuvarande behandling.",
+      "duration": 3.3,
+      "gender": "female",
+      "term": "UA"
+    },
+    {
+      "audio": "audio/audio_0260_04.wav",
+      "sentence": "Lungorna auskulteras UA bilateralt, ingen ronki eller rassel.",
+      "duration": 4.37,
+      "gender": "female",
+      "term": "UA"
+    },
+    {
+      "audio": "audio/audio_0260_05.wav",
+      "sentence": "EKG visar UA, men patienten har intermittent palpitationer.",
+      "duration": 3.62,
+      "gender": "male",
+      "term": "UA"
+    },
+    {
+      "audio": "audio/audio_0261_01.wav",
+      "sentence": "Patienten uppvisade tydlig osäkerhet under vacklingstest, vilket talar för vestibulär dysfunktion.",
+      "duration": 5.85,
+      "gender": "female",
+      "term": "vacklingstest"
+    },
+    {
+      "audio": "audio/audio_0261_02.wav",
+      "sentence": "Vi genomförde ett vacklingstest för att utvärdera patientens balansförmåga efter traumat.",
+      "duration": 5.39,
+      "gender": "male",
+      "term": "vacklingstest"
+    },
+    {
+      "audio": "audio/audio_0261_03.wav",
+      "sentence": "Efter rehabiliteringen förbättrades resultatet av vacklingstest markant, vilket är positivt.",
+      "duration": 5.85,
+      "gender": "female",
+      "term": "vacklingstest"
+    },
+    {
+      "audio": "audio/audio_0261_04.wav",
+      "sentence": "Hon klagade över yrsel som förvärrades under vacklingstestet.",
+      "duration": 3.62,
+      "gender": "female",
+      "term": "vacklingstest"
+    },
+    {
+      "audio": "audio/audio_0261_05.wav",
+      "sentence": "Ett positivt vacklingstest bekräftar misstanken om cerebellär ataxi.",
+      "duration": 4.27,
+      "gender": "male",
+      "term": "vacklingstest"
+    },
+    {
+      "audio": "audio/audio_0262_01.wav",
+      "sentence": "Palpationsömhet noterades över vastus medialis vid knäextension.",
+      "duration": 3.99,
+      "gender": "female",
+      "term": "vastus medialis"
+    },
+    {
+      "audio": "audio/audio_0262_02.wav",
+      "sentence": "Atrofi av vastus medialis ses tydligt jämfört med kontralaterala sidan.",
+      "duration": 5.34,
+      "gender": "male",
+      "term": "vastus medialis"
+    },
+    {
+      "audio": "audio/audio_0262_03.wav",
+      "sentence": "Patienten klagar över smärta i vastus medialis efter löpning.",
+      "duration": 3.44,
+      "gender": "female",
+      "term": "vastus medialis"
+    },
+    {
+      "audio": "audio/audio_0262_04.wav",
+      "sentence": "Styrketräning fokuserad på vastus medialis ordineras som rehabilitering.",
+      "duration": 4.92,
+      "gender": "female",
+      "term": "vastus medialis"
+    },
+    {
+      "audio": "audio/audio_0262_05.wav",
+      "sentence": "Svaghet i vastus medialis bidrar troligen till knäinstabiliteten.",
+      "duration": 4.55,
+      "gender": "male",
+      "term": "vastus medialis"
+    },
+    {
+      "audio": "audio/audio_0263_01.wav",
+      "sentence": "Höger knä visar tydlig valgusvackling vid belastningstest.",
+      "duration": 3.39,
+      "gender": "female",
+      "term": "valgusvackling"
+    },
+    {
+      "audio": "audio/audio_0263_02.wav",
+      "sentence": "Patienten beskriver smärta medialt i knäleden, accentuerad vid valgusvackling.",
+      "duration": 5.2,
+      "gender": "male",
+      "term": "valgusvackling"
+    },
+    {
+      "audio": "audio/audio_0263_03.wav",
+      "sentence": "Vi misstänker medial kollateralligamentskada på grund av positiv valgusvackling.",
+      "duration": 4.88,
+      "gender": "female",
+      "term": "valgusvackling"
+    },
+    {
+      "audio": "audio/audio_0263_04.wav",
+      "sentence": "Tejpa knät för att minska valgusvackling under aktivitet.",
+      "duration": 4.64,
+      "gender": "male",
+      "term": "valgusvackling"
+    },
+    {
+      "audio": "audio/audio_0263_05.wav",
+      "sentence": "Postoperativt noterades minskad valgusvackling jämfört med preoperativ status.",
+      "duration": 5.6,
+      "gender": "female",
+      "term": "valgusvackling"
+    },
+    {
+      "audio": "audio/audio_0264_01.wav",
+      "sentence": "Patienten klagar över smärta vid vertikaldrag i nacken, främst vänster sida.",
+      "duration": 5.52,
+      "gender": "female",
+      "term": "vertikaldrag"
+    },
+    {
+      "audio": "audio/audio_0264_02.wav",
+      "sentence": "Undersökningen visade tydligt positivt vertikaldrag i höger axelled vid abduktion.",
+      "duration": 5.52,
+      "gender": "female",
+      "term": "vertikaldrag"
+    },
+    {
+      "audio": "audio/audio_0264_03.wav",
+      "sentence": "Vertikaldrag i käken utlöste kraftig smärta; differentialdiagnos temporomandibulär dysfunktion.",
+      "duration": 8.28,
+      "gender": "male",
+      "term": "vertikaldrag"
+    },
+    {
+      "audio": "audio/audio_0264_04.wav",
+      "sentence": "Efter manipulation av kotpelaren rapporterar patienten minskat vertikaldrag och mindre stelhet.",
+      "duration": 6.8,
+      "gender": "male",
+      "term": "vertikaldrag"
+    },
+    {
+      "audio": "audio/audio_0264_05.wav",
+      "sentence": "Provocerande vertikaldrag i armen framkallade parestesier i fingrarna, misstänker nervinklämning.",
+      "duration": 7.16,
+      "gender": "female",
+      "term": "vertikaldrag"
+    },
+    {
+      "audio": "audio/audio_0265_01.wav",
+      "sentence": "Palpation av buken visar tydlig ömhet vänstersidig nedre kvadrant.",
+      "duration": 5.0,
+      "gender": "female",
+      "term": "vänstersidig"
+    },
+    {
+      "audio": "audio/audio_0265_02.wav",
+      "sentence": "Patienten klagar över vänstersidig bröstsmärta som förvärras vid djupandning.",
+      "duration": 5.44,
+      "gender": "female",
+      "term": "vänstersidig"
+    },
+    {
+      "audio": "audio/audio_0265_03.wav",
+      "sentence": "EKG visar tecken på vänstersidig hypertrofi.",
+      "duration": 3.84,
+      "gender": "male",
+      "term": "vänstersidig"
+    },
+    {
+      "audio": "audio/audio_0265_04.wav",
+      "sentence": "Vi initierar vänstersidig nervblocksbehandling för att lindra smärtan.",
+      "duration": 5.2,
+      "gender": "male",
+      "term": "vänstersidig"
+    },
+    {
+      "audio": "audio/audio_0265_05.wav",
+      "sentence": "Auskultation av lungorna avtäcker rassel vänstersidig basalt.",
+      "duration": 5.24,
+      "gender": "female",
+      "term": "vänstersidig"
+    },
+    {
+      "audio": "audio/audio_0266_01.wav",
+      "sentence": "Smärtstillande ordinerat, patienten kan ta tablett Ipren 400 mg åter vid behov.",
+      "duration": 7.24,
+      "gender": "female",
+      "term": "åter vid behov"
+    },
+    {
+      "audio": "audio/audio_0266_02.wav",
+      "sentence": "Patienten instruerades att kontakta vårdcentralen åter vid behov vid försämring.",
+      "duration": 5.6,
+      "gender": "female",
+      "term": "åter vid behov"
+    },
+    {
+      "audio": "audio/audio_0266_03.wav",
+      "sentence": "Recept på hostmedicin utskrivet, patienten kan använda detta åter vid behov.",
+      "duration": 5.84,
+      "gender": "male",
+      "term": "åter vid behov"
+    },
+    {
+      "audio": "audio/audio_0266_04.wav",
+      "sentence": "Vid ihållande illamående, ta Ondansetron 4 mg åter vid behov.",
+      "duration": 5.96,
+      "gender": "male",
+      "term": "åter vid behov"
+    },
+    {
+      "audio": "audio/audio_0266_05.wav",
+      "sentence": "Patienten uppmanas söka akut åter vid behov av andningssvårigheter.",
+      "duration": 5.16,
+      "gender": "female",
+      "term": "åter vid behov"
+    },
+    {
+      "audio": "audio/audio_0267_01.wav",
+      "sentence": "Patienten uppvisar tydlig överpronation i stående och gång, vilket påverkar knäleden.",
+      "duration": 5.88,
+      "gender": "female",
+      "term": "överpronation"
+    },
+    {
+      "audio": "audio/audio_0267_02.wav",
+      "sentence": "Diagnosen är pes planus med åtföljande överpronation, vilket förklarar patientens smärta.",
+      "duration": 6.0,
+      "gender": "female",
+      "term": "överpronation"
+    },
+    {
+      "audio": "audio/audio_0267_03.wav",
+      "sentence": "Vi rekommenderar ortopediska inlägg för att korrigera överpronation och minska belastningen.",
+      "duration": 6.8,
+      "gender": "male",
+      "term": "överpronation"
+    },
+    {
+      "audio": "audio/audio_0267_04.wav",
+      "sentence": "Hon klagar över smärta i fotvalvet, sannolikt relaterat till hennes uttalade överpronation.",
+      "duration": 6.68,
+      "gender": "male",
+      "term": "överpronation"
+    },
+    {
+      "audio": "audio/audio_0267_05.wav",
+      "sentence": "Vid belastning observeras en signifikant medial kollaps och därav följande överpronation.",
+      "duration": 6.56,
+      "gender": "female",
+      "term": "överpronation"
+    },
+    {
+      "audio": "audio/audio_0268_01.wav",
+      "sentence": "Patienten uppger att hen självmedicinerat baserat på information från WebDoc.",
+      "duration": 5.2,
+      "gender": "female",
+      "term": "WebDoc"
+    },
+    {
+      "audio": "audio/audio_0268_02.wav",
+      "sentence": "Jag rekommenderade patienten att sluta använda WebDoc för medicinska råd.",
+      "duration": 5.28,
+      "gender": "female",
+      "term": "WebDoc"
+    },
+    {
+      "audio": "audio/audio_0268_03.wav",
+      "sentence": "Differentialdiagnosen inkluderar tillstånd felaktigt föreslagna av WebDoc.",
+      "duration": 4.96,
+      "gender": "male",
+      "term": "WebDoc"
+    },
+    {
+      "audio": "audio/audio_0268_04.wav",
+      "sentence": "Patienten verkar orolig, möjligen på grund av felaktig information från WebDoc.",
+      "duration": 6.08,
+      "gender": "male",
+      "term": "WebDoc"
+    },
+    {
+      "audio": "audio/audio_0268_05.wav",
+      "sentence": "Vi diskuterade begränsningarna med att använda WebDoc för självdiagnos.",
+      "duration": 5.08,
+      "gender": "female",
+      "term": "WebDoc"
+    },
+    {
+      "audio": "audio/audio_0269_01.wav",
+      "sentence": "Patienten har remitterats till fysioterapi för behandling av smärtan, efter att Carasent-systemet identifierat en hög risk för kronicitet.",
+      "duration": 7.64,
+      "gender": "female",
+      "term": "Carasent"
+    },
+    {
+      "audio": "audio/audio_0269_02.wav",
+      "sentence": "Vi kommer att följa upp patientens framsteg med hjälp av Carasent-plattformen och justera behandlingsplanen vid behov.",
+      "duration": 6.84,
+      "gender": "female",
+      "term": "Carasent"
+    },
+    {
+      "audio": "audio/audio_0269_03.wav",
+      "sentence": "Vid undersökningen observerades en tydlig minskning av rörligheten, vilket bekräftades av mätdata från Carasent.",
+      "duration": 7.52,
+      "gender": "male",
+      "term": "Carasent"
+    },
+    {
+      "audio": "audio/audio_0269_04.wav",
+      "sentence": "Patienten beskriver en ihållande värk i ländryggen, som enligt Carasent-enkäten påverkar hennes dagliga aktiviteter signifikant.",
+      "duration": 8.56,
+      "gender": "male",
+      "term": "Carasent"
+    },
+    {
+      "audio": "audio/audio_0269_05.wav",
+      "sentence": "Baserat på den samlade informationen, inklusive Carasent-analysen, misstänker vi en kombination av facettsyndrom och muskelspänningar.",
+      "duration": 8.8,
+      "gender": "female",
+      "term": "Carasent"
+    }
+  ]
+}

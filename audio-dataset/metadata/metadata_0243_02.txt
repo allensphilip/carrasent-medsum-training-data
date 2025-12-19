@@ -1,0 +1,1 @@
+Vi utförde Thompson test för att utesluta akillesruptur efter fallet.

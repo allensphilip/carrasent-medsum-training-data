@@ -1,0 +1,1 @@
+Diagnosen baseras på klinisk bild och uttalad palpationsömhet i området.

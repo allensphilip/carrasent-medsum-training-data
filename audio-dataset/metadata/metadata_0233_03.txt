@@ -1,0 +1,1 @@
+Balansen testades med hjälp av Rombergs test samt stående på en stepbräda.

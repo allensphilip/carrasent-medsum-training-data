@@ -1,0 +1,1 @@
+Vi överväger att initiera behandling baserat på resultatet av SLUMP-test.

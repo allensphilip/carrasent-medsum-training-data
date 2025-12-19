@@ -1,0 +1,1 @@
+Vi diskuterade begränsningarna med att använda WebDoc för självdiagnos.
