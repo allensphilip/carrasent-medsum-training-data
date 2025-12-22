@@ -29,11 +29,8 @@ import numpy as np
 
 @dataclass
 class TrainingConfig:
-    # Model - Use your fine-tuned model to continue training
-    # Option 1: Start fresh from base model
-    # model_name: str = "KBLab/kb-whisper-large"
-    # Option 2: Continue from your fine-tuned checkpoint (RECOMMENDED)
-    model_name: str = "./whisper-finetuned"  # Point to your trained model
+    # Model - Start fresh from base KB-Whisper large
+    model_name: str = "KBLab/kb-whisper-large"
 
     # Dataset (replace with your dataset)
     dataset_name: str = "mozilla-foundation/common_voice_11_0"
@@ -68,17 +65,16 @@ class TrainingConfig:
     # Contains train.jsonl, validation.jsonl, test.jsonl
     local_data_path: str = "./data"
 
-    # Training parameters - BALANCED FOR QUALITY
-    # New output dir for continued training
-    output_dir: str = "./whisper-finetuned-medical"
-    num_train_epochs: int = 3  # Fewer epochs since already fine-tuned
+    # Training parameters - SINGLE EPOCH TEST RUN
+    output_dir: str = "./whisper-finetuned-v3"
+    num_train_epochs: int = 1  # Single epoch to test
     per_device_train_batch_size: int = 8  # Moderate batch size
     per_device_eval_batch_size: int = 8
     gradient_accumulation_steps: int = 4  # Effective batch size: 32
 
-    # Learning rate strategy - LOWER for continued fine-tuning
-    learning_rate: float = 1e-5  # Lower LR when continuing from checkpoint
-    warmup_ratio: float = 0.05  # Less warmup needed
+    # Learning rate strategy - VERY SLOW for careful training
+    learning_rate: float = 1e-6  # Very slow learning rate
+    warmup_ratio: float = 0.1  # More warmup for fresh start
     lr_scheduler_type: str = "cosine"  # Cosine decay works best
     weight_decay: float = 0.01  # Regularization
     max_grad_norm: float = 1.0  # Gradient clipping
@@ -102,7 +98,8 @@ class TrainingConfig:
     greater_is_better: bool = False
 
     # Checkpoint management
-    resume_from_checkpoint: bool = True  # Auto-resume if checkpoint exists
+    # Start fresh (we cleaned old checkpoints)
+    resume_from_checkpoint: bool = False
     save_safetensors: bool = True  # Use safetensors format (recommended)
     save_only_model: bool = False  # Save optimizer state for resuming
 
@@ -779,9 +776,9 @@ def configure_model_for_training(model, processor, config):
         model.config.use_cache = False
         model.gradient_checkpointing_enable()
 
-    # Configure generation settings using GenerationConfig (best practice)
-    from transformers import GenerationConfig
-    gen_config = GenerationConfig.from_model_config(model.config)
+    # Configure generation settings using the model's existing GenerationConfig
+    # This preserves Whisper-specific attributes like lang_to_id
+    gen_config = model.generation_config
 
     if config.force_language:
         # Avoid redundant forced_decoder_ids if task/language already set in gen_config

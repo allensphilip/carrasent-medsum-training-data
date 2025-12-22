@@ -1,67 +1,135 @@
-{"audio_filepath": "../audio-dataset/audio/audio_0214_01.wav", "text": "Patienten instruerades i utförandet av sleepers stretch för ökad rörlighet.", "duration": 4.78, "gender": "male", "term": "sleepers stretch"}
-{"audio_filepath": "../audio-dataset/audio/audio_0171_03.wav", "text": "Målet med rehabiliteringen är att förbättra quadricepsaktivering och knästabilitet.", "duration": 4.69, "gender": "female", "term": "quadricepsaktivering"}
-{"audio_filepath": "../audio-dataset/audio/audio_0212_05.wav", "text": "Patienten klagar över kronisk smärta, skelettröntgen planeras snarast.", "duration": 4.41, "gender": "female", "term": "skelettröntgen"}
-{"audio_filepath": "../audio-dataset/audio/audio_0231_01.wav", "text": "Vi planerar nu en försiktig \"step down\" av kortikosteroiddosen.", "duration": 3.85, "gender": "male", "term": "step down"}
-{"audio_filepath": "../audio-dataset/audio/audio_0263_03.wav", "text": "Vi misstänker medial kollateralligamentskada på grund av positiv valgusvackling.", "duration": 4.88, "gender": "female", "term": "valgusvackling"}
-{"audio_filepath": "../audio-dataset/audio/audio_0262_02.wav", "text": "Atrofi av vastus medialis ses tydligt jämfört med kontralaterala sidan.", "duration": 5.34, "gender": "male", "term": "vastus medialis"}
-{"audio_filepath": "../audio-dataset/audio/audio_0158_05.wav", "text": "Kontroll efter 1 vecka om kvarstående besvär och palpationsöm malleoler.", "duration": 5.43, "gender": "female", "term": "palpationsöm malleoler"}
-{"audio_filepath": "../audio-dataset/audio/audio_0266_04.wav", "text": "Vid ihållande illamående, ta Ondansetron 4 mg åter vid behov.", "duration": 5.96, "gender": "male", "term": "åter vid behov"}
-{"audio_filepath": "../audio-dataset/audio/audio_0154_03.wav", "text": "Vi remitterar patienten till fysioterapi för patellofemoral smärta.", "duration": 4.64, "gender": "male", "term": "patellofemoral"}
-{"audio_filepath": "../audio-dataset/audio/audio_0197_03.wav", "text": "MR-bilden visar broskskada retropattelärt, grad II enligt Outerbridge.", "duration": 5.06, "gender": "male", "term": "retropattelärt"}
-{"audio_filepath": "../audio-dataset/audio/audio_0184_05.wav", "text": "Postoperativt är målet att återfå full quadricepsstyrka snarast möjligt.", "duration": 4.64, "gender": "female", "term": "quadricepsstyrka"}
-{"audio_filepath": "../audio-dataset/audio/audio_0147_03.wav", "text": "Vi ordinerar en handledsortos för att stabilisera karpaltunneln.", "duration": 3.76, "gender": "male", "term": "ortosen"}
-{"audio_filepath": "../audio-dataset/audio/audio_0152_03.wav", "text": "Behandling inkluderar fysioterapi för att minska patellarsenans och öka stabiliteten.", "duration": 5.06, "gender": "male", "term": "patellarsenans"}
-{"audio_filepath": "../audio-dataset/audio/audio_0177_03.wav", "text": "Rehabiliteringen fokuserar på att återställa full quadricepsfunktion efter operationen.", "duration": 5.06, "gender": "female", "term": "quadricepsfunktion"}
-{"audio_filepath": "../audio-dataset/audio/audio_0256_03.wav", "text": "Patienten ordineras tåhävning som del av rehabiliteringen efter fotledsfrakturen.", "duration": 4.74, "gender": "female", "term": "tåhävning"}
-{"audio_filepath": "../audio-dataset/audio/audio_0212_02.wav", "text": "Misstanke om fraktur i handleden, varför skelettröntgen beställdes akut.", "duration": 5.15, "gender": "female", "term": "skelettröntgen"}
-{"audio_filepath": "../audio-dataset/audio/audio_0198_02.wav", "text": "MR visar en fullständig ruptur av supraspinatus i rotatorkuff.", "duration": 4.5, "gender": "female", "term": "rotatorkuff"}
-{"audio_filepath": "../audio-dataset/audio/audio_0251_02.wav", "text": "Patienten beskriver smärta utstrålande från thoracalryggen till bröstkorgen.", "duration": 4.69, "gender": "male", "term": "thoracalryggen"}
-{"audio_filepath": "../audio-dataset/audio/audio_0154_02.wav", "text": "MR visar tecken på begynnande artros i patellofemorala leden.", "duration": 3.81, "gender": "female", "term": "patellofemoral"}
-{"audio_filepath": "../audio-dataset/audio/audio_0215_04.wav", "text": "Smärtan är oförändrad, trots given medicin och SLR UA.", "duration": 3.67, "gender": "male", "term": "SLR UA"}
-{"audio_filepath": "../audio-dataset/audio/audio_0163_04.wav", "text": "Hon beskriver smärta och instabilitet i fotleden, troligen relaterat till peroneussenorna.", "duration": 6.13, "gender": "male", "term": "peroneussenorna"}
-{"audio_filepath": "../audio-dataset/audio/audio_0248_01.wav", "text": "Palpation av tibialis posterioris-pulsen visade en markant svaghet jämfört med kontralaterala sidan, vilket föranleder ytterligare undersökning.", "duration": 9.33, "gender": "female", "term": "tibialis posteriors"}
-{"audio_filepath": "../audio-dataset/audio/audio_0232_02.wav", "text": "Vi ordinerar fysioterapi med fokus på korrekt teknik vid stepbrädan.", "duration": 4.23, "gender": "female", "term": "stepbrädan"}
-{"audio_filepath": "../audio-dataset/audio/audio_0147_01.wav", "text": "Patienten upplever mindre smärta vid användning av ortosen.", "duration": 3.2, "gender": "male", "term": "ortosen"}
-{"audio_filepath": "../audio-dataset/audio/audio_0192_02.wav", "text": "Smärtan kvarstår trots genomfört rehabprogram, ytterligare utredning planeras.", "duration": 5.53, "gender": "female", "term": "rehabprogram"}
-{"audio_filepath": "../audio-dataset/audio/audio_0208_04.wav", "text": "Vid undersökning noteras ömhet över hälbenet, vilket tyder på Severs.", "duration": 4.5, "gender": "female", "term": "Severs"}
-{"audio_filepath": "../audio-dataset/audio/audio_0211_04.wav", "text": "Patienten beskriver djup värk lokaliserad till området runt skapulaplanet.", "duration": 4.46, "gender": "female", "term": "skapulaplanet"}
-{"audio_filepath": "../audio-dataset/audio/audio_0158_01.wav", "text": "Vid undersökning noteras palpationsöm malleoler bilateralt, mer uttalat på höger sida.", "duration": 5.71, "gender": "male", "term": "palpationsöm malleoler"}
-{"audio_filepath": "../audio-dataset/audio/audio_0216_01.wav", "text": "Patienten uppvisar smärta vid 60 grader vid SLR, Slump-test höger ben.", "duration": 5.02, "gender": "male", "term": "SLR, Slump-test"}
-{"audio_filepath": "../audio-dataset/audio/audio_0157_01.wav", "text": "Bukstatus visade palpationsömhet i nedre högra kvadranten, misstanke om appendicit.", "duration": 5.25, "gender": "male", "term": "palpationsöm"}
-{"audio_filepath": "../audio-dataset/audio/audio_0268_03.wav", "text": "Differentialdiagnosen inkluderar tillstånd felaktigt föreslagna av WebDoc.", "duration": 4.96, "gender": "male", "term": "WebDoc"}
-{"audio_filepath": "../audio-dataset/audio/audio_0207_01.wav", "text": "Patienten uppvisar tecken på sensitisering mot penicillin.", "duration": 3.39, "gender": "female", "term": "sensitisering"}
-{"audio_filepath": "../audio-dataset/audio/audio_0182_02.wav", "text": "MR-undersökningen bekräftar en total quadricepsruptur på höger sida.", "duration": 4.55, "gender": "male", "term": "quadricepsruptur"}
-{"audio_filepath": "../audio-dataset/audio/audio_0170_01.wav", "text": "Palpation av quadriceps visade ömhet lateralt, troligen muskelbristning.", "duration": 5.25, "gender": "female", "term": "quadriceps"}
-{"audio_filepath": "../audio-dataset/audio/audio_0264_03.wav", "text": "Vertikaldrag i käken utlöste kraftig smärta; differentialdiagnos temporomandibulär dysfunktion.", "duration": 8.28, "gender": "male", "term": "vertikaldrag"}
-{"audio_filepath": "../audio-dataset/audio/audio_0207_05.wav", "text": "Långvarig exponering kan leda till ökad sensitisering för allergenet.", "duration": 4.6, "gender": "male", "term": "sensitisering"}
-{"audio_filepath": "../audio-dataset/audio/audio_0267_04.wav", "text": "Hon klagar över smärta i fotvalvet, sannolikt relaterat till hennes uttalade överpronation.", "duration": 6.68, "gender": "male", "term": "överpronation"}
-{"audio_filepath": "../audio-dataset/audio/audio_0170_05.wav", "text": "Undersökning av quadriceps femoris avslöjade inga tecken på muskelatrofi.", "duration": 4.46, "gender": "female", "term": "quadriceps"}
-{"audio_filepath": "../audio-dataset/audio/audio_0139_03.wav", "text": "MOTOmed användes för att passivt röra patientens ben under undersökningen.", "duration": 4.64, "gender": "male", "term": "MOTOmed"}
-{"audio_filepath": "../audio-dataset/audio/audio_0195_01.wav", "text": "Patienten instruerades i specifika rehabövningar för rotatorcuffen.", "duration": 4.13, "gender": "female", "term": "rehabövningar"}
-{"audio_filepath": "../audio-dataset/audio/audio_0258_05.wav", "text": "Vi instruerade patienten att utföra tåhävningsövningar dagligen för att minska risken för återfall.", "duration": 6.04, "gender": "male", "term": "tåhävningsövningar"}
-{"audio_filepath": "../audio-dataset/audio/audio_0230_01.wav", "text": "Patienten uppger minskad smärta efter att ha blivit stelopererad i ländryggen.", "duration": 4.64, "gender": "male", "term": "stelopererad"}
-{"audio_filepath": "../audio-dataset/audio/audio_0183_02.wav", "text": "Misstanke om partiell ruptur av quadricepssenan efter fallet.", "duration": 3.62, "gender": "male", "term": "quadricepssenan"}
-{"audio_filepath": "../audio-dataset/audio/audio_0224_01.wav", "text": "Patienten upplever smärta vid rörelser utförda i smithstativet under rehabiliteringen.", "duration": 5.29, "gender": "male", "term": "smithstativet"}
-{"audio_filepath": "../audio-dataset/audio/audio_0268_02.wav", "text": "Jag rekommenderade patienten att sluta använda WebDoc för medicinska råd.", "duration": 5.28, "gender": "female", "term": "WebDoc"}
-{"audio_filepath": "../audio-dataset/audio/audio_0178_05.wav", "text": "Genomförd artroskopisk revision av felplacerad quadricepsgraft för två år sedan.", "duration": 4.97, "gender": "female", "term": "quadricepsgraft"}
-{"audio_filepath": "../audio-dataset/audio/audio_0253_01.wav", "text": "Palpation av trochlea framkallar smärta, misstanke om trochleit.", "duration": 3.99, "gender": "female", "term": "trochlea"}
-{"audio_filepath": "../audio-dataset/audio/audio_0143_04.wav", "text": "Röntgen visar nytillkommet infiltrat i vänster underlob, misstanke pneumoni.", "duration": 4.88, "gender": "female", "term": "nytillkommet"}
-{"audio_filepath": "../audio-dataset/audio/audio_0261_03.wav", "text": "Efter rehabiliteringen förbättrades resultatet av vacklingstest markant, vilket är positivt.", "duration": 5.85, "gender": "female", "term": "vacklingstest"}
-{"audio_filepath": "../audio-dataset/audio/audio_0241_04.wav", "text": "Sömndagboken visar en tydlig korrelation mellan sömnkvalitet och huvudvärk.", "duration": 5.02, "gender": "female", "term": "sömndagboken"}
-{"audio_filepath": "../audio-dataset/audio/audio_0185_05.wav", "text": "Noterade en bilateral quadricepsspänning vid aktiv knäextension under testning.", "duration": 4.83, "gender": "male", "term": "quadricepsspänning"}
-{"audio_filepath": "../audio-dataset/audio/audio_0182_05.wav", "text": "Postoperativt följs patienten upp med fysioterapi efter sin quadricepsruptur.", "duration": 4.69, "gender": "female", "term": "quadricepsruptur"}
-{"audio_filepath": "../audio-dataset/audio/audio_0157_02.wav", "text": "Patienten beskriver palpationsömhet över höger axelled efter fallet igår.", "duration": 4.55, "gender": "female", "term": "palpationsöm"}
-{"audio_filepath": "../audio-dataset/audio/audio_0144_02.wav", "text": "Rekommenderar daglig nässköljning för att lindra hennes bihåleinflammation och tryck.", "duration": 4.55, "gender": "female", "term": "nässköljning"}
-{"audio_filepath": "../audio-dataset/audio/audio_0144_04.wav", "text": "Efter undersökningen förklarade jag nyttan av nässköljning vid allergi.", "duration": 3.81, "gender": "female", "term": "nässköljning"}
-{"audio_filepath": "../audio-dataset/audio/audio_0224_04.wav", "text": "Vid test i smithstativet observerades tydlig instabilitet i höger knäled.", "duration": 5.02, "gender": "male", "term": "smithstativet"}
-{"audio_filepath": "../audio-dataset/audio/audio_0259_01.wav", "text": "Patienten uppvisar nedsatt känsel i ulnart dermatom i vänster hand.", "duration": 4.18, "gender": "female", "term": "ulnart"}
-{"audio_filepath": "../audio-dataset/audio/audio_0156_01.wav", "text": "Buksmärta vid palpation i nedre högra kvadranten, misstanke om appendicit.", "duration": 4.69, "gender": "male", "term": "palpation"}
-{"audio_filepath": "../audio-dataset/audio/audio_0249_05.wav", "text": "MR visar inflammation i och omkring tibialis posterior-scenan.", "duration": 4.41, "gender": "male", "term": "tibialis posterior-scenan"}
-{"audio_filepath": "../audio-dataset/audio/audio_0159_01.wav", "text": "Bukstatus: diffus palpationsömhet i nedre kvadranten utan släppömhet.", "duration": 5.43, "gender": "male", "term": "palpationsömhet"}
-{"audio_filepath": "../audio-dataset/audio/audio_0166_04.wav", "text": "Vi diskuterade möjligheten till operation för att korrigera den platta patella.", "duration": 4.55, "gender": "male", "term": "platt patella"}
-{"audio_filepath": "../audio-dataset/audio/audio_0183_05.wav", "text": "Ultraljud visar inflammation i quadricepssenan, troligen tendinit.", "duration": 4.37, "gender": "female", "term": "quadricepssenan"}
-{"audio_filepath": "../audio-dataset/audio/audio_0188_02.wav", "text": "Patienten beskriver en huggande smärta i ländryggen, möjligen relaterad till quadratus lumborum och förvärrad vid rotation.", "duration": 8.59, "gender": "female", "term": "quadratus lomborum"}
-{"audio_filepath": "../audio-dataset/audio/audio_0194_03.wav", "text": "Vi diskuterade vikten av regelbunden rehabträning för att optimera funktionen.", "duration": 4.92, "gender": "male", "term": "rehabträning"}
-{"audio_filepath": "../audio-dataset/audio/audio_0143_02.wav", "text": "Vid auskultation noterades ett nytillkommet blåsljud över mitralisområdet.", "duration": 4.5, "gender": "female", "term": "nytillkommet"}
-{"audio_filepath": "../audio-dataset/audio/audio_0161_01.wav", "text": "Vid knäundersökning noteras palpöm mediala ledspringan, misstanke om meniskskada.", "duration": 5.9, "gender": "female", "term": "palpöm mediala"}
-{"audio_filepath": "../audio-dataset/audio/audio_0269_01.wav", "text": "Patienten har remitterats till fysioterapi för behandling av smärtan, efter att Carasent-systemet identifierat en hög risk för kronicitet.", "duration": 7.64, "gender": "female", "term": "Carasent"}
+{"audio_filepath": "../audio-dataset/audio/audio_0269_04.wav", "text": "Patienten beskriver en ihållande värk i ländryggen, som enligt Carasent-enkäten påverkar hennes dagliga aktiviteter signifikant.", "duration": 8.56}
+{"audio_filepath": "../audio-dataset/audio/audio_0263_04.wav", "text": "Tejpa knät för att minska valgusvackling under aktivitet.", "duration": 4.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0255_03.wav", "text": "Injektion med kortison administrerades lokalt vid tuberkulum minus.", "duration": 4.23}
+{"audio_filepath": "../audio-dataset/audio/audio_0220_05.wav", "text": "För att utesluta fraktur utfördes slätröntgen av höger handled.", "duration": 3.9}
+{"audio_filepath": "../audio-dataset/audio/audio_0047_05.wav", "text": "Kontrollera patientens vätskebalans med tanke på CAM förändringarna.", "duration": 3.85}
+{"audio_filepath": "../audio-dataset/audio/audio_0005_04.wav", "text": "Labvärden bekräftar hypotesen och håller röd tråd med den kliniska bilden av pneumoni.", "duration": 5.43}
+{"audio_filepath": "../audio-dataset/audio/audio_0227_04.wav", "text": "Neurologisk undersökning visar inga tecken på påverkan trots spinal stenos.", "duration": 4.92}
+{"audio_filepath": "../audio-dataset/audio/audio_0103_05.wav", "text": "Smärtan provoceras av långvariga isometriska spänningar i nackmuskulaturen.", "duration": 4.46}
+{"audio_filepath": "../audio-dataset/audio/audio_0217_04.wav", "text": "Efter behandling minskade smärtan vid SLR och Slump-test markant.", "duration": 4.27}
+{"audio_filepath": "../audio-dataset/audio/audio_0192_04.wav", "text": "Funktionsnedsättningen bedöms kunna förbättras med ett intensivt rehabprogram.", "duration": 4.32}
+{"audio_filepath": "../audio-dataset/audio/audio_0157_02.wav", "text": "Patienten beskriver palpationsömhet över höger axelled efter fallet igår.", "duration": 4.55}
+{"audio_filepath": "../audio-dataset/audio/audio_0158_04.wav", "text": "Differentialdiagnostiskt övervägs fraktur, trots avsaknad av palpationsöm malleoler initialt.", "duration": 6.22}
+{"audio_filepath": "../audio-dataset/audio/audio_0027_01.wav", "text": "Smärtan lokaliserad till området där patienten rapporterar blandinjicerad insulin.", "duration": 4.92}
+{"audio_filepath": "../audio-dataset/audio/audio_0245_02.wav", "text": "Smärtan reducerades något efter 30 minuters användning av TENS-apparaten.", "duration": 4.78}
+{"audio_filepath": "../audio-dataset/audio/audio_0267_04.wav", "text": "Hon klagar över smärta i fotvalvet, sannolikt relaterat till hennes uttalade överpronation.", "duration": 6.68}
+{"audio_filepath": "../audio-dataset/audio/audio_0066_03.wav", "text": "Rörelseomfånget i nacken är begränsat vid både extension och flexion.", "duration": 4.69}
+{"audio_filepath": "../audio-dataset/audio/audio_0063_04.wav", "text": "Etoricoxib kan vara kontraindicerat med tanke på patientens hjärtproblem.", "duration": 4.27}
+{"audio_filepath": "../audio-dataset/audio/audio_0045_05.wav", "text": "Patienten uppger tidigare god effekt av Kåvepenin vid liknande infektioner.", "duration": 4.32}
+{"audio_filepath": "../audio-dataset/audio/audio_0020_02.wav", "text": "Jag remitterar Barham Pazman till radiologen för en MR-undersökning av hjärnan.", "duration": 4.69}
+{"audio_filepath": "../audio-dataset/audio/audio_0038_02.wav", "text": "Patienten beskriver ihållande smärta i höften, troligen orsakad av bursit.", "duration": 4.6}
+{"audio_filepath": "../audio-dataset/audio/audio_0203_01.wav", "text": "Patienten uppvisar tydliga tecken på bilaterala schlatterknän vid palpation.", "duration": 4.27}
+{"audio_filepath": "../audio-dataset/audio/audio_0209_04.wav", "text": "Logopeden kommer att utvärdera sväljfunktionen med tanke på misstänkt SIAI.", "duration": 4.41}
+{"audio_filepath": "../audio-dataset/audio/audio_0057_04.wav", "text": "Röntgen visar inga frakturer, men dorsal- och palmarflexion är fortfarande smärtsam.", "duration": 4.97}
+{"audio_filepath": "../audio-dataset/audio/audio_0253_02.wav", "text": "Smärta medialt om humerus, troligen engagemang av trochlea.", "duration": 4.04}
+{"audio_filepath": "../audio-dataset/audio/audio_0149_02.wav", "text": "Smärtan projiceras ned mot ljumsken och os pubis, misstanke om osteitis pubis.", "duration": 5.02}
+{"audio_filepath": "../audio-dataset/audio/audio_0164_03.wav", "text": "Patienten ordineras stretchingövningar för plantarfascian samt inlägg.", "duration": 4.46}
+{"audio_filepath": "../audio-dataset/audio/audio_0240_01.wav", "text": "Patienten uppmanas att föra sömndagbok i två veckor.", "duration": 3.07}
+{"audio_filepath": "../audio-dataset/audio/audio_0176_03.wav", "text": "Behandlingen inkluderar initialt vila, is och kompression för att minska inflammationen vid quadricepsbelastningen.", "duration": 6.97}
+{"audio_filepath": "../audio-dataset/audio/audio_0240_03.wav", "text": "Patienten beskriver trötthet, vilket korrelerar med uppgifter i sömndagbok.", "duration": 4.5}
+{"audio_filepath": "../audio-dataset/audio/audio_0108_04.wav", "text": "Allergitest genomfört, konjunktiva klar utan tecken på allergisk reaktion.", "duration": 5.48}
+{"audio_filepath": "../audio-dataset/audio/audio_0221_04.wav", "text": "Patienten misstänker överansträngning i rotatorkuffen efter excentrisk träning i smithmaskin.", "duration": 5.99}
+{"audio_filepath": "../audio-dataset/audio/audio_0265_05.wav", "text": "Auskultation av lungorna avtäcker rassel vänstersidig basalt.", "duration": 5.24}
+{"audio_filepath": "../audio-dataset/audio/audio_0102_01.wav", "text": "Patienten beskriver smärta som strålar ned i benet, misstänkt ischiadiucum.", "duration": 4.88}
+{"audio_filepath": "../audio-dataset/audio/audio_0268_04.wav", "text": "Patienten verkar orolig, möjligen på grund av felaktig information från WebDoc.", "duration": 6.08}
+{"audio_filepath": "../audio-dataset/audio/audio_0109_03.wav", "text": "Vi bedömer behovet av en kortisoninjektion vid nästa besök.", "duration": 3.53}
+{"audio_filepath": "../audio-dataset/audio/audio_0059_03.wav", "text": "Dr. Casut genomförde en noggrann neurologisk undersökning utan att finna uppenbara avvikelser.", "duration": 6.27}
+{"audio_filepath": "../audio-dataset/audio/audio_0188_05.wav", "text": "Återbesök om två veckor för uppföljning av smärtlindring och funktion i quadratus lumborum efter insatt behandling.", "duration": 7.11}
+{"audio_filepath": "../audio-dataset/audio/audio_0163_01.wav", "text": "Palpationsömhet noterades distalt längs peroneussenorna på laterala malleolen.", "duration": 5.29}
+{"audio_filepath": "../audio-dataset/audio/audio_0205_03.wav", "text": "Vi diskuterade konservativ behandling för schlatterbekymmer inklusive smärtlindring.", "duration": 4.83}
+{"audio_filepath": "../audio-dataset/audio/audio_0088_01.wav", "text": "Patienten kunde aktivt hyperextendera handleden cirka 15 grader utan smärta.", "duration": 5.39}
+{"audio_filepath": "../audio-dataset/audio/audio_0129_05.wav", "text": "Injektion med kortison låglumbalt utfördes utan komplikationer idag.", "duration": 4.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0233_02.wav", "text": "Vi ordinerar sjukgymnastik med fokus på styrka och balans, inklusive övningar med stepbräda.", "duration": 5.94}
+{"audio_filepath": "../audio-dataset/audio/audio_0087_03.wav", "text": "Patienten beskriver smärta vid pronation, troligen relaterad till grund trochlea.", "duration": 5.25}
+{"audio_filepath": "../audio-dataset/audio/audio_0028_01.wav", "text": "Patienten önskar remiss till fysioterapeut, tid bokas snarast.", "duration": 4.37}
+{"audio_filepath": "../audio-dataset/audio/audio_0110_04.wav", "text": "Vi rekommenderar fysioterapi för att stärka muskulaturen kring kotpelare.", "duration": 4.88}
+{"audio_filepath": "../audio-dataset/audio/audio_0165_02.wav", "text": "Patienten beskriver morgonstelhet och smärta utmed plantarfascians förlopp.", "duration": 5.02}
+{"audio_filepath": "../audio-dataset/audio/audio_0130_02.wav", "text": "Vi ordinerar fysioterapi med fokus på excentrisk lårcurl för rehabilitering.", "duration": 4.78}
+{"audio_filepath": "../audio-dataset/audio/audio_0267_03.wav", "text": "Vi rekommenderar ortopediska inlägg för att korrigera överpronation och minska belastningen.", "duration": 6.8}
+{"audio_filepath": "../audio-dataset/audio/audio_0094_05.wav", "text": "Misstänker partiell ruptur i hamstringsmusklerna, MR planeras.", "duration": 4.09}
+{"audio_filepath": "../audio-dataset/audio/audio_0023_05.wav", "text": "Uppföljning om två veckor för att utvärdera funktionen i patientens balettvrist.", "duration": 5.02}
+{"audio_filepath": "../audio-dataset/audio/audio_0133_05.wav", "text": "Rörelseomfånget i axelleden är normalt, men smärta provoceras medscapulala vid abduktion.", "duration": 6.04}
+{"audio_filepath": "../audio-dataset/audio/audio_0090_05.wav", "text": "Patienten rapporterar ökad smärta och svårigheter att gå på grund av sin hallux valgus.", "duration": 5.11}
+{"audio_filepath": "../audio-dataset/audio/audio_0229_01.wav", "text": "Röntgenundersökningen visade en lyckad läkning av stairstep-graft i tibia.", "duration": 4.46}
+{"audio_filepath": "../audio-dataset/audio/audio_0111_03.wav", "text": "Efter repositionen av frakturen hördes inga krepitationer vid rörlighet.", "duration": 4.18}
+{"audio_filepath": "../audio-dataset/audio/audio_0156_03.wav", "text": "Palpation av lymfkörtlarna på halsen visade inga tecken på förstoring.", "duration": 4.69}
+{"audio_filepath": "../audio-dataset/audio/audio_0190_02.wav", "text": "Planen inkluderar ett treveckorsprogram på ett specialiserat rehabcentrum.", "duration": 4.92}
+{"audio_filepath": "../audio-dataset/audio/audio_0067_05.wav", "text": "Ordinerar Eyz Night 5 mg dagligen, följ upp med provtagning om en månad.", "duration": 4.55}
+{"audio_filepath": "../audio-dataset/audio/audio_0269_01.wav", "text": "Patienten har remitterats till fysioterapi för behandling av smärtan, efter att Carasent-systemet identifierat en hög risk för kronicitet.", "duration": 7.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0219_04.wav", "text": "Efter fallet utfördes ett SLUMP-test för att utesluta vestibulär dysfunktion.", "duration": 4.69}
+{"audio_filepath": "../audio-dataset/audio/audio_0071_01.wav", "text": "Smärtan minskade signifikant efter utförd facettraktion i ländryggen.", "duration": 4.37}
+{"audio_filepath": "../audio-dataset/audio/audio_0250_03.wav", "text": "Svaghet vid manuell testning tyder på behov av tibialis posterior-träning.", "duration": 4.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0030_02.wav", "text": "Patienten klagade över smärta vid övningar med bosubollen.", "duration": 3.3}
+{"audio_filepath": "../audio-dataset/audio/audio_0110_02.wav", "text": "Patienten uppvisar kraftig smärta relaterad till kotpelarens nedre del.", "duration": 4.6}
+{"audio_filepath": "../audio-dataset/audio/audio_0086_05.wav", "text": "Diagnosen är postoperativ artrofibros efter främre korsbandsrekonstruktion med gracilisgraft, vilket kräver fysioterapi och eventuellt artroskopi.", "duration": 10.4}
+{"audio_filepath": "../audio-dataset/audio/audio_0146_03.wav", "text": "Smärta och svullnad undersöks, ortoped konsulteras vid behov.", "duration": 4.09}
+{"audio_filepath": "../audio-dataset/audio/audio_0152_04.wav", "text": "Röntgen visar inga frakturer, men kliniskt kvarstår patellarsenans och smärta.", "duration": 4.74}
+{"audio_filepath": "../audio-dataset/audio/audio_0067_04.wav", "text": "Det är oklart om patientens nuvarande tillstånd förvärras av medicinen Eyz Night.", "duration": 4.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0150_03.wav", "text": "Patienten ordineras fysioterapi med fokus på stretching av pectineus.", "duration": 4.27}
+{"audio_filepath": "../audio-dataset/audio/audio_0186_04.wav", "text": "Efter meniskektomi är quadricepsträning essentiell för återfå full funktion.", "duration": 4.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0263_03.wav", "text": "Vi misstänker medial kollateralligamentskada på grund av positiv valgusvackling.", "duration": 4.88}
+{"audio_filepath": "../audio-dataset/audio/audio_0262_02.wav", "text": "Atrofi av vastus medialis ses tydligt jämfört med kontralaterala sidan.", "duration": 5.34}
+{"audio_filepath": "../audio-dataset/audio/audio_0042_02.wav", "text": "Smärtan kvarstår trots tidigare injektion med Carbocain, bedöms som neurogen.", "duration": 5.15}
+{"audio_filepath": "../audio-dataset/audio/audio_0266_04.wav", "text": "Vid ihållande illamående, ta Ondansetron 4 mg åter vid behov.", "duration": 5.96}
+{"audio_filepath": "../audio-dataset/audio/audio_0033_04.wav", "text": "Efter trycksänkande behandling kvarstår bulb blek utan förbättring.", "duration": 4.32}
+{"audio_filepath": "../audio-dataset/audio/audio_0119_03.wav", "text": "Fysioterapi rekommenderas för att stabilisera L4-S1 området.", "duration": 3.99}
+{"audio_filepath": "../audio-dataset/audio/audio_0094_02.wav", "text": "Patienten klagar över stelhet i hamstringsmusklerna efter löpning.", "duration": 3.85}
+{"audio_filepath": "../audio-dataset/audio/audio_0019_04.wav", "text": "Vid palpation noteras ömhet över tuberositas tibiae, vilket kan tyda på avulsionsfraktur.", "duration": 5.85}
+{"audio_filepath": "../audio-dataset/audio/audio_0029_03.wav", "text": "Stabilitetstest på bosuboll visar svaghet i vänster fotled.", "duration": 3.76}
+{"audio_filepath": "../audio-dataset/audio/audio_0079_04.wav", "text": "Diagnosen är ytlig hudinfektion, sannolikt orsakad av stafylokocker, och jag rekommenderar fortsatt behandling med Fusidinsalva i ytterligare fem dagar.", "duration": 9.61}
+{"audio_filepath": "../audio-dataset/audio/audio_0237_03.wav", "text": "Injektion av kortikosteroider utfördes suprapatellärt för att minska inflammationen.", "duration": 5.2}
+{"audio_filepath": "../audio-dataset/audio/audio_0149_01.wav", "text": "Palpationsömhet noterades över symfysen och os pubis vid klinisk undersökning.", "duration": 5.2}
+{"audio_filepath": "../audio-dataset/audio/audio_0254_02.wav", "text": "Trycket sjönk signifikant efter insättning av Trusopt; fortsatt monitorering.", "duration": 4.46}
+{"audio_filepath": "../audio-dataset/audio/audio_0258_03.wav", "text": "Smärtan förvärras vid tåhävningsövningar, vilket tyder på eventuell hälseneinflammation.", "duration": 4.97}
+{"audio_filepath": "../audio-dataset/audio/audio_0121_01.wav", "text": "Patienten klagar över smärta vid utförande av latsdrag på gymmet.", "duration": 3.99}
+{"audio_filepath": "../audio-dataset/audio/audio_0227_01.wav", "text": "Patienten söker idag för ökade bensmärtor relaterade till spinal stenos.", "duration": 4.97}
+{"audio_filepath": "../audio-dataset/audio/audio_0033_02.wav", "text": "Patienten klagar över synförändringar; bulb blek noteras bilateralt.", "duration": 4.83}
+{"audio_filepath": "../audio-dataset/audio/audio_0156_01.wav", "text": "Buksmärta vid palpation i nedre högra kvadranten, misstanke om appendicit.", "duration": 4.69}
+{"audio_filepath": "../audio-dataset/audio/audio_0052_01.wav", "text": "MR-undersökning påvisade en partiell cuffskada i supraspinatus senan.", "duration": 5.2}
+{"audio_filepath": "../audio-dataset/audio/audio_0220_04.wav", "text": "Misstanke om pneumoni, varför vi initialt beställde en slätröntgen.", "duration": 4.41}
+{"audio_filepath": "../audio-dataset/audio/audio_0189_01.wav", "text": "Patienten remitteras till fysioterapeut för fortsatt rehab efter operationen.", "duration": 4.32}
+{"audio_filepath": "../audio-dataset/audio/audio_0018_04.wav", "text": "Röntgen visar ingen fraktur i patella men ossifikation vid apex patella.", "duration": 4.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0109_02.wav", "text": "Smärta och svullnad minskade markant efter kortisoninjektion i knäleden.", "duration": 4.83}
+{"audio_filepath": "../audio-dataset/audio/audio_0248_02.wav", "text": "Patienten klagar över smärta medialt i fotleden som förvärras vid pronation, misstanke om tendinit i tibialis posterioris.", "duration": 8.22}
+{"audio_filepath": "../audio-dataset/audio/audio_0141_05.wav", "text": "Smärtan minskade efter administrering av muskelavslappnande läkemedel intravenöst.", "duration": 5.25}
+{"audio_filepath": "../audio-dataset/audio/audio_0148_01.wav", "text": "Smärta vid palpation över fotens Orthocenter, misstänkt Mortons neurom.", "duration": 5.43}
+{"audio_filepath": "../audio-dataset/audio/audio_0040_04.wav", "text": "Misstänker läkemedelsinducerad hepatit; Breika pausas omgående för utredning.", "duration": 5.34}
+{"audio_filepath": "../audio-dataset/audio/audio_0156_04.wav", "text": "Patienten uppger smärta vid palpation av tumören på höger bröst.", "duration": 3.85}
+{"audio_filepath": "../audio-dataset/audio/audio_0038_05.wav", "text": "Fysioterapi ordineras för att minska inflammationen vid bursit i knät.", "duration": 4.18}
+{"audio_filepath": "../audio-dataset/audio/audio_0268_03.wav", "text": "Differentialdiagnosen inkluderar tillstånd felaktigt föreslagna av WebDoc.", "duration": 4.96}
+{"audio_filepath": "../audio-dataset/audio/audio_0138_05.wav", "text": "Hon upplever fortfarande spänningar trots upprepad mjukdelsmobilisering.", "duration": 4.69}
+{"audio_filepath": "../audio-dataset/audio/audio_0089_01.wav", "text": "Patienten kan aktivt hyperflektera knäleden utan smärta.", "duration": 3.48}
+{"audio_filepath": "../audio-dataset/audio/audio_0064_04.wav", "text": "Smärtan ökade vid utförandet av vissa ExorLive-övningar; programmet justeras.", "duration": 4.92}
+{"audio_filepath": "../audio-dataset/audio/audio_0264_03.wav", "text": "Vertikaldrag i käken utlöste kraftig smärta; differentialdiagnos temporomandibulär dysfunktion.", "duration": 8.28}
+{"audio_filepath": "../audio-dataset/audio/audio_0140_02.wav", "text": "Patienten klagar över knäsmärta relaterad till fysisk aktivitet, troligen Morbus Schlatter.", "duration": 5.48}
+{"audio_filepath": "../audio-dataset/audio/audio_0174_01.wav", "text": "Patienten uppvisar tydlig quadricepsatrofi på vänster ben, vilket försvårar gång.", "duration": 5.48}
+{"audio_filepath": "../audio-dataset/audio/audio_0066_02.wav", "text": "Vi rekommenderar sjukgymnastik för att förbättra extension och flexion i handleden.", "duration": 5.25}
+{"audio_filepath": "../audio-dataset/audio/audio_0003_04.wav", "text": "Vid dagens samtal förefaller patienten ha en mer neutral grundstämning än tidigare.", "duration": 4.78}
+{"audio_filepath": "../audio-dataset/audio/audio_0114_05.wav", "text": "Sublingual nitroglycerin gav snabb lindring av patientens kärlkramp.", "duration": 4.5}
+{"audio_filepath": "../audio-dataset/audio/audio_0242_02.wav", "text": "Röntgen visar ingen fraktur i talocruralled, men fortsatt svullnad.", "duration": 4.74}
+{"audio_filepath": "../audio-dataset/audio/audio_0184_05.wav", "text": "Postoperativt är målet att återfå full quadricepsstyrka snarast möjligt.", "duration": 4.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0091_02.wav", "text": "Svaghet noterades i vänster hamstrings vid motståndstestning i liggande.", "duration": 4.09}
+{"audio_filepath": "../audio-dataset/audio/audio_0172_05.wav", "text": "Svårigheten med quadricepsaktiverande rörelser kan bero på meniskskada.", "duration": 4.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0268_02.wav", "text": "Jag rekommenderade patienten att sluta använda WebDoc för medicinska råd.", "duration": 5.28}
+{"audio_filepath": "../audio-dataset/audio/audio_0082_03.wav", "text": "Trycksänkande behandling initierades för att bromsa den glaukomatösa progressionen.", "duration": 5.2}
+{"audio_filepath": "../audio-dataset/audio/audio_0230_05.wav", "text": "Patienten är stelopererad i C5-C6 på grund av degenerativa förändringar.", "duration": 4.69}
+{"audio_filepath": "../audio-dataset/audio/audio_0011_05.wav", "text": "Röntgen visar en liten osteofytbildning på acromion.", "duration": 3.67}
+{"audio_filepath": "../audio-dataset/audio/audio_0247_03.wav", "text": "Patienten ordineras ortopediska inlägg för att avlasta tibialis posterior-senan.", "duration": 4.74}
+{"audio_filepath": "../audio-dataset/audio/audio_0207_05.wav", "text": "Långvarig exponering kan leda till ökad sensitisering för allergenet.", "duration": 4.6}
+{"audio_filepath": "../audio-dataset/audio/audio_0096_02.wav", "text": "Magnetkameran visar inflammation i Hoffas fettkudde.", "duration": 3.3}
+{"audio_filepath": "../audio-dataset/audio/audio_0090_03.wav", "text": "Röntgen bekräftar diagnosen hallux valgus; vinkeln mäter 25 grader.", "duration": 5.43}
+{"audio_filepath": "../audio-dataset/audio/audio_0039_02.wav", "text": "Vi överväger att sätta in Amitriptylin mot patientens långvariga neuropatiska smärta.", "duration": 5.2}
+{"audio_filepath": "../audio-dataset/audio/audio_0013_02.wav", "text": "Patienten uppvisar svårighet att kontrollera adduktion av knä under gång.", "duration": 4.27}
+{"audio_filepath": "../audio-dataset/audio/audio_0014_01.wav", "text": "Koloskopin visade tecken på adherensbildning i fossa iliaca dextra.", "duration": 4.5}
+{"audio_filepath": "../audio-dataset/audio/audio_0173_05.wav", "text": "Uppföljningen visar en förbättring i patientens smärtnivå och ökad quadricepsaktivitet, men fortsatt rehab rekommenderas för att optimera funktionen.", "duration": 8.96}
+{"audio_filepath": "../audio-dataset/audio/audio_0242_05.wav", "text": "Injektion av kortison administrerades intraartikulärt i talocruralled för smärtlindring.", "duration": 5.34}
+{"audio_filepath": "../audio-dataset/audio/audio_0036_04.wav", "text": "MR visar vätskeansamling i bursa subdeltoidea, differentialdiagnos rotatorcuffruptur.", "duration": 5.8}
+{"audio_filepath": "../audio-dataset/audio/audio_0224_02.wav", "text": "Vi rekommenderar styrketräning i smithstativet för att isolera muskelgrupperna efter operationen.", "duration": 5.76}
+{"audio_filepath": "../audio-dataset/audio/audio_0042_05.wav", "text": "Allergisk reaktion mot Carbocain i anamnesen, välj annat lokalanestetikum.", "duration": 4.83}
+{"audio_filepath": "../audio-dataset/audio/audio_0058_01.wav", "text": "Patienten uppvisar nedsatt dorsalflexion i vänster fotled vid aktiv rörelse.", "duration": 4.64}
+{"audio_filepath": "../audio-dataset/audio/audio_0092_03.wav", "text": "Vid undersökning noterades svaghet i vänster hamstring vid manuell hamstringscurl.", "duration": 5.06}
+{"audio_filepath": "../audio-dataset/audio/audio_0101_02.wav", "text": "Smärtan accentueras vid palpation av senan i sulcus intertuberculatus.", "duration": 4.46}
+{"audio_filepath": "../audio-dataset/audio/audio_0113_04.wav", "text": "Blodtrycket känns stabil efter justering av medicindosen.", "duration": 3.62}
+{"audio_filepath": "../audio-dataset/audio/audio_0011_02.wav", "text": "Smärta vid abduktion tyder på impingement under acromion.", "duration": 3.34}
+{"audio_filepath": "../audio-dataset/audio/audio_0046_04.wav", "text": "Smärtan accentueras vid flexion, troligen relaterat till CAM förändring.", "duration": 4.88}
+{"audio_filepath": "../audio-dataset/audio/audio_0262_05.wav", "text": "Svaghet i vastus medialis bidrar troligen till knäinstabiliteten.", "duration": 4.55}

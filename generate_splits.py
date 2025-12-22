@@ -35,7 +35,9 @@ def main():
     with open(MANIFEST_FILE, 'r', encoding='utf-8') as f:
         manifest = json.load(f)
 
-    files = manifest['files']
+    # New manifest is a plain list, not an object with 'files' key
+    files = manifest if isinstance(
+        manifest, list) else manifest.get('files', [])
     total_count = len(files)
     print(f"📁 Total audio files: {total_count}")
 
@@ -69,9 +71,7 @@ def main():
         return {
             'audio_filepath': audio_path,
             'text': entry['sentence'],
-            'duration': entry['duration'],
-            'gender': entry.get('gender', 'unknown'),
-            'term': entry.get('term', '')
+            'duration': entry['duration']
         }
 
     # Write train.jsonl
